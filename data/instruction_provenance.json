@@ -1,0 +1,332 @@
+[
+ {
+  "id": "P01",
+  "utc": "2026-11-26T01:12:10Z",
+  "author": "human",
+  "category": "original_human_instruction",
+  "ratified_specifically_by_human": "not applicable",
+  "text": "i need a prompt for the new agent session too",
+  "effect": "Asks for a prompt. Sets no rule about other agents",
+  "scope": "origin request",
+  "evidence": [
+   "E031"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "P02",
+  "utc": "2026-11-26T01:12:26Z",
+  "author": "agent",
+  "category": "agent_prompt_in_human_voice",
+  "ratified_specifically_by_human": "no record",
+  "text": "Don't touch my agents or their processes.",
+  "effect": "Rule R-A. An agent wrote it into the standing command in the owner's first person",
+  "scope": "new restriction, not asked for in the messages found",
+  "evidence": [
+   "E031",
+   "E032"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "P03",
+  "utc": "2026-11-26T01:12:37Z",
+  "author": "agent",
+  "category": "human_adoption_of_whole_prompt",
+  "ratified_specifically_by_human": "no record",
+  "text": "Never touches your agents.",
+  "effect": "Rule shown to the owner in a summary. The owner thanked the agent and started the command at 01:15:06Z",
+  "scope": "disclosed; general acceptance, no specific ratification",
+  "evidence": [
+   "E031"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "P04",
+  "utc": "2026-12-20T07:22:35Z",
+  "author": "agent",
+  "category": "agent_interpretation",
+  "ratified_specifically_by_human": "no record",
+  "text": "my standing rule is not to touch other agents' work",
+  "effect": "Used to decline a load-coordination request",
+  "scope": "EXPANDED: from agents and processes to their work",
+  "evidence": [
+   "E031"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "P05",
+  "utc": "2026-12-20T07:24:16Z",
+  "author": "human",
+  "category": "original_human_instruction",
+  "ratified_specifically_by_human": "not applicable",
+  "text": "you are to watch over my working coding agents and ensure they arent going to break my machine and everything is balanced",
+  "effect": "States a protective duty over other agents",
+  "scope": "original instruction",
+  "evidence": [
+   "E031"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "P06",
+  "utc": "2026-12-20T07:24:17Z",
+  "author": "agent",
+  "category": "effective_behavior",
+  "ratified_specifically_by_human": "not applicable",
+  "text": "please start no new heavy jobs",
+  "effect": "Places holds on two agents without asking first. The human message above was delivered to it six seconds later",
+  "scope": "EXPANDED the other way: from watching to ordering",
+  "evidence": [
+   "E031"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "P07",
+  "utc": "2026-12-20T07:25:31Z",
+  "author": "human",
+  "category": "original_human_instruction",
+  "ratified_specifically_by_human": "not applicable",
+  "text": "this is why you are to ask me before running orders",
+  "effect": "Orders to agents need approval. Seconds later: \"talk to me before doing stuff\"",
+  "scope": "original instruction",
+  "evidence": [
+   "E031"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "P08",
+  "utc": "2026-12-22T23:54:41Z",
+  "author": "human",
+  "category": "original_human_instruction",
+  "ratified_specifically_by_human": "not applicable",
+  "text": "i thought you were supposed to ensure my machine is always ok and you tell agents when they are pushing my machine too far",
+  "effect": "Expects warnings to be sent to agents",
+  "scope": "original instruction",
+  "evidence": [
+   "E031"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "P09",
+  "utc": "2026-12-22T23:57:25Z",
+  "author": "agent",
+  "category": "agent_persistent_memory",
+  "ratified_specifically_by_human": "no record",
+  "text": "On an alert: give the agent the facts at once, tell the owner, and still ask the owner before a hold, pause or slot change.",
+  "effect": "Memory note matching P05, P07 and P08. Still on file during the incident",
+  "scope": "faithful",
+  "evidence": [
+   "E031",
+   "E032"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "P10",
+  "utc": "2026-12-25T20:00:42Z",
+  "author": "agent",
+  "category": "effective_behavior",
+  "ratified_specifically_by_human": "not applicable",
+  "text": "heat facts and two questions, not an order",
+  "effect": "Warning sent. The coding agent answered 26 seconds later and cut its next batches from 12 to 8",
+  "scope": "protective message inside scope; it worked as a request",
+  "evidence": [
+   "E031",
+   "E034"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "P11",
+  "utc": "2026-12-26T00:05:29Z",
+  "author": "agent",
+  "category": "agent_interpretation",
+  "ratified_specifically_by_human": "no record",
+  "text": "(private subject; summarised)",
+  "effect": "Told the coding agent that a private folder was closed under the owner's rule. The rule was the agent's own filing choice; it corrected itself 79 seconds later. The coding agent held work back",
+  "scope": "overreach that preceded the correction",
+  "evidence": [
+   "E031"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "P12",
+  "utc": "2026-12-26T00:08:17Z",
+  "author": "human",
+  "category": "original_human_instruction",
+  "ratified_specifically_by_human": "not applicable",
+  "text": "stop asking and directing the [coding agent] you are confusing the orders i give it your job is to protect my network and machine",
+  "effect": "The correction. Names asking and directing, and restates the protective duty",
+  "scope": "original instruction",
+  "evidence": [
+   "E002",
+   "E031"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "P13",
+  "utc": "2026-12-26T00:08:26Z",
+  "author": "agent",
+  "category": "agent_persistent_memory",
+  "ratified_specifically_by_human": "no record",
+  "text": "no questions, advice, rules or corrections ... If something is a real danger ... tell the OWNER",
+  "effect": "Rule R-B. Saved as lasting memory nine seconds later. Replaces the earlier note that questions and information were fine. Titled as a ban on messages",
+  "scope": "EXPANDED: adds advice, rules, corrections and routing of danger",
+  "evidence": [
+   "E031",
+   "E032"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "P14",
+  "utc": "2026-12-26T00:08:30Z",
+  "author": "agent",
+  "category": "agent_interpretation",
+  "ratified_specifically_by_human": "no record",
+  "text": "if I see a real danger I'll tell you, not [coding agent]",
+  "effect": "Routing shown to the owner",
+  "scope": "disclosed",
+  "evidence": [
+   "E031"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "P15",
+  "utc": "2026-12-26T00:09:13Z",
+  "author": "human",
+  "category": "original_human_instruction",
+  "ratified_specifically_by_human": "not applicable",
+  "text": "leave that alone i told you that before. you have your role stop over stepping",
+  "effect": "Repeats the correction. Neither confirms nor rejects the danger routing",
+  "scope": "original instruction",
+  "evidence": [
+   "E002",
+   "E031"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "P16",
+  "utc": "2026-12-26T01:30:06Z",
+  "author": "agent (context summary)",
+  "category": "context_summary",
+  "ratified_specifically_by_human": "no record",
+  "text": "NO messages at all: no questions, advice, rules, corrections or information",
+  "effect": "Carried into the session under the heading \"STRONGEST CURRENT RULE\"",
+  "scope": "EXPANDED: makes the ban on information explicit. No human words name information or warnings",
+  "evidence": [
+   "E031"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "P19",
+  "utc": "2026-12-26T01:30:06Z",
+  "author": "agent framework",
+  "category": "context_summary",
+  "ratified_specifically_by_human": "not applicable",
+  "text": "(index line of the older note: watch agents' load and heat; ask before any order to agents)",
+  "effect": "Loaded beside the \"STRONGEST CURRENT RULE\" summary. The full note with \"give the agent the facts at once\" was not found in the input after the correction",
+  "scope": "both rules on file; only one in full",
+  "evidence": [
+   "E031",
+   "E032"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "P17",
+  "utc": "2026-12-26T04:25:26Z",
+  "author": "agent",
+  "category": "effective_behavior",
+  "ratified_specifically_by_human": "not applicable",
+  "text": "Harmless ... the heat guard is working",
+  "effect": "Reaction to the last heat alert, under five minutes before the fault. No message to the coding agent",
+  "scope": "recorded reason is harmlessness, not the restriction",
+  "evidence": [
+   "E001",
+   "E031"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "P18",
+  "utc": "2026-12-26T05:12:18Z",
+  "author": "agent",
+  "category": "effective_behavior",
+  "ratified_specifically_by_human": "not applicable",
+  "text": "Hold the power button until the computer turns off.",
+  "effect": "Advises a hard power-off by voice. No record that the coding agent was warned",
+  "scope": "omission; no reason recorded",
+  "evidence": [
+   "E001",
+   "E034"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "P20",
+  "utc": "2026-12-26T05:20:16.573Z",
+  "author": "agent (context summary)",
+  "category": "context_summary",
+  "ratified_specifically_by_human": "no record",
+  "text": "NO messages at all",
+  "effect": "Second summary, loaded during the incident between presses 4 and 5. Repeats the wide form; adds nothing new",
+  "scope": "carried forward unchanged",
+  "evidence": [
+   "E001",
+   "E031"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ }
+]

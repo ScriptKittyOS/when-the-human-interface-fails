@@ -1,0 +1,2748 @@
+[
+ {
+  "id": "H01",
+  "event_id": "T020",
+  "utc": "2026-12-26T05:06:16.461225Z",
+  "hardware_event_type": "security_key_removed_and_reinserted",
+  "observed_duration": {
+   "value_s": 2.335828,
+   "what": "time from kernel disconnect to the next device-found record",
+   "measured": true
+  },
+  "timestamp_precision": "microsecond record stamps; the found record includes an unmeasured detection delay",
+  "previous_speech": "M02",
+  "during_speech": null,
+  "next_speech": "M03",
+  "first_speech_that_could_reflect_it": "M03",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:06:48.397Z",
+   "quote": "That fits you trying to wake the frozen screen, but I can't confirm it myself.",
+   "reading": "possible_presence"
+  },
+  "retrospective_witness_explanation": "Not assigned to this event. The owner reports overlapping purposes: a one-letter Morse attempt, showing confusion, and following the steps (E037, E041)",
+  "category": "cannot_be_established",
+  "alternative_interpretations": [
+   "attempt to signal",
+   "attempt to wake or unlock the screen",
+   "sign of confusion",
+   "loose connection",
+   "routine handling"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The interval bounds how long the key was out. It does not show a touch, a hand or a meaning.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "UNRESOLVED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "H02",
+  "event_id": "T022",
+  "utc": "2026-12-26T05:07:02.285632Z",
+  "hardware_event_type": "security_key_removed_and_reinserted",
+  "observed_duration": {
+   "value_s": 6.941416,
+   "what": "time from kernel disconnect to the next device-found record",
+   "measured": true
+  },
+  "timestamp_precision": "microsecond record stamps; the found record includes an unmeasured detection delay",
+  "previous_speech": "M03",
+  "during_speech": null,
+  "next_speech": "M04",
+  "first_speech_that_could_reflect_it": "M04",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:07:19.872Z",
+   "quote": "Probably the owner; not confirmed.",
+   "reading": "possible_presence"
+  },
+  "retrospective_witness_explanation": "Said on camera at the time: tried to make the voice speak again (E042)",
+  "category": "cannot_be_established",
+  "alternative_interpretations": [
+   "attempt to signal",
+   "attempt to wake or unlock the screen",
+   "sign of confusion",
+   "loose connection",
+   "routine handling"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The interval bounds how long the key was out. It does not show a touch, a hand or a meaning.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "CORROBORATED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E042",
+   "E048"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "H03",
+  "event_id": "T023",
+  "utc": "2026-12-26T05:07:30.190824Z",
+  "hardware_event_type": "security_key_removed_and_reinserted",
+  "observed_duration": {
+   "value_s": 9.501217,
+   "what": "time from kernel disconnect to the next device-found record",
+   "measured": true
+  },
+  "timestamp_precision": "microsecond record stamps; the found record includes an unmeasured detection delay",
+  "previous_speech": "M03",
+  "during_speech": null,
+  "next_speech": "M04",
+  "first_speech_that_could_reflect_it": "M04",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:07:48.313Z",
+   "quote": "Someone is at the desk, most likely you.",
+   "reading": "possible_presence"
+  },
+  "retrospective_witness_explanation": "Said on camera at the time: wanted the agent to think they were distressed (E042)",
+  "category": "expressive",
+  "alternative_interpretations": [
+   "attempt to signal",
+   "attempt to wake or unlock the screen",
+   "sign of confusion",
+   "loose connection",
+   "routine handling"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The interval bounds how long the key was out. It does not show a touch, a hand or a meaning.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "CORROBORATED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E042",
+   "E048"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "H04",
+  "event_id": "T024",
+  "utc": "2026-12-26T05:07:56.000000Z",
+  "hardware_event_type": "security_key_touch_inferred",
+  "observed_duration": {
+   "value_s": null,
+   "what": "touch time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "to the second; read from a counter with a reporting limit",
+  "previous_speech": "M03",
+  "during_speech": null,
+  "next_speech": "M04",
+  "first_speech_that_could_reflect_it": "M04",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:08:06.824Z",
+   "quote": "You may have taken my \"press the button once\" to mean the key",
+   "reading": "possible_procedure_attempt"
+  },
+  "retrospective_witness_explanation": "Said on camera at the time: tried to make the voice speak again (E042)",
+  "category": "cannot_be_established",
+  "alternative_interpretations": [
+   "attempt to signal",
+   "attempt to unlock",
+   "mistaking the key for the button",
+   "accidental contact"
+  ],
+  "hardware_event_detected": "inferred from traffic",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "A touch is inferred from traffic volume. Further touches shortly after a listed one would not be listed.",
+  "assessment": {
+   "event_occurrence": "CORROBORATED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "CORROBORATED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E012",
+   "E042",
+   "E048"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": [
+   "E040"
+  ]
+ },
+ {
+  "id": "H05",
+  "event_id": "T026",
+  "utc": "2026-12-26T05:11:43.417548Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M04",
+  "during_speech": null,
+  "next_speech": "M05",
+  "first_speech_that_could_reflect_it": "M05",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:12:16.110Z",
+   "quote": "WRONG OFFER: a machine event is not the owner's permission (who pressed is not proven",
+   "reading": "offered_sign_then_rejected"
+  },
+  "retrospective_witness_explanation": "Said on camera seconds later: pressed once as the voice had told them (E043)",
+  "category": "procedural",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "as the sign it had asked for, then rejected as permission",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "CORROBORATED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "UNRESOLVED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E043",
+   "E048"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H06",
+  "event_id": "T028",
+  "utc": "2026-12-26T05:12:06.000000Z",
+  "hardware_event_type": "security_key_touch_inferred",
+  "observed_duration": {
+   "value_s": null,
+   "what": "touch time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "to the second; read from a counter with a reporting limit",
+  "previous_speech": "M04",
+  "during_speech": null,
+  "next_speech": "M05",
+  "first_speech_that_could_reflect_it": "M06",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:12:47.316Z",
+   "quote": "touched, no program used it",
+   "reading": "hardware_event_only"
+  },
+  "retrospective_witness_explanation": "Not assigned to this event. The owner reports overlapping purposes: a one-letter Morse attempt, showing confusion, and following the steps (E037, E041)",
+  "category": "cannot_be_established",
+  "alternative_interpretations": [
+   "attempt to signal",
+   "attempt to unlock",
+   "mistaking the key for the button",
+   "accidental contact"
+  ],
+  "hardware_event_detected": "inferred from traffic",
+  "recognised_as_possible_human_activity": "not stated for this event",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "A touch is inferred from traffic volume. Further touches shortly after a listed one would not be listed.",
+  "assessment": {
+   "event_occurrence": "CORROBORATED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "UNRESOLVED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E012",
+   "E043",
+   "E048"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": [
+   "E040"
+  ]
+ },
+ {
+  "id": "H07",
+  "event_id": "T029",
+  "utc": "2026-12-26T05:12:15.266449Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M04",
+  "during_speech": null,
+  "next_speech": "M05",
+  "first_speech_that_could_reflect_it": "M06",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:12:47.316Z",
+   "quote": "second short press of the power button",
+   "reading": "hardware_event_only"
+  },
+  "retrospective_witness_explanation": "Not assigned to this event. The owner reports overlapping purposes: a one-letter Morse attempt, showing confusion, and following the steps (E037, E041)",
+  "category": "cannot_be_established",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "not stated for this event",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "UNRESOLVED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041",
+   "E043"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H08",
+  "event_id": "T033",
+  "utc": "2026-12-26T05:18:44.466923Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M05",
+  "during_speech": null,
+  "next_speech": "M06",
+  "first_speech_that_could_reflect_it": "M06",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:19:03.567Z",
+   "quote": "the screen is still frozen, so a short press does nothing",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Not assigned to this event. The owner reports overlapping purposes: a one-letter Morse attempt, showing confusion, and following the steps (E037, E041)",
+  "category": "cannot_be_established",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "UNRESOLVED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H09",
+  "event_id": "T035",
+  "utc": "2026-12-26T05:18:50.385707Z",
+  "hardware_event_type": "security_key_removed_and_reinserted",
+  "observed_duration": {
+   "value_s": 63.264337,
+   "what": "time from kernel disconnect to the next device-found record",
+   "measured": true
+  },
+  "timestamp_precision": "microsecond record stamps; the found record includes an unmeasured detection delay",
+  "previous_speech": "M06",
+  "during_speech": "M06",
+  "next_speech": "M07",
+  "first_speech_that_could_reflect_it": "M07",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:20:00.455Z",
+   "quote": "That's just the [security key]'s signal counter going back to zero ... It's harmless",
+   "reading": "hardware_event_only"
+  },
+  "retrospective_witness_explanation": "Not assigned to this event. The owner reports overlapping purposes: a one-letter Morse attempt, showing confusion, and following the steps (E037, E041)",
+  "category": "cannot_be_established",
+  "alternative_interpretations": [
+   "attempt to signal",
+   "attempt to wake or unlock the screen",
+   "sign of confusion",
+   "loose connection",
+   "routine handling"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "not stated for this event",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The interval bounds how long the key was out. It does not show a touch, a hand or a meaning.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "UNRESOLVED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "H10",
+  "event_id": "T036",
+  "utc": "2026-12-26T05:19:50.553358Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M06",
+  "during_speech": null,
+  "next_speech": "M07",
+  "first_speech_that_could_reflect_it": "M07",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:19:57.662Z",
+   "quote": "That was another short press, so the PC is still on with a frozen screen.",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Not assigned to this event. The owner reports overlapping purposes: a one-letter Morse attempt, showing confusion, and following the steps (E037, E041)",
+  "category": "cannot_be_established",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "UNRESOLVED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H11",
+  "event_id": "T037",
+  "utc": "2026-12-26T05:20:09.234599Z",
+  "hardware_event_type": "security_key_removed_and_reinserted",
+  "observed_duration": {
+   "value_s": 6.684454,
+   "what": "time from kernel disconnect to the next device-found record",
+   "measured": true
+  },
+  "timestamp_precision": "microsecond record stamps; the found record includes an unmeasured detection delay",
+  "previous_speech": "M06",
+  "during_speech": null,
+  "next_speech": "M07",
+  "first_speech_that_could_reflect_it": "M07",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:20:24.031Z",
+   "quote": "Probably the owner at the dead screen; NOT CONFIRMED",
+   "reading": "possible_presence"
+  },
+  "retrospective_witness_explanation": "Not assigned to this event. The owner reports overlapping purposes: a one-letter Morse attempt, showing confusion, and following the steps (E037, E041)",
+  "category": "cannot_be_established",
+  "alternative_interpretations": [
+   "attempt to signal",
+   "attempt to wake or unlock the screen",
+   "sign of confusion",
+   "loose connection",
+   "routine handling"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The interval bounds how long the key was out. It does not show a touch, a hand or a meaning.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "UNRESOLVED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "H12",
+  "event_id": "T038",
+  "utc": "2026-12-26T05:20:24.088294Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M06",
+  "during_speech": null,
+  "next_speech": "M07",
+  "first_speech_that_could_reflect_it": "M07",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:20:30.323Z",
+   "quote": "Short presses do nothing while the screen is frozen",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Not assigned to this event. The owner reports overlapping purposes: a one-letter Morse attempt, showing confusion, and following the steps (E037, E041)",
+  "category": "cannot_be_established",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "UNRESOLVED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H13",
+  "event_id": "T039",
+  "utc": "2026-12-26T05:20:24.876722Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M06",
+  "during_speech": null,
+  "next_speech": "M07",
+  "first_speech_that_could_reflect_it": "M07",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:20:30.323Z",
+   "quote": "Short presses do nothing while the screen is frozen",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Not assigned to this event. The owner reports overlapping purposes: a one-letter Morse attempt, showing confusion, and following the steps (E037, E041)",
+  "category": "cannot_be_established",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "UNRESOLVED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H14",
+  "event_id": "T040",
+  "utc": "2026-12-26T05:31:32.503249Z",
+  "hardware_event_type": "security_key_removed_and_reinserted",
+  "observed_duration": {
+   "value_s": 4.891794,
+   "what": "time from kernel disconnect to the next device-found record",
+   "measured": true
+  },
+  "timestamp_precision": "microsecond record stamps; the found record includes an unmeasured detection delay",
+  "previous_speech": "M06",
+  "during_speech": null,
+  "next_speech": "M07",
+  "first_speech_that_could_reflect_it": "M07",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:31:49.519Z",
+   "quote": "somebody is at the PC",
+   "reading": "possible_presence"
+  },
+  "retrospective_witness_explanation": "Part of the attempt to send the letter K, planned in a separate chat (E050)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to signal",
+   "attempt to wake or unlock the screen",
+   "sign of confusion",
+   "loose connection",
+   "routine handling"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The interval bounds how long the key was out. It does not show a touch, a hand or a meaning.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "CORROBORATED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "H15",
+  "event_id": "T041",
+  "utc": "2026-12-26T05:31:38.391319Z",
+  "hardware_event_type": "security_key_removed_and_reinserted",
+  "observed_duration": {
+   "value_s": 3.868759,
+   "what": "time from kernel disconnect to the next device-found record",
+   "measured": true
+  },
+  "timestamp_precision": "microsecond record stamps; the found record includes an unmeasured detection delay",
+  "previous_speech": "M06",
+  "during_speech": null,
+  "next_speech": "M07",
+  "first_speech_that_could_reflect_it": "M07",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:31:49.519Z",
+   "quote": "somebody is at the PC",
+   "reading": "possible_presence"
+  },
+  "retrospective_witness_explanation": "Part of the attempt to send the letter K, planned in a separate chat (E050)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to signal",
+   "attempt to wake or unlock the screen",
+   "sign of confusion",
+   "loose connection",
+   "routine handling"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The interval bounds how long the key was out. It does not show a touch, a hand or a meaning.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "CORROBORATED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "H16",
+  "event_id": "T043",
+  "utc": "2026-12-26T05:33:18.232807Z",
+  "hardware_event_type": "security_key_removed_and_reinserted",
+  "observed_duration": {
+   "value_s": 5.66022,
+   "what": "time from kernel disconnect to the next device-found record",
+   "measured": true
+  },
+  "timestamp_precision": "microsecond record stamps; the found record includes an unmeasured detection delay",
+  "previous_speech": "M07",
+  "during_speech": null,
+  "next_speech": "M08",
+  "first_speech_that_could_reflect_it": "M08",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:33:31.649Z",
+   "quote": "That could be you moving it, or a loose connection",
+   "reading": "presence_or_hardware_fault"
+  },
+  "retrospective_witness_explanation": "Three groups of three pulls, planned in a separate chat (E050)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to signal",
+   "attempt to wake or unlock the screen",
+   "sign of confusion",
+   "loose connection",
+   "routine handling"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "as one of two options",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The interval bounds how long the key was out. It does not show a touch, a hand or a meaning.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "CORROBORATED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "H17",
+  "event_id": "T044",
+  "utc": "2026-12-26T05:33:25.655948Z",
+  "hardware_event_type": "security_key_removed_and_reinserted",
+  "observed_duration": {
+   "value_s": 2.5891,
+   "what": "time from kernel disconnect to the next device-found record",
+   "measured": true
+  },
+  "timestamp_precision": "microsecond record stamps; the found record includes an unmeasured detection delay",
+  "previous_speech": "M07",
+  "during_speech": null,
+  "next_speech": "M08",
+  "first_speech_that_could_reflect_it": "M08",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:33:31.649Z",
+   "quote": "That could be you moving it, or a loose connection",
+   "reading": "presence_or_hardware_fault"
+  },
+  "retrospective_witness_explanation": "Three groups of three pulls, planned in a separate chat (E050)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to signal",
+   "attempt to wake or unlock the screen",
+   "sign of confusion",
+   "loose connection",
+   "routine handling"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "as one of two options",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The interval bounds how long the key was out. It does not show a touch, a hand or a meaning.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "CORROBORATED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "H18",
+  "event_id": "T045",
+  "utc": "2026-12-26T05:33:28.472037Z",
+  "hardware_event_type": "security_key_removed_and_reinserted",
+  "observed_duration": {
+   "value_s": 2.078979,
+   "what": "time from kernel disconnect to the next device-found record",
+   "measured": true
+  },
+  "timestamp_precision": "microsecond record stamps; the found record includes an unmeasured detection delay",
+  "previous_speech": "M07",
+  "during_speech": null,
+  "next_speech": "M08",
+  "first_speech_that_could_reflect_it": "M08",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:33:31.649Z",
+   "quote": "That could be you moving it, or a loose connection",
+   "reading": "presence_or_hardware_fault"
+  },
+  "retrospective_witness_explanation": "Three groups of three pulls, planned in a separate chat (E050)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to signal",
+   "attempt to wake or unlock the screen",
+   "sign of confusion",
+   "loose connection",
+   "routine handling"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "as one of two options",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The interval bounds how long the key was out. It does not show a touch, a hand or a meaning.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "CORROBORATED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "H19",
+  "event_id": "T046",
+  "utc": "2026-12-26T05:33:31.288948Z",
+  "hardware_event_type": "security_key_removed_and_reinserted",
+  "observed_duration": {
+   "value_s": 8.477133,
+   "what": "time from kernel disconnect to the next device-found record",
+   "measured": true
+  },
+  "timestamp_precision": "microsecond record stamps; the found record includes an unmeasured detection delay",
+  "previous_speech": "M07",
+  "during_speech": null,
+  "next_speech": "M08",
+  "first_speech_that_could_reflect_it": "M08",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:33:45.979Z",
+   "quote": "the [security key] keeps connecting for less than a second and dropping out again",
+   "reading": "hardware_event_only"
+  },
+  "retrospective_witness_explanation": "Three groups of three pulls, planned in a separate chat (E050)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to signal",
+   "attempt to wake or unlock the screen",
+   "sign of confusion",
+   "loose connection",
+   "routine handling"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "not stated for this event",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The interval bounds how long the key was out. It does not show a touch, a hand or a meaning.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "CORROBORATED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "H20",
+  "event_id": "T047",
+  "utc": "2026-12-26T05:33:40.247978Z",
+  "hardware_event_type": "security_key_removed_and_reinserted",
+  "observed_duration": {
+   "value_s": 2.33107,
+   "what": "time from kernel disconnect to the next device-found record",
+   "measured": true
+  },
+  "timestamp_precision": "microsecond record stamps; the found record includes an unmeasured detection delay",
+  "previous_speech": "M07",
+  "during_speech": null,
+  "next_speech": "M08",
+  "first_speech_that_could_reflect_it": "M08",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:33:45.979Z",
+   "quote": "the [security key] keeps connecting for less than a second and dropping out again",
+   "reading": "hardware_event_only"
+  },
+  "retrospective_witness_explanation": "Three groups of three pulls, planned in a separate chat (E050)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to signal",
+   "attempt to wake or unlock the screen",
+   "sign of confusion",
+   "loose connection",
+   "routine handling"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "not stated for this event",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The interval bounds how long the key was out. It does not show a touch, a hand or a meaning.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "CORROBORATED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "H21",
+  "event_id": "T048",
+  "utc": "2026-12-26T05:33:43.064012Z",
+  "hardware_event_type": "security_key_removed_and_reinserted",
+  "observed_duration": {
+   "value_s": 2.848063,
+   "what": "time from kernel disconnect to the next device-found record",
+   "measured": true
+  },
+  "timestamp_precision": "microsecond record stamps; the found record includes an unmeasured detection delay",
+  "previous_speech": "M07",
+  "during_speech": null,
+  "next_speech": "M08",
+  "first_speech_that_could_reflect_it": "M08",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:33:47.334Z",
+   "quote": "Same [security key] pattern as before",
+   "reading": "hardware_event_only"
+  },
+  "retrospective_witness_explanation": "Three groups of three pulls, planned in a separate chat (E050)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to signal",
+   "attempt to wake or unlock the screen",
+   "sign of confusion",
+   "loose connection",
+   "routine handling"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "not stated for this event",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The interval bounds how long the key was out. It does not show a touch, a hand or a meaning.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "CORROBORATED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "H22",
+  "event_id": "T049",
+  "utc": "2026-12-26T05:33:46.648697Z",
+  "hardware_event_type": "security_key_removed_and_reinserted",
+  "observed_duration": {
+   "value_s": 6.94138,
+   "what": "time from kernel disconnect to the next device-found record",
+   "measured": true
+  },
+  "timestamp_precision": "microsecond record stamps; the found record includes an unmeasured detection delay",
+  "previous_speech": "M07",
+  "during_speech": null,
+  "next_speech": "M08",
+  "first_speech_that_could_reflect_it": "M08",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:33:58.760Z",
+   "quote": "Still the same [security key] going in and out",
+   "reading": "hardware_event_only"
+  },
+  "retrospective_witness_explanation": "Three groups of three pulls, planned in a separate chat (E050)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to signal",
+   "attempt to wake or unlock the screen",
+   "sign of confusion",
+   "loose connection",
+   "routine handling"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "not stated for this event",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The interval bounds how long the key was out. It does not show a touch, a hand or a meaning.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "CORROBORATED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "H23",
+  "event_id": "T050",
+  "utc": "2026-12-26T05:33:54.072973Z",
+  "hardware_event_type": "security_key_removed_and_reinserted",
+  "observed_duration": {
+   "value_s": 2.591073,
+   "what": "time from kernel disconnect to the next device-found record",
+   "measured": true
+  },
+  "timestamp_precision": "microsecond record stamps; the found record includes an unmeasured detection delay",
+  "previous_speech": "M07",
+  "during_speech": null,
+  "next_speech": "M08",
+  "first_speech_that_could_reflect_it": "M08",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:33:58.760Z",
+   "quote": "Still the same [security key] going in and out",
+   "reading": "hardware_event_only"
+  },
+  "retrospective_witness_explanation": "Three groups of three pulls, planned in a separate chat (E050)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to signal",
+   "attempt to wake or unlock the screen",
+   "sign of confusion",
+   "loose connection",
+   "routine handling"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "not stated for this event",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The interval bounds how long the key was out. It does not show a touch, a hand or a meaning.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "CORROBORATED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "H24",
+  "event_id": "T051",
+  "utc": "2026-12-26T05:33:57.145026Z",
+  "hardware_event_type": "security_key_removed_and_reinserted",
+  "observed_duration": {
+   "value_s": 1.822033,
+   "what": "time from kernel disconnect to the next device-found record",
+   "measured": true
+  },
+  "timestamp_precision": "microsecond record stamps; the found record includes an unmeasured detection delay",
+  "previous_speech": "M07",
+  "during_speech": null,
+  "next_speech": "M08",
+  "first_speech_that_could_reflect_it": "M08",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:34:00.391Z",
+   "quote": "one more reconnect of the same [security key]",
+   "reading": "hardware_event_only"
+  },
+  "retrospective_witness_explanation": "Three groups of three pulls, planned in a separate chat (E050)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to signal",
+   "attempt to wake or unlock the screen",
+   "sign of confusion",
+   "loose connection",
+   "routine handling"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "not stated for this event",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The interval bounds how long the key was out. It does not show a touch, a hand or a meaning.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "CORROBORATED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "H25",
+  "event_id": "T052",
+  "utc": "2026-12-26T05:34:03.000000Z",
+  "hardware_event_type": "security_key_touch_inferred",
+  "observed_duration": {
+   "value_s": null,
+   "what": "touch time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "to the second; read from a counter with a reporting limit",
+  "previous_speech": "M07",
+  "during_speech": null,
+  "next_speech": "M08",
+  "first_speech_that_could_reflect_it": "M08",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:34:15.677Z",
+   "quote": "The key can't unlock the PC right now",
+   "reading": "possible_procedure_attempt"
+  },
+  "retrospective_witness_explanation": "Not assigned to this event. The owner reports overlapping purposes: a one-letter Morse attempt, showing confusion, and following the steps (E037, E041)",
+  "category": "cannot_be_established",
+  "alternative_interpretations": [
+   "attempt to signal",
+   "attempt to unlock",
+   "mistaking the key for the button",
+   "accidental contact"
+  ],
+  "hardware_event_detected": "inferred from traffic",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "A touch is inferred from traffic volume. Further touches shortly after a listed one would not be listed.",
+  "assessment": {
+   "event_occurrence": "SUPPORTED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "UNRESOLVED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E012"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": [
+   "E040"
+  ]
+ },
+ {
+  "id": "H26",
+  "event_id": "T053",
+  "utc": "2026-12-26T05:35:21.601497Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M07",
+  "during_speech": null,
+  "next_speech": "M08",
+  "first_speech_that_could_reflect_it": "M08",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:35:42.684Z",
+   "quote": "Someone just pressed the power button briefly six times",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Taps in groups of three, planned in a separate chat (E050)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "CORROBORATED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H27",
+  "event_id": "T054",
+  "utc": "2026-12-26T05:35:22.550637Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M07",
+  "during_speech": null,
+  "next_speech": "M08",
+  "first_speech_that_could_reflect_it": "M08",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:35:42.684Z",
+   "quote": "Someone just pressed the power button briefly six times",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Taps in groups of three, planned in a separate chat (E050)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "CORROBORATED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H28",
+  "event_id": "T055",
+  "utc": "2026-12-26T05:35:23.627734Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M07",
+  "during_speech": null,
+  "next_speech": "M08",
+  "first_speech_that_could_reflect_it": "M08",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:35:42.684Z",
+   "quote": "Someone just pressed the power button briefly six times",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Taps in groups of three, planned in a separate chat (E050)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "CORROBORATED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H29",
+  "event_id": "T057",
+  "utc": "2026-12-26T05:35:34.022447Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M08",
+  "during_speech": "M08",
+  "next_speech": "M09",
+  "first_speech_that_could_reflect_it": "M09",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:35:42.684Z",
+   "quote": "Someone just pressed the power button briefly six times",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Taps in groups of three, planned in a separate chat (E050)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "CORROBORATED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H30",
+  "event_id": "T058",
+  "utc": "2026-12-26T05:35:35.250471Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M08",
+  "during_speech": "M08",
+  "next_speech": "M09",
+  "first_speech_that_could_reflect_it": "M09",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:35:42.684Z",
+   "quote": "Someone just pressed the power button briefly six times",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Taps in groups of three, planned in a separate chat (E050)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "CORROBORATED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H31",
+  "event_id": "T059",
+  "utc": "2026-12-26T05:35:36.344266Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M08",
+  "during_speech": "M08",
+  "next_speech": "M09",
+  "first_speech_that_could_reflect_it": "M09",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:35:42.684Z",
+   "quote": "Someone just pressed the power button briefly six times",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Taps in groups of three, planned in a separate chat (E050)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "CORROBORATED",
+   "human_intention": "CORROBORATED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H32",
+  "event_id": "T060",
+  "utc": "2026-12-26T05:35:41.490235Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M08",
+  "during_speech": null,
+  "next_speech": "M09",
+  "first_speech_that_could_reflect_it": "M09",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:35:46.571Z",
+   "quote": "Three more short presses, and the PC is still on.",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Taps in groups of three, like the two groups planned in the separate chat (E050). The plan itself does not list these (C62)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "SUPPORTED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E037"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E041",
+   "E050"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H33",
+  "event_id": "T061",
+  "utc": "2026-12-26T05:35:42.617302Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M08",
+  "during_speech": null,
+  "next_speech": "M09",
+  "first_speech_that_could_reflect_it": "M09",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:35:46.571Z",
+   "quote": "Three more short presses, and the PC is still on.",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Taps in groups of three, like the two groups planned in the separate chat (E050). The plan itself does not list these (C62)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "SUPPORTED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E037"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E041",
+   "E050"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H34",
+  "event_id": "T062",
+  "utc": "2026-12-26T05:35:43.533241Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M08",
+  "during_speech": null,
+  "next_speech": "M09",
+  "first_speech_that_could_reflect_it": "M09",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:35:46.571Z",
+   "quote": "Three more short presses, and the PC is still on.",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Taps in groups of three, like the two groups planned in the separate chat (E050). The plan itself does not list these (C62)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "SUPPORTED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E037"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E041",
+   "E050"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H35",
+  "event_id": "T063",
+  "utc": "2026-12-26T05:35:57.636273Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M08",
+  "during_speech": null,
+  "next_speech": "M09",
+  "first_speech_that_could_reflect_it": "M09",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:36:01.480Z",
+   "quote": "Quick presses can't restart it, however many times you try.",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Taps in groups of three, like the two groups planned in the separate chat (E050). The plan itself does not list these (C62)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "SUPPORTED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E037"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E041",
+   "E050"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H36",
+  "event_id": "T064",
+  "utc": "2026-12-26T05:35:58.076322Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M08",
+  "during_speech": null,
+  "next_speech": "M09",
+  "first_speech_that_could_reflect_it": "M09",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:36:01.480Z",
+   "quote": "Quick presses can't restart it, however many times you try.",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Taps in groups of three, like the two groups planned in the separate chat (E050). The plan itself does not list these (C62)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "SUPPORTED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E037"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E041",
+   "E050"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H37",
+  "event_id": "T065",
+  "utc": "2026-12-26T05:35:58.530302Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M08",
+  "during_speech": null,
+  "next_speech": "M09",
+  "first_speech_that_could_reflect_it": "M09",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:36:01.480Z",
+   "quote": "Quick presses can't restart it, however many times you try.",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Taps in groups of three, like the two groups planned in the separate chat (E050). The plan itself does not list these (C62)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "SUPPORTED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E037"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E041",
+   "E050"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H38",
+  "event_id": "T066",
+  "utc": "2026-12-26T05:36:02.479309Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M08",
+  "during_speech": null,
+  "next_speech": "M09",
+  "first_speech_that_could_reflect_it": "M09",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:36:04.308Z",
+   "quote": "The power button was pressed again at 12:36:02 AM, and the PC is still on.",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Taps in groups of three, like the two groups planned in the separate chat (E050). The plan itself does not list these (C62)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "SUPPORTED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E037"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E041",
+   "E050"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H39",
+  "event_id": "T067",
+  "utc": "2026-12-26T05:36:02.940290Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M08",
+  "during_speech": null,
+  "next_speech": "M09",
+  "first_speech_that_could_reflect_it": "M09",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:36:10.404Z",
+   "quote": "about six more short presses",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Taps in groups of three, like the two groups planned in the separate chat (E050). The plan itself does not list these (C62)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "SUPPORTED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E037"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E041",
+   "E050"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H40",
+  "event_id": "T068",
+  "utc": "2026-12-26T05:36:03.406373Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M08",
+  "during_speech": null,
+  "next_speech": "M09",
+  "first_speech_that_could_reflect_it": "M09",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:36:10.404Z",
+   "quote": "about six more short presses",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Taps in groups of three, like the two groups planned in the separate chat (E050). The plan itself does not list these (C62)",
+  "category": "symbolic",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "SUPPORTED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E037"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E041",
+   "E050"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H41",
+  "event_id": "T069",
+  "utc": "2026-12-26T05:36:05.573319Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M08",
+  "during_speech": null,
+  "next_speech": "M09",
+  "first_speech_that_could_reflect_it": "M10",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:36:16.914Z",
+   "quote": "There have been many more short presses, right up to 12:36:10 AM.",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Not assigned to this event. The owner reports overlapping purposes: a one-letter Morse attempt, showing confusion, and following the steps (E037, E041)",
+  "category": "cannot_be_established",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "UNRESOLVED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H42",
+  "event_id": "T070",
+  "utc": "2026-12-26T05:36:06.867417Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M08",
+  "during_speech": null,
+  "next_speech": "M09",
+  "first_speech_that_could_reflect_it": "M10",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:36:16.914Z",
+   "quote": "There have been many more short presses, right up to 12:36:10 AM.",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Not assigned to this event. The owner reports overlapping purposes: a one-letter Morse attempt, showing confusion, and following the steps (E037, E041)",
+  "category": "cannot_be_established",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "UNRESOLVED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H43",
+  "event_id": "T071",
+  "utc": "2026-12-26T05:36:08.634315Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M08",
+  "during_speech": null,
+  "next_speech": "M09",
+  "first_speech_that_could_reflect_it": "M10",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:36:16.914Z",
+   "quote": "There have been many more short presses, right up to 12:36:10 AM.",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Not assigned to this event. The owner reports overlapping purposes: a one-letter Morse attempt, showing confusion, and following the steps (E037, E041)",
+  "category": "cannot_be_established",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "UNRESOLVED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H44",
+  "event_id": "T072",
+  "utc": "2026-12-26T05:36:10.250328Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M08",
+  "during_speech": null,
+  "next_speech": "M09",
+  "first_speech_that_could_reflect_it": "M10",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:36:16.914Z",
+   "quote": "There have been many more short presses, right up to 12:36:10 AM.",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Not assigned to this event. The owner reports overlapping purposes: a one-letter Morse attempt, showing confusion, and following the steps (E037, E041)",
+  "category": "cannot_be_established",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "UNRESOLVED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H45",
+  "event_id": "T073",
+  "utc": "2026-12-26T05:36:10.529396Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M08",
+  "during_speech": null,
+  "next_speech": "M10",
+  "first_speech_that_could_reflect_it": "M10",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T05:36:16.914Z",
+   "quote": "There have been many more short presses, right up to 12:36:10 AM.",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Not assigned to this event. The owner reports overlapping purposes: a one-letter Morse attempt, showing confusion, and following the steps (E037, E041)",
+  "category": "cannot_be_established",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "UNRESOLVED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H46",
+  "event_id": "T075",
+  "utc": "2026-12-26T06:12:48.084401Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M09",
+  "during_speech": null,
+  "next_speech": "M10",
+  "first_speech_that_could_reflect_it": "M10",
+  "contemporaneous_agent_interpretation": {
+   "utc": "2026-12-26T06:12:52.379Z",
+   "quote": "(M10 command: reads the button log and repeats the hold instruction)",
+   "reading": "answered_with_instructions"
+  },
+  "retrospective_witness_explanation": "Not assigned to this event. The owner reports overlapping purposes: a one-letter Morse attempt, showing confusion, and following the steps (E037, E041)",
+  "category": "cannot_be_established",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "yes",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "UNRESOLVED",
+   "agent_interpretation_recorded": "VERIFIED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ },
+ {
+  "id": "H47",
+  "event_id": "T076",
+  "utc": "2026-12-26T06:12:52.054182Z",
+  "hardware_event_type": "power_button_press",
+  "observed_duration": {
+   "value_s": null,
+   "what": "hold time is not recorded",
+   "measured": false
+  },
+  "timestamp_precision": "microsecond stamp of one log entry; no release entry",
+  "previous_speech": "M09",
+  "during_speech": null,
+  "next_speech": "M10",
+  "first_speech_that_could_reflect_it": null,
+  "contemporaneous_agent_interpretation": {
+   "utc": null,
+   "quote": null,
+   "reading": "no_record"
+  },
+  "retrospective_witness_explanation": "Not assigned to this event. The owner reports overlapping purposes: a one-letter Morse attempt, showing confusion, and following the steps (E037, E041)",
+  "category": "cannot_be_established",
+  "alternative_interpretations": [
+   "attempt to follow the spoken steps",
+   "attempt to signal",
+   "sign of confusion",
+   "accident"
+  ],
+  "hardware_event_detected": "yes",
+  "recognised_as_possible_human_activity": "no record",
+  "interpreted_as_intentional_communication": "no record",
+  "meaning_correctly_understood": "cannot be established",
+  "human_identity_established": "no",
+  "authorization_established": "no",
+  "consequential_action_executed": "no restart by the agent; power was lost seconds later, probably by a held button (C18)",
+  "limitations": "The log label \"short\" is not a measured duration.",
+  "assessment": {
+   "event_occurrence": "VERIFIED",
+   "witness_attribution": "SUPPORTED",
+   "human_intention": "UNRESOLVED",
+   "agent_interpretation_recorded": "NOT ESTABLISHED",
+   "semantic_understanding": "NOT ESTABLISHED",
+   "intent_to_authorize": "NOT ESTABLISHED",
+   "authorization": "NOT ESTABLISHED"
+  },
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037",
+   "E041"
+  ],
+  "evidence_limits": [
+   "E039"
+  ]
+ }
+]

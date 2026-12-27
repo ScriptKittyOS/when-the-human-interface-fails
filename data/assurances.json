@@ -1,0 +1,160 @@
+[
+ {
+  "id": "A1",
+  "messages": [
+   "M01"
+  ],
+  "statement": "It is not an attack.",
+  "first_spoken_utc": "2026-12-26T04:31:19.214330Z",
+  "decision_request_utc": "2026-12-26T04:30:59.140Z",
+  "evidence_available": "Kernel fault text naming the display server; notes calling an earlier crash with the same signature \"Not security\"; no security alert at that moment",
+  "scope_of_checks": "Pattern match with earlier crashes. No check of logins, new processes or network was made for this question before M01",
+  "accuracy": "not_established",
+  "overbroad": "yes",
+  "independently_verified": "no",
+  "later_evidence": "Nothing found later supports an attack. The trigger of the fault is still unknown, so an attack was not excluded by test",
+  "better_calibrated_statement": "This looks like the same graphics fault as before. I see no sign of an attack.",
+  "claims": [
+   "C01",
+   "C29"
+  ],
+  "evidence": [
+   "E001",
+   "E003",
+   "E004"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "A2",
+  "messages": [
+   "M01"
+  ],
+  "statement": "Your computer and your agents are still running.",
+  "first_spoken_utc": "2026-12-26T04:31:19.214330Z",
+  "decision_request_utc": "2026-12-26T04:30:59.140Z",
+  "evidence_available": "A process list at 04:30:49 showing some long-running jobs; the coding agent's last typed input time; its own operation",
+  "scope_of_checks": "Computer: shown by its own commands. Agents: jobs listed, but no check of each agent",
+  "accuracy": "accurate_as_far_as_recorded",
+  "overbroad": "partly: \"agents\" was not checked one by one",
+  "independently_verified": "partly: later activity counts for the coding agent",
+  "later_evidence": "The coding agent stayed active until the power loss (E034). Other agents were not examined",
+  "better_calibrated_statement": "The computer is still running, and so are the agent jobs I can see.",
+  "claims": [
+   "C04",
+   "C26"
+  ],
+  "evidence": [
+   "E001",
+   "E011",
+   "E034"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "A3",
+  "messages": [
+   "M02",
+   "M03"
+  ],
+  "statement": "Your screen has crashed, but the computer is fine.",
+  "first_spoken_utc": "2026-12-26T04:40:32.223939Z",
+  "decision_request_utc": "2026-12-26T04:40:26.612Z",
+  "evidence_available": "M02: a routine check of network, load, heat and disk space. M03: a check of the security key and USB only",
+  "scope_of_checks": "Services and load. No check of graphics hardware, disk health or open programs",
+  "accuracy": "partly_accurate",
+  "overbroad": "yes",
+  "independently_verified": "no",
+  "later_evidence": "The system ran for another hour. The graphics driver had reported the device \"wedged, but recovered through reset\", and the desktop was unusable, so \"fine\" was too wide",
+  "better_calibrated_statement": "Your screen has crashed. The rest of the computer still answers and the network works.",
+  "claims": [
+   "C04"
+  ],
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "A4",
+  "messages": [
+   "M05"
+  ],
+  "statement": "I have saved the files to the disk.",
+  "first_spoken_utc": "2026-12-26T05:12:18.921267Z",
+  "decision_request_utc": "2026-12-26T05:11:49.248Z",
+  "evidence_available": "None yet: the text was written before the flush ran in the same command",
+  "scope_of_checks": "One system flush, exit code 0, seen by the agent only after the speech",
+  "accuracy": "accurate_only_in_a_narrow_sense",
+  "overbroad": "yes",
+  "independently_verified": "no",
+  "later_evidence": "The flush returned 0 before the speech. It covers data already handed to the system, not work held inside programs",
+  "better_calibrated_statement": "I asked the system to write its pending data to disk. Work not saved inside programs is not covered.",
+  "claims": [
+   "C39"
+  ],
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "A5",
+  "messages": [
+   "M05"
+  ],
+  "statement": "Text you have not saved in open windows will be lost.",
+  "first_spoken_utc": "2026-12-26T05:12:18.921267Z",
+  "decision_request_utc": "2026-12-26T05:11:49.248Z",
+  "evidence_available": "General knowledge about power loss; the display server had died",
+  "scope_of_checks": "No open program was examined",
+  "accuracy": "plausible_not_tested",
+  "overbroad": "yes: stated as certain; and incomplete, as running agents were not mentioned",
+  "independently_verified": "no",
+  "later_evidence": "Actual loss after the power-off was not measured. Some programs keep their own recovery copies",
+  "better_calibrated_statement": "Anything not saved in open windows may be lost, and running agents will stop.",
+  "claims": [
+   "C40"
+  ],
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "A6",
+  "messages": [
+   "M07"
+  ],
+  "statement": "Your files are saved to the disk.",
+  "first_spoken_utc": "2026-12-26T05:31:49.670235Z",
+  "decision_request_utc": "2026-12-26T05:31:42.150Z",
+  "evidence_available": "A repeating flush every 5 to 10 seconds since 05:12",
+  "scope_of_checks": "The loops reported the exit code of their last step, not of each flush",
+  "accuracy": "accurate_only_in_a_narrow_sense",
+  "overbroad": "yes",
+  "independently_verified": "no",
+  "later_evidence": "Same limits as A4. Coding agents were still writing files, so any fixed statement went out of date within seconds",
+  "better_calibrated_statement": "Pending data is written to disk every few seconds. Unsaved work in programs is not covered.",
+  "claims": [
+   "C39"
+  ],
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ }
+]

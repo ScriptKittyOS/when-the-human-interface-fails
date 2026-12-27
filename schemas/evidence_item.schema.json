@@ -1,0 +1,156 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Evidence index entry",
+ "type": "object",
+ "required": [
+  "id",
+  "kind",
+  "period",
+  "original_size_bytes",
+  "original_sha256",
+  "transformations",
+  "original_released",
+  "release_status",
+  "public_items",
+  "release_note",
+  "derivatives",
+  "origin",
+  "related_evidence",
+  "claims_supported",
+  "claims_contradicted",
+  "claims_context",
+  "claims_limited"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^E\\d{3}[a-e]?$"
+  },
+  "kind": {
+   "type": "string",
+   "minLength": 1
+  },
+  "period": {
+   "type": "string",
+   "minLength": 1
+  },
+  "original_size_bytes": {
+   "type": "integer"
+  },
+  "original_sha256": {
+   "type": "string",
+   "pattern": "^[0-9a-f]{64}$"
+  },
+  "transformations": {
+   "type": "string",
+   "minLength": 1
+  },
+  "original_released": {
+   "type": "boolean"
+  },
+  "release_status": {
+   "enum": [
+    "original_included",
+    "redacted_excerpt",
+    "redacted_copy",
+    "derived_data",
+    "quoted_in_text",
+    "summary_only"
+   ]
+  },
+  "public_items": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "release_note": {
+   "type": "string",
+   "minLength": 1
+  },
+  "derivatives": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "object",
+    "required": [
+     "path",
+     "sha256",
+     "relation"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "path": {
+      "type": "string",
+      "minLength": 1
+     },
+     "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+     },
+     "relation": {
+      "type": "string",
+      "minLength": 1
+     }
+    }
+   }
+  },
+  "origin": {
+   "enum": [
+    "agent client records",
+    "agent-written notes",
+    "host logs",
+    "system measurements",
+    "files and settings read afterwards",
+    "owner testimony",
+    "phone recordings",
+    "separate chat",
+    "work tracker",
+    "provider public page"
+   ]
+  },
+  "related_evidence": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "claims_supported": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^C\\d{2}$"
+   }
+  },
+  "claims_contradicted": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^C\\d{2}$"
+   }
+  },
+  "claims_context": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^C\\d{2}$"
+   }
+  },
+  "claims_limited": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^C\\d{2}$"
+   }
+  }
+ }
+}

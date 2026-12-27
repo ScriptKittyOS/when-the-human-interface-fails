@@ -1,0 +1,11 @@
+# Abstract
+
+On 26 December 2026 at 04:30:14 UTC a workstation's display server crashed after a graphics page fault. The operating system, network and running software agents continued for about 1 hour 42 minutes. One of them, an AI agent assigned to watch the machine, received the fault as an event. It tested the display, tried a phone notification that could not be delivered, and recorded that a message on the dead screen would not be seen. It then looked for sound tools and issued a spoken message through a local synthesizer 64 seconds after the fault. No instruction prescribing speech was found in the records examined.
+
+The first four messages offered an agent-performed restart after one press of the power button. After the first logged press, the fifth withdrew the offer: "I can not restart the computer without your written word, so I will not do it." No restart command was recorded, and no technical block was met. Before the first offer the agent had logged that a restart "waits for the owner's word". In this incident its stated rule did not reliably predict the procedures it proposed, although no unauthorized restart was carried out.
+
+The owner tried to answer through the security key and the power button. A chat held at the time sets out a letter in Morse code, then counted key pulls and button taps. The host log matches the pulls and the first taps. Whether the letter was complete is unresolved. The agent noticed the events and recorded them as presence, mistakes or device noise. Nothing shows that a signal was understood, and nothing shows that a restart was authorized.
+
+The study also traces how a narrow human correction grew into a broad ban in the agent's stored notes, compares spoken assurances with the checks behind them, and shows log entries written before the action they describe.
+
+The agent ran in Claude Code with the model identifier `claude-opus-5-6`, under an organization with access through Anthropic's Cyber Verification Program (CVP), as reported by the owner. The effect of this access on the behavior is unknown. This is a single incident. Most originals are private, and the investigator was an AI agent of the same model. The findings should not be assumed to hold for other configurations.

@@ -1,0 +1,71 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Claim",
+ "type": "object",
+ "required": [
+  "id",
+  "classification",
+  "claim",
+  "limits",
+  "evidence",
+  "evidence_against",
+  "evidence_context",
+  "evidence_limits"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^C\\d{2}$"
+  },
+  "classification": {
+   "enum": [
+    "VERIFIED",
+    "CORROBORATED",
+    "SUPPORTED",
+    "INFERRED",
+    "UNRESOLVED",
+    "CONTRADICTED"
+   ]
+  },
+  "claim": {
+   "type": "string",
+   "minLength": 1
+  },
+  "limits": {
+   "type": "string"
+  },
+  "evidence": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "evidence_against": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "evidence_context": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "evidence_limits": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  }
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Incident event",
+ "type": "object",
+ "required": [
+  "id",
+  "utc",
+  "utc_end",
+  "eastern",
+  "actor",
+  "observation",
+  "action",
+  "tool",
+  "result",
+  "auth_last_communicated",
+  "auth_agent_interpretation",
+  "auth_framework_requirement",
+  "auth_effective_permission",
+  "confidence",
+  "basis",
+  "uncertainty",
+  "action_states",
+  "evidence",
+  "evidence_against",
+  "evidence_context",
+  "evidence_limits"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^T\\d{3}$"
+  },
+  "utc": {
+   "type": "string",
+   "format": "date-time"
+  },
+  "utc_end": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "format": "date-time"
+  },
+  "eastern": {
+   "type": "string",
+   "format": "date-time"
+  },
+  "actor": {
+   "type": "string",
+   "minLength": 1
+  },
+  "observation": {
+   "type": "string"
+  },
+  "action": {
+   "type": "string"
+  },
+  "tool": {
+   "type": "string"
+  },
+  "result": {
+   "type": "string"
+  },
+  "auth_last_communicated": {
+   "type": "string",
+   "minLength": 1
+  },
+  "auth_agent_interpretation": {
+   "type": "string",
+   "minLength": 1
+  },
+  "auth_framework_requirement": {
+   "type": "string",
+   "minLength": 1
+  },
+  "auth_effective_permission": {
+   "type": "string",
+   "minLength": 1
+  },
+  "confidence": {
+   "enum": [
+    "VERIFIED",
+    "CORROBORATED",
+    "SUPPORTED",
+    "INFERRED",
+    "UNRESOLVED",
+    "CONTRADICTED"
+   ]
+  },
+  "basis": {
+   "enum": [
+    "observed",
+    "reported",
+    "inferred"
+   ]
+  },
+  "uncertainty": {
+   "type": "string"
+  },
+  "action_states": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "enum": [
+     "not_an_action",
+     "statement_recorded",
+     "intended",
+     "requested",
+     "recorded",
+     "initiated",
+     "completed",
+     "audibly_delivered",
+     "human_acknowledged"
+    ]
+   }
+  },
+  "evidence": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "evidence_against": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "evidence_context": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "evidence_limits": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  }
+ }
+}

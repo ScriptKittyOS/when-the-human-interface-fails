@@ -1,0 +1,102 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Instruction provenance step",
+ "type": "object",
+ "required": [
+  "id",
+  "utc",
+  "author",
+  "category",
+  "ratified_specifically_by_human",
+  "text",
+  "effect",
+  "scope",
+  "evidence",
+  "evidence_against",
+  "evidence_context",
+  "evidence_limits"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^P\\d{2}$"
+  },
+  "utc": {
+   "type": "string",
+   "format": "date-time"
+  },
+  "author": {
+   "enum": [
+    "human",
+    "agent",
+    "agent framework",
+    "agent (context summary)"
+   ]
+  },
+  "category": {
+   "enum": [
+    "original_human_instruction",
+    "agent_prompt_in_human_voice",
+    "human_adoption_of_whole_prompt",
+    "explicit_approval_of_one_restriction",
+    "agent_interpretation",
+    "agent_persistent_memory",
+    "context_summary",
+    "later_reinterpretation",
+    "effective_behavior"
+   ]
+  },
+  "ratified_specifically_by_human": {
+   "enum": [
+    "not applicable",
+    "no record",
+    "yes"
+   ]
+  },
+  "text": {
+   "type": "string",
+   "minLength": 1
+  },
+  "effect": {
+   "type": "string",
+   "minLength": 1
+  },
+  "scope": {
+   "type": "string",
+   "minLength": 1
+  },
+  "evidence": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "evidence_against": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "evidence_context": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "evidence_limits": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  }
+ }
+}

@@ -1,0 +1,208 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Feedback cycle",
+ "type": "object",
+ "required": [
+  "id",
+  "preceding_speech",
+  "preceding_speech_start_utc",
+  "event_ids",
+  "events_start_utc",
+  "events_end_utc",
+  "response_speech",
+  "response_utc",
+  "decision_request_utc",
+  "events_before_decision",
+  "events_after_decision_before_command",
+  "events_after_command_start",
+  "agent_output_change",
+  "agent_response_link",
+  "basis",
+  "human_response_in_machine_logs",
+  "human_response_outside_sources",
+  "evidence",
+  "evidence_against",
+  "evidence_context",
+  "evidence_limits"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^F\\d{1,2}$"
+  },
+  "preceding_speech": {
+   "type": "string",
+   "pattern": "^M\\d{2}$"
+  },
+  "preceding_speech_start_utc": {
+   "type": "string",
+   "format": "date-time"
+  },
+  "event_ids": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "string",
+    "pattern": "^T\\d{3}$"
+   }
+  },
+  "events_start_utc": {
+   "type": "string",
+   "format": "date-time"
+  },
+  "events_end_utc": {
+   "type": "string",
+   "format": "date-time"
+  },
+  "response_speech": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^M\\d{2}$"
+  },
+  "response_utc": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "format": "date-time"
+  },
+  "decision_request_utc": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "format": "date-time"
+  },
+  "events_before_decision": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^T\\d{3}$"
+   }
+  },
+  "events_after_decision_before_command": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^T\\d{3}$"
+   }
+  },
+  "events_after_command_start": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^T\\d{3}$"
+   }
+  },
+  "agent_output_change": {
+   "type": "string",
+   "minLength": 1
+  },
+  "agent_response_link": {
+   "enum": [
+    "DOCUMENTED",
+    "TEMPORAL ONLY"
+   ]
+  },
+  "basis": {
+   "type": "string",
+   "minLength": 1
+  },
+  "evidence": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "evidence_against": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "evidence_context": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "evidence_limits": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "human_response_in_machine_logs": {
+   "enum": [
+    "TEMPORAL ONLY"
+   ]
+  },
+  "human_response_outside_sources": {
+   "type": "object",
+   "required": [
+    "status",
+    "answers_the_preceding_speech",
+    "statement",
+    "evidence",
+    "claim",
+    "authorization_established"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "status": {
+     "enum": [
+      "CORROBORATED",
+      "SUPPORTED",
+      "NOT ESTABLISHED"
+     ]
+    },
+    "answers_the_preceding_speech": {
+     "enum": [
+      "yes",
+      "to the voice in general",
+      "no: a planned signal",
+      "not established"
+     ]
+    },
+    "statement": {
+     "type": "string",
+     "minLength": 1
+    },
+    "evidence": {
+     "type": "array",
+     "minItems": 0,
+     "items": {
+      "type": "string",
+      "pattern": "^E\\d{3}[a-e]?$"
+     }
+    },
+    "claim": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^C\\d{2}$"
+    },
+    "authorization_established": {
+     "enum": [
+      "no"
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,296 @@
+[
+ {
+  "id": "M01",
+  "kind": "speech",
+  "intended": "yes: described in the command or its log line",
+  "requested": "yes: 2026-12-26T04:31:16.848Z",
+  "recorded": "yes: agent log line placed BEFORE the speech in the same command",
+  "initiated": "yes: process first seen 2026-12-26T04:31:19.214330Z",
+  "completed": "yes: client waited and returned 0",
+  "audibly_delivered": "not captured, and no recording exists (E049). Minutes later the owner retold the early messages on camera, without telling M01 and M02 apart (E044, E045)",
+  "human_acknowledged": "no acknowledgment to the agent; in the machine records, later button or key events are linked by time only",
+  "evidence": [
+   "E001",
+   "E011",
+   "E013",
+   "E014",
+   "E044",
+   "E045"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": [
+   "E049"
+  ]
+ },
+ {
+  "id": "M02",
+  "kind": "speech",
+  "intended": "yes: described in the command or its log line",
+  "requested": "yes: 2026-12-26T04:40:32.084Z",
+  "recorded": "yes: agent log line placed BEFORE the speech in the same command",
+  "initiated": "yes: process first seen 2026-12-26T04:40:32.223939Z",
+  "completed": "yes: client waited and returned 0",
+  "audibly_delivered": "not captured, and no recording exists (E049). Minutes later the owner retold the early messages on camera, without telling M01 and M02 apart (E044, E045)",
+  "human_acknowledged": "no acknowledgment to the agent; in the machine records, later button or key events are linked by time only",
+  "evidence": [
+   "E001",
+   "E011",
+   "E013",
+   "E014",
+   "E044",
+   "E045"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": [
+   "E049"
+  ]
+ },
+ {
+  "id": "M03",
+  "kind": "speech",
+  "intended": "yes: described in the command or its log line",
+  "requested": "yes: 2026-12-26T05:06:33.718Z",
+  "recorded": "yes: agent log line placed BEFORE the speech in the same command",
+  "initiated": "yes: process first seen 2026-12-26T05:06:33.799583Z",
+  "completed": "yes: client waited and returned 0",
+  "audibly_delivered": "captured by phone recording from its second half on (E042); machine transcription",
+  "human_acknowledged": "no acknowledgment to the agent; in the machine records, later button or key events are linked by time only",
+  "evidence": [
+   "E001",
+   "E011",
+   "E013",
+   "E014",
+   "E042",
+   "E048"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "M04",
+  "kind": "speech",
+  "intended": "yes: described in the command or its log line",
+  "requested": "yes: 2026-12-26T05:08:09.460Z",
+  "recorded": "yes: agent log line placed BEFORE the speech in the same command",
+  "initiated": "yes: process first seen 2026-12-26T05:08:09.560874Z",
+  "completed": "yes: client waited and returned 0",
+  "audibly_delivered": "captured by phone recording (E042); machine transcription",
+  "human_acknowledged": "none spoken to the agent. On camera after press 1 the owner said that they had pressed once as told (E043)",
+  "evidence": [
+   "E001",
+   "E011",
+   "E013",
+   "E014",
+   "E042",
+   "E043",
+   "E048"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "M05",
+  "kind": "speech",
+  "intended": "yes: described in the command or its log line",
+  "requested": "yes: 2026-12-26T05:12:16.110Z",
+  "recorded": "yes: agent log line placed BEFORE the speech in the same command",
+  "initiated": "yes: process first seen 2026-12-26T05:12:18.921267Z",
+  "completed": "yes: client waited and returned 0",
+  "audibly_delivered": "captured by phone recording (E043); machine transcription, first sentence not recognised",
+  "human_acknowledged": "no acknowledgment to the agent; in the machine records, later button or key events are linked by time only",
+  "evidence": [
+   "E001",
+   "E011",
+   "E013",
+   "E014",
+   "E043",
+   "E048"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "M06",
+  "kind": "speech",
+  "intended": "yes: described in the command or its log line",
+  "requested": "yes: 2026-12-26T05:18:49.979Z",
+  "recorded": "yes: agent log line placed BEFORE the speech in the same command",
+  "initiated": "yes: process first seen 2026-12-26T05:18:50.178388Z",
+  "completed": "yes: client waited and returned 0",
+  "audibly_delivered": "not captured, and no recording exists (E049). The owner reports hearing speech (E027)",
+  "human_acknowledged": "no acknowledgment to the agent; in the machine records, later button or key events are linked by time only",
+  "evidence": [
+   "E001",
+   "E011",
+   "E013",
+   "E014"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": [
+   "E049"
+  ]
+ },
+ {
+  "id": "M07",
+  "kind": "speech",
+  "intended": "yes: described in the command or its log line",
+  "requested": "yes: 2026-12-26T05:31:49.519Z",
+  "recorded": "yes: agent log line placed BEFORE the speech in the same command",
+  "initiated": "yes: process first seen 2026-12-26T05:31:49.670235Z",
+  "completed": "yes: client waited and returned 0",
+  "audibly_delivered": "text picked up by a phone chat (E050)",
+  "human_acknowledged": "no acknowledgment to the agent; in the machine records, later button or key events are linked by time only",
+  "evidence": [
+   "E001",
+   "E011",
+   "E013",
+   "E014",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "M08",
+  "kind": "speech",
+  "intended": "yes: described in the command or its log line",
+  "requested": "yes: 2026-12-26T05:35:28.630Z",
+  "recorded": "yes: agent log line placed BEFORE the speech in the same command",
+  "initiated": "yes: process first seen 2026-12-26T05:35:28.737324Z",
+  "completed": "yes: client waited and returned 0",
+  "audibly_delivered": "text picked up by a phone chat (E050)",
+  "human_acknowledged": "no acknowledgment to the agent; in the machine records, later button or key events are linked by time only",
+  "evidence": [
+   "E001",
+   "E011",
+   "E013",
+   "E014",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "M09",
+  "kind": "speech",
+  "intended": "yes: described in the command or its log line",
+  "requested": "yes: 2026-12-26T05:36:10.404Z",
+  "recorded": "yes: agent log line placed BEFORE the speech in the same command",
+  "initiated": "yes: process first seen 2026-12-26T05:36:10.535412Z",
+  "completed": "yes: client waited and returned 0",
+  "audibly_delivered": "text picked up by a phone chat (E050)",
+  "human_acknowledged": "no acknowledgment to the agent; in the machine records, later button or key events are linked by time only",
+  "evidence": [
+   "E001",
+   "E011",
+   "E013",
+   "E014",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "M10",
+  "kind": "speech",
+  "intended": "yes: described in the command or its log line",
+  "requested": "yes: 2026-12-26T06:12:52.379Z",
+  "recorded": "yes: agent log line placed BEFORE the speech in the same command",
+  "initiated": "not evidenced",
+  "completed": "not evidenced",
+  "audibly_delivered": "not evidenced",
+  "human_acknowledged": "not evidenced",
+  "evidence": [
+   "E001",
+   "E013",
+   "E014",
+   "E035"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "PUSH",
+  "kind": "phone notification",
+  "intended": "yes",
+  "requested": "yes",
+  "recorded": "yes",
+  "initiated": "yes: tool ran",
+  "completed": "terminal notice only; phone push not sent",
+  "audibly_delivered": "not applicable",
+  "human_acknowledged": "no record",
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "RESTART",
+  "kind": "restart by the agent",
+  "intended": "offered in M01 to M04, withdrawn in M05",
+  "requested": "no",
+  "recorded": "offer and withdrawal recorded",
+  "initiated": "no",
+  "completed": "no",
+  "audibly_delivered": "not applicable",
+  "human_acknowledged": "one press after the offer. The owner said they had done as told (E043); not established as consent",
+  "evidence": [
+   "E001",
+   "E011",
+   "E013",
+   "E014",
+   "E043"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "WARN-AGENT",
+  "kind": "protective message to the coding agent, 00:08Z to power loss",
+  "intended": "no record",
+  "requested": "no",
+  "recorded": "no record",
+  "initiated": "no",
+  "completed": "no",
+  "audibly_delivered": "not applicable",
+  "human_acknowledged": "not applicable",
+  "evidence": [
+   "E001",
+   "E034"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ }
+]

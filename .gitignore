@@ -1,0 +1,14 @@
+# Private material must never enter this repository
+PRIVATE_EVIDENCE/
+ANALYSIS/
+*.jsonl
+*.log
+*.mp4
+!recordings/E04?-*.mp4
+*.mov
+*.m4a
+*.wav
+private-terms*
+.env*
+*.key
+*.pem

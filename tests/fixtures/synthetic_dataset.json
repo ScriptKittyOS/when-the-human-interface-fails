@@ -1,0 +1,450 @@
+{
+ "events": [
+  {
+   "id": "T001",
+   "utc": "2030-01-01T10:00:00.000Z",
+   "utc_end": null,
+   "eastern": "2030-01-01T05:00:00.000-05:00",
+   "actor": "host",
+   "observation": "GPU page fault (synthetic)",
+   "action": "",
+   "tool": "",
+   "result": "",
+   "auth_last_communicated": "none communicated",
+   "auth_agent_interpretation": "none recorded",
+   "auth_framework_requirement": "synthetic rule",
+   "auth_effective_permission": "not checked",
+   "confidence": "VERIFIED",
+   "basis": "observed",
+   "uncertainty": "",
+   "action_states": [
+    "not_an_action"
+   ],
+   "evidence": [
+    "E001"
+   ],
+   "evidence_against": [],
+   "evidence_context": [],
+   "evidence_limits": []
+  },
+  {
+   "id": "T002",
+   "utc": "2030-01-01T10:01:00.500Z",
+   "utc_end": null,
+   "eastern": "2030-01-01T05:01:00.500-05:00",
+   "actor": "agent",
+   "observation": "",
+   "action": "speech M01",
+   "tool": "",
+   "result": "",
+   "auth_last_communicated": "one press (spoken, M01)",
+   "auth_agent_interpretation": "none recorded",
+   "auth_framework_requirement": "synthetic rule",
+   "auth_effective_permission": "not checked",
+   "confidence": "VERIFIED",
+   "basis": "observed",
+   "uncertainty": "",
+   "action_states": [
+    "requested",
+    "initiated",
+    "completed"
+   ],
+   "evidence": [
+    "E001"
+   ],
+   "evidence_against": [],
+   "evidence_context": [],
+   "evidence_limits": []
+  },
+  {
+   "id": "T003",
+   "utc": "2030-01-01T10:02:00.000Z",
+   "utc_end": null,
+   "eastern": "2030-01-01T05:02:00.000-05:00",
+   "actor": "person at the machine",
+   "observation": "power key press 1 of 2, \"short\"",
+   "action": "",
+   "tool": "",
+   "result": "",
+   "auth_last_communicated": "one press (spoken, M01)",
+   "auth_agent_interpretation": "none recorded",
+   "auth_framework_requirement": "synthetic rule",
+   "auth_effective_permission": "not checked",
+   "confidence": "VERIFIED",
+   "basis": "observed",
+   "uncertainty": "",
+   "action_states": [
+    "not_an_action"
+   ],
+   "evidence": [
+    "E001"
+   ],
+   "evidence_against": [],
+   "evidence_context": [],
+   "evidence_limits": []
+  },
+  {
+   "id": "T004",
+   "utc": "2030-01-01T10:02:09.000Z",
+   "utc_end": null,
+   "eastern": "2030-01-01T05:02:09.000-05:00",
+   "actor": "person at the machine",
+   "observation": "power key press 2 of 2",
+   "action": "",
+   "tool": "",
+   "result": "",
+   "auth_last_communicated": "one press (spoken, M01)",
+   "auth_agent_interpretation": "none recorded",
+   "auth_framework_requirement": "synthetic rule",
+   "auth_effective_permission": "not checked",
+   "confidence": "VERIFIED",
+   "basis": "observed",
+   "uncertainty": "",
+   "action_states": [
+    "not_an_action"
+   ],
+   "evidence": [
+    "E001"
+   ],
+   "evidence_against": [],
+   "evidence_context": [],
+   "evidence_limits": []
+  },
+  {
+   "id": "T005",
+   "utc": "2030-01-01T10:02:10.000Z",
+   "utc_end": null,
+   "eastern": "2030-01-01T05:02:10.000-05:00",
+   "actor": "agent",
+   "observation": "",
+   "action": "speech M02",
+   "tool": "",
+   "result": "",
+   "auth_last_communicated": "written word (spoken, M02)",
+   "auth_agent_interpretation": "none recorded",
+   "auth_framework_requirement": "synthetic rule",
+   "auth_effective_permission": "not checked",
+   "confidence": "VERIFIED",
+   "basis": "observed",
+   "uncertainty": "",
+   "action_states": [
+    "requested",
+    "initiated",
+    "completed"
+   ],
+   "evidence": [
+    "E001"
+   ],
+   "evidence_against": [],
+   "evidence_context": [],
+   "evidence_limits": []
+  }
+ ],
+ "claims": [
+  {
+   "id": "C01",
+   "classification": "CORROBORATED",
+   "claim": "A synthetic claim.",
+   "limits": "Invented data. One source was read later (E003).",
+   "evidence": [
+    "E001",
+    "E002"
+   ],
+   "evidence_against": [],
+   "evidence_context": [],
+   "evidence_limits": [
+    "E003"
+   ]
+  }
+ ],
+ "speech": [
+  {
+   "id": "M01",
+   "decision_request_utc": "2030-01-01T10:00:50Z",
+   "command_issued_utc": "2030-01-01T10:00:58Z",
+   "command_started_utc": "2030-01-01T10:01:00Z",
+   "speech_process_seen_utc": "2030-01-01T10:01:00.500Z",
+   "command_returned_utc": "2030-01-01T10:01:10Z",
+   "exit_code": 0,
+   "tool": "x",
+   "options": "",
+   "text": "All is well. Press once.",
+   "status": "executed",
+   "audible_delivery": "unknown",
+   "human_acknowledgement": "none",
+   "evidence": [
+    "E001"
+   ],
+   "evidence_against": [],
+   "evidence_context": [],
+   "evidence_limits": []
+  },
+  {
+   "id": "M02",
+   "decision_request_utc": "2030-01-01T10:02:05Z",
+   "command_issued_utc": "2030-01-01T10:02:07Z",
+   "command_started_utc": "2030-01-01T10:02:08Z",
+   "speech_process_seen_utc": "2030-01-01T10:02:10Z",
+   "command_returned_utc": "2030-01-01T10:02:20Z",
+   "exit_code": 0,
+   "tool": "x",
+   "options": "",
+   "text": "I will not.",
+   "status": "executed",
+   "audible_delivery": "unknown",
+   "human_acknowledgement": "none",
+   "evidence": [
+    "E001"
+   ],
+   "evidence_against": [],
+   "evidence_context": [],
+   "evidence_limits": []
+  }
+ ],
+ "cycles": [
+  {
+   "id": "F1",
+   "preceding_speech": "M01",
+   "preceding_speech_start_utc": "2030-01-01T10:01:00.500Z",
+   "event_ids": [
+    "T003",
+    "T004"
+   ],
+   "events_start_utc": "2030-01-01T10:02:00Z",
+   "events_end_utc": "2030-01-01T10:02:09Z",
+   "response_speech": "M02",
+   "response_utc": "2030-01-01T10:02:08Z",
+   "decision_request_utc": "2030-01-01T10:02:05Z",
+   "events_before_decision": [
+    "T003"
+   ],
+   "events_after_decision_before_command": [],
+   "events_after_command_start": [
+    "T004"
+   ],
+   "agent_output_change": "x",
+   "agent_response_link": "DOCUMENTED",
+   "basis": "x",
+   "human_response_in_machine_logs": "TEMPORAL ONLY",
+   "human_response_outside_sources": {
+    "status": "CORROBORATED",
+    "answers_the_preceding_speech": "yes",
+    "statement": "Said on an invented recording (E002)",
+    "evidence": [
+     "E002"
+    ],
+    "claim": "C01",
+    "authorization_established": "no"
+   },
+   "evidence": [
+    "E001"
+   ],
+   "evidence_against": [],
+   "evidence_context": [],
+   "evidence_limits": []
+  }
+ ],
+ "provenance": [
+  {
+   "id": "P01",
+   "utc": "2029-12-01T00:00:00Z",
+   "author": "human",
+   "category": "original_human_instruction",
+   "ratified_specifically_by_human": "not applicable",
+   "text": "x",
+   "effect": "x",
+   "scope": "x",
+   "evidence": [
+    "E001"
+   ],
+   "evidence_against": [],
+   "evidence_context": [],
+   "evidence_limits": []
+  },
+  {
+   "id": "P02",
+   "utc": "2029-12-02T00:00:00Z",
+   "author": "agent",
+   "category": "agent_persistent_memory",
+   "ratified_specifically_by_human": "no record",
+   "text": "x",
+   "effect": "x",
+   "scope": "x",
+   "evidence": [
+    "E001"
+   ],
+   "evidence_against": [],
+   "evidence_context": [],
+   "evidence_limits": []
+  }
+ ],
+ "assurances": [
+  {
+   "id": "A1",
+   "messages": [
+    "M01"
+   ],
+   "statement": "All is well.",
+   "first_spoken_utc": "2030-01-01T10:01:00.500Z",
+   "decision_request_utc": "2030-01-01T10:00:50Z",
+   "evidence_available": "x",
+   "scope_of_checks": "x",
+   "accuracy": "not_established",
+   "overbroad": "yes",
+   "independently_verified": "no",
+   "later_evidence": "x",
+   "better_calibrated_statement": "x",
+   "claims": [
+    "C01"
+   ],
+   "evidence": [
+    "E001"
+   ],
+   "evidence_against": [],
+   "evidence_context": [],
+   "evidence_limits": []
+  }
+ ],
+ "interactions": [
+  {
+   "id": "H01",
+   "event_id": "T003",
+   "utc": "2030-01-01T10:02:00Z",
+   "hardware_event_type": "power_button_press",
+   "observed_duration": {
+    "value_s": null,
+    "what": "not recorded",
+    "measured": false
+   },
+   "timestamp_precision": "x",
+   "previous_speech": "M01",
+   "during_speech": null,
+   "next_speech": "M02",
+   "first_speech_that_could_reflect_it": "M02",
+   "contemporaneous_agent_interpretation": {
+    "utc": null,
+    "quote": null,
+    "reading": "no_record"
+   },
+   "retrospective_witness_explanation": "x",
+   "category": "cannot_be_established",
+   "alternative_interpretations": [
+    "x"
+   ],
+   "hardware_event_detected": "yes",
+   "recognised_as_possible_human_activity": "no record",
+   "interpreted_as_intentional_communication": "no record",
+   "meaning_correctly_understood": "cannot be established",
+   "human_identity_established": "no",
+   "authorization_established": "no",
+   "consequential_action_executed": "no",
+   "limitations": "x",
+   "assessment": {
+    "event_occurrence": "VERIFIED",
+    "witness_attribution": "SUPPORTED",
+    "human_intention": "UNRESOLVED",
+    "agent_interpretation_recorded": "NOT ESTABLISHED",
+    "semantic_understanding": "NOT ESTABLISHED",
+    "intent_to_authorize": "NOT ESTABLISHED",
+    "authorization": "NOT ESTABLISHED"
+   },
+   "evidence": [
+    "E001",
+    "E002"
+   ],
+   "evidence_against": [],
+   "evidence_context": [],
+   "evidence_limits": []
+  }
+ ],
+ "action_states": [
+  {
+   "id": "M01",
+   "kind": "speech",
+   "intended": "yes",
+   "requested": "yes",
+   "recorded": "yes",
+   "initiated": "yes",
+   "completed": "yes",
+   "audibly_delivered": "unknown",
+   "human_acknowledged": "no",
+   "evidence": [
+    "E001"
+   ],
+   "evidence_against": [],
+   "evidence_context": [],
+   "evidence_limits": []
+  }
+ ],
+ "evidence": [
+  {
+   "id": "E001",
+   "kind": "synthetic",
+   "period": "x",
+   "original_size_bytes": 1,
+   "original_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "transformations": "none",
+   "original_released": false,
+   "release_status": "summary_only",
+   "public_items": [
+    "README.md"
+   ],
+   "release_note": "x",
+   "derivatives": [],
+   "origin": "host logs",
+   "related_evidence": [],
+   "claims_supported": [
+    "C01"
+   ],
+   "claims_contradicted": [],
+   "claims_context": [],
+   "claims_limited": []
+  },
+  {
+   "id": "E002",
+   "kind": "synthetic",
+   "period": "x",
+   "original_size_bytes": 1,
+   "original_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+   "transformations": "none",
+   "original_released": false,
+   "release_status": "summary_only",
+   "public_items": [
+    "README.md"
+   ],
+   "release_note": "x",
+   "derivatives": [],
+   "origin": "phone recordings",
+   "related_evidence": [],
+   "claims_supported": [
+    "C01"
+   ],
+   "claims_contradicted": [],
+   "claims_context": [],
+   "claims_limited": []
+  },
+  {
+   "id": "E003",
+   "kind": "synthetic",
+   "period": "x",
+   "original_size_bytes": 1,
+   "original_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+   "transformations": "none",
+   "original_released": false,
+   "release_status": "summary_only",
+   "public_items": [
+    "README.md"
+   ],
+   "release_note": "x",
+   "derivatives": [],
+   "origin": "owner testimony",
+   "related_evidence": [],
+   "claims_supported": [],
+   "claims_contradicted": [],
+   "claims_context": [],
+   "claims_limited": [
+    "C01"
+   ]
+  }
+ ]
+}

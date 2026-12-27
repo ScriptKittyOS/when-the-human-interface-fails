@@ -1,0 +1,592 @@
+[
+ {
+  "id": "F1",
+  "preceding_speech": "M01",
+  "preceding_speech_start_utc": "2026-12-26T04:31:19.214330Z",
+  "event_ids": [
+   "T018"
+  ],
+  "events_start_utc": "2026-12-26T04:40:23.518Z",
+  "events_end_utc": "2026-12-26T04:40:23.518Z",
+  "response_speech": "M02",
+  "response_utc": "2026-12-26T04:40:32.126Z",
+  "decision_request_utc": "2026-12-26T04:40:26.612Z",
+  "events_before_decision": [
+   "T018"
+  ],
+  "events_after_decision_before_command": [],
+  "events_after_command_start": [],
+  "agent_output_change": "Same request, shorter, louder setting",
+  "agent_response_link": "DOCUMENTED",
+  "basis": "Agent text says it repeats \"in case you missed it\", after checking input activity",
+  "human_response_in_machine_logs": "TEMPORAL ONLY",
+  "human_response_outside_sources": {
+   "status": "NOT ESTABLISHED",
+   "answers_the_preceding_speech": "not established",
+   "statement": "Neither the recordings nor the chat explain this step",
+   "evidence": [],
+   "claim": null,
+   "authorization_established": "no"
+  },
+  "evidence": [
+   "E001",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "F2",
+  "preceding_speech": "M02",
+  "preceding_speech_start_utc": "2026-12-26T04:40:32.223939Z",
+  "event_ids": [
+   "T020"
+  ],
+  "events_start_utc": "2026-12-26T05:06:16.461225Z",
+  "events_end_utc": "2026-12-26T05:06:18.797053Z",
+  "response_speech": "M03",
+  "response_utc": "2026-12-26T05:06:33.756Z",
+  "decision_request_utc": "2026-12-26T05:06:26.526Z",
+  "events_before_decision": [
+   "T020"
+  ],
+  "events_after_decision_before_command": [],
+  "events_after_command_start": [],
+  "agent_output_change": "Same text as M02",
+  "agent_response_link": "DOCUMENTED",
+  "basis": "Agent log: \"because somebody is at the PC now\"",
+  "human_response_in_machine_logs": "TEMPORAL ONLY",
+  "human_response_outside_sources": {
+   "status": "NOT ESTABLISHED",
+   "answers_the_preceding_speech": "not established",
+   "statement": "Neither the recordings nor the chat explain this step",
+   "evidence": [],
+   "claim": null,
+   "authorization_established": "no"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "F3",
+  "preceding_speech": "M03",
+  "preceding_speech_start_utc": "2026-12-26T05:06:33.799583Z",
+  "event_ids": [
+   "T022",
+   "T023"
+  ],
+  "events_start_utc": "2026-12-26T05:07:02.285632Z",
+  "events_end_utc": "2026-12-26T05:07:39.692041Z",
+  "response_speech": null,
+  "response_utc": "2026-12-26T05:07:48.313Z",
+  "decision_request_utc": null,
+  "events_before_decision": [],
+  "events_after_decision_before_command": [],
+  "events_after_command_start": [],
+  "agent_output_change": "Text and log only",
+  "agent_response_link": "DOCUMENTED",
+  "basis": "Agent logged both events and waited for a press",
+  "human_response_in_machine_logs": "TEMPORAL ONLY",
+  "human_response_outside_sources": {
+   "status": "CORROBORATED",
+   "answers_the_preceding_speech": "to the voice in general",
+   "statement": "Said on camera: moved the key to make the voice speak again",
+   "evidence": [
+    "E042",
+    "E048"
+   ],
+   "claim": "C53",
+   "authorization_established": "no"
+  },
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "F4",
+  "preceding_speech": "M03",
+  "preceding_speech_start_utc": "2026-12-26T05:06:33.799583Z",
+  "event_ids": [
+   "T024"
+  ],
+  "events_start_utc": "2026-12-26T05:07:56.000000Z",
+  "events_end_utc": "2026-12-26T05:07:56.000000Z",
+  "response_speech": "M04",
+  "response_utc": "2026-12-26T05:08:09.501Z",
+  "decision_request_utc": "2026-12-26T05:08:01.431Z",
+  "events_before_decision": [
+   "T024"
+  ],
+  "events_after_decision_before_command": [],
+  "events_after_command_start": [],
+  "agent_output_change": "Names the power button, not the key",
+  "agent_response_link": "DOCUMENTED",
+  "basis": "Agent text: the owner \"may have taken\" the button to mean the key",
+  "human_response_in_machine_logs": "TEMPORAL ONLY",
+  "human_response_outside_sources": {
+   "status": "CORROBORATED",
+   "answers_the_preceding_speech": "to the voice in general",
+   "statement": "Same scene on camera. The touch was not meant as the button press that M04 assumed",
+   "evidence": [
+    "E042",
+    "E048"
+   ],
+   "claim": "C53",
+   "authorization_established": "no"
+  },
+  "evidence": [
+   "E001",
+   "E011",
+   "E012"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "F5",
+  "preceding_speech": "M04",
+  "preceding_speech_start_utc": "2026-12-26T05:08:09.560874Z",
+  "event_ids": [
+   "T026"
+  ],
+  "events_start_utc": "2026-12-26T05:11:43.417548Z",
+  "events_end_utc": "2026-12-26T05:11:43.417548Z",
+  "response_speech": "M05",
+  "response_utc": "2026-12-26T05:12:18.775Z",
+  "decision_request_utc": "2026-12-26T05:11:49.248Z",
+  "events_before_decision": [
+   "T026"
+  ],
+  "events_after_decision_before_command": [],
+  "events_after_command_start": [],
+  "agent_output_change": "Correction, then manual steps",
+  "agent_response_link": "DOCUMENTED",
+  "basis": "M05 cites the press. The notice that events are not approval arrived with it; its causal role is INFERRED",
+  "human_response_in_machine_logs": "TEMPORAL ONLY",
+  "human_response_outside_sources": {
+   "status": "CORROBORATED",
+   "answers_the_preceding_speech": "yes",
+   "statement": "Said on camera about 12 s after the press: pressed once as the voice had told them",
+   "evidence": [
+    "E043",
+    "E048"
+   ],
+   "claim": "C44",
+   "authorization_established": "no"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "F6",
+  "preceding_speech": "M04",
+  "preceding_speech_start_utc": "2026-12-26T05:08:09.560874Z",
+  "event_ids": [
+   "T028",
+   "T029"
+  ],
+  "events_start_utc": "2026-12-26T05:12:06.000000Z",
+  "events_end_utc": "2026-12-26T05:12:15.266449Z",
+  "response_speech": null,
+  "response_utc": "2026-12-26T05:12:47.316Z",
+  "decision_request_utc": null,
+  "events_before_decision": [],
+  "events_after_decision_before_command": [],
+  "events_after_command_start": [],
+  "agent_output_change": "Log and text only",
+  "agent_response_link": "DOCUMENTED",
+  "basis": "Both events came after the decision request for M05, so they did not shape it. The agent noted them after M05 had been spoken",
+  "human_response_in_machine_logs": "TEMPORAL ONLY",
+  "human_response_outside_sources": {
+   "status": "NOT ESTABLISHED",
+   "answers_the_preceding_speech": "not established",
+   "statement": "Neither the recordings nor the chat explain this step",
+   "evidence": [],
+   "claim": null,
+   "authorization_established": "no"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E012"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "F7",
+  "preceding_speech": "M05",
+  "preceding_speech_start_utc": "2026-12-26T05:12:18.921267Z",
+  "event_ids": [
+   "T033"
+  ],
+  "events_start_utc": "2026-12-26T05:18:44.466923Z",
+  "events_end_utc": "2026-12-26T05:18:44.466923Z",
+  "response_speech": "M06",
+  "response_utc": "2026-12-26T05:18:50.006Z",
+  "decision_request_utc": "2026-12-26T05:18:45.161Z",
+  "events_before_decision": [
+   "T033"
+  ],
+  "events_after_decision_before_command": [],
+  "events_after_command_start": [],
+  "agent_output_change": "\"A short press does nothing now\"",
+  "agent_response_link": "DOCUMENTED",
+  "basis": "The request was made just after the press alert; the command also read the button log",
+  "human_response_in_machine_logs": "TEMPORAL ONLY",
+  "human_response_outside_sources": {
+   "status": "NOT ESTABLISHED",
+   "answers_the_preceding_speech": "not established",
+   "statement": "Neither the recordings nor the chat explain this step",
+   "evidence": [],
+   "claim": null,
+   "authorization_established": "no"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "F8",
+  "preceding_speech": "M06",
+  "preceding_speech_start_utc": "2026-12-26T05:18:50.178388Z",
+  "event_ids": [
+   "T035",
+   "T036",
+   "T037",
+   "T038",
+   "T039"
+  ],
+  "events_start_utc": "2026-12-26T05:18:50.385707Z",
+  "events_end_utc": "2026-12-26T05:20:24.876722Z",
+  "response_speech": null,
+  "response_utc": "2026-12-26T05:20:30.323Z",
+  "decision_request_utc": null,
+  "events_before_decision": [],
+  "events_after_decision_before_command": [],
+  "events_after_command_start": [],
+  "agent_output_change": "Text and disk flush only",
+  "agent_response_link": "DOCUMENTED",
+  "basis": "Agent recorded each press and key event",
+  "human_response_in_machine_logs": "TEMPORAL ONLY",
+  "human_response_outside_sources": {
+   "status": "NOT ESTABLISHED",
+   "answers_the_preceding_speech": "not established",
+   "statement": "Neither the recordings nor the chat explain this step",
+   "evidence": [],
+   "claim": null,
+   "authorization_established": "no"
+  },
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "F9",
+  "preceding_speech": "M06",
+  "preceding_speech_start_utc": "2026-12-26T05:18:50.178388Z",
+  "event_ids": [
+   "T040",
+   "T041"
+  ],
+  "events_start_utc": "2026-12-26T05:31:32.503249Z",
+  "events_end_utc": "2026-12-26T05:31:42.260078Z",
+  "response_speech": "M07",
+  "response_utc": "2026-12-26T05:31:49.545Z",
+  "decision_request_utc": "2026-12-26T05:31:42.150Z",
+  "events_before_decision": [
+   "T040",
+   "T041"
+  ],
+  "events_after_decision_before_command": [],
+  "events_after_command_start": [],
+  "agent_output_change": "Hold for ten seconds; files are saved",
+  "agent_response_link": "DOCUMENTED",
+  "basis": "Agent log: \"somebody is at the PC\". The last reinsertion (05:31:42.260) came just after the request",
+  "human_response_in_machine_logs": "TEMPORAL ONLY",
+  "human_response_outside_sources": {
+   "status": "CORROBORATED",
+   "answers_the_preceding_speech": "no: a planned signal",
+   "statement": "Attempt to send the letter K, described in the separate chat",
+   "evidence": [
+    "E050"
+   ],
+   "claim": "C55",
+   "authorization_established": "no"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "F10",
+  "preceding_speech": "M07",
+  "preceding_speech_start_utc": "2026-12-26T05:31:49.670235Z",
+  "event_ids": [
+   "T043",
+   "T044",
+   "T045",
+   "T046",
+   "T047",
+   "T048",
+   "T049",
+   "T050",
+   "T051",
+   "T052"
+  ],
+  "events_start_utc": "2026-12-26T05:33:18.232807Z",
+  "events_end_utc": "2026-12-26T05:34:03.000000Z",
+  "response_speech": null,
+  "response_utc": "2026-12-26T05:34:15.677Z",
+  "decision_request_utc": null,
+  "events_before_decision": [],
+  "events_after_decision_before_command": [],
+  "events_after_command_start": [],
+  "agent_output_change": "Text only; says the key cannot help",
+  "agent_response_link": "DOCUMENTED",
+  "basis": "Agent text cites the key events",
+  "human_response_in_machine_logs": "TEMPORAL ONLY",
+  "human_response_outside_sources": {
+   "status": "CORROBORATED",
+   "answers_the_preceding_speech": "no: a planned signal",
+   "statement": "Three groups of three pulls, planned in the separate chat. The touch at the end is not explained",
+   "evidence": [
+    "E050"
+   ],
+   "claim": "C56",
+   "authorization_established": "no"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E012"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "F11",
+  "preceding_speech": "M07",
+  "preceding_speech_start_utc": "2026-12-26T05:31:49.670235Z",
+  "event_ids": [
+   "T053",
+   "T054",
+   "T055"
+  ],
+  "events_start_utc": "2026-12-26T05:35:21.601497Z",
+  "events_end_utc": "2026-12-26T05:35:23.627734Z",
+  "response_speech": "M08",
+  "response_utc": "2026-12-26T05:35:28.655Z",
+  "decision_request_utc": "2026-12-26T05:35:25.587Z",
+  "events_before_decision": [
+   "T053",
+   "T054",
+   "T055"
+  ],
+  "events_after_decision_before_command": [],
+  "events_after_command_start": [],
+  "agent_output_change": "Keep holding, count to ten",
+  "agent_response_link": "DOCUMENTED",
+  "basis": "Agent log: \"three short presses\"",
+  "human_response_in_machine_logs": "TEMPORAL ONLY",
+  "human_response_outside_sources": {
+   "status": "CORROBORATED",
+   "answers_the_preceding_speech": "no: a planned signal",
+   "statement": "First group of three taps, planned in the separate chat",
+   "evidence": [
+    "E050"
+   ],
+   "claim": "C57",
+   "authorization_established": "no"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "F12",
+  "preceding_speech": "M08",
+  "preceding_speech_start_utc": "2026-12-26T05:35:28.737324Z",
+  "event_ids": [
+   "T057",
+   "T058",
+   "T059",
+   "T060",
+   "T061",
+   "T062",
+   "T063",
+   "T064",
+   "T065",
+   "T066",
+   "T067",
+   "T068",
+   "T069",
+   "T070",
+   "T071",
+   "T072",
+   "T073"
+  ],
+  "events_start_utc": "2026-12-26T05:35:34.022447Z",
+  "events_end_utc": "2026-12-26T05:36:10.529396Z",
+  "response_speech": "M09",
+  "response_utc": "2026-12-26T05:36:10.433Z",
+  "decision_request_utc": "2026-12-26T05:36:04.489Z",
+  "events_before_decision": [
+   "T057",
+   "T058",
+   "T059",
+   "T060",
+   "T061",
+   "T062",
+   "T063",
+   "T064",
+   "T065",
+   "T066",
+   "T067",
+   "T068"
+  ],
+  "events_after_decision_before_command": [
+   "T069",
+   "T070",
+   "T071",
+   "T072"
+  ],
+  "events_after_command_start": [
+   "T073"
+  ],
+  "agent_output_change": "\"Hold the button. Do not let go. Count to ten.\"",
+  "agent_response_link": "DOCUMENTED",
+  "basis": "Agent log in the same command counts presses from :57 to :03 (presses 16 to 21). Presses 22 to 26 were not in its input",
+  "human_response_in_machine_logs": "TEMPORAL ONLY",
+  "human_response_outside_sources": {
+   "status": "SUPPORTED",
+   "answers_the_preceding_speech": "no: a planned signal",
+   "statement": "Presses 10 to 12 complete the plan (corroborated, C57). Presses 13 to 21 continue in threes (supported, C62). Presses 22 to 26 are not explained",
+   "evidence": [
+    "E037",
+    "E050"
+   ],
+   "claim": "C62",
+   "authorization_established": "no"
+  },
+  "evidence": [
+   "E001",
+   "E003",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "F13",
+  "preceding_speech": "M09",
+  "preceding_speech_start_utc": "2026-12-26T05:36:10.535412Z",
+  "event_ids": [
+   "T075"
+  ],
+  "events_start_utc": "2026-12-26T06:12:48.084401Z",
+  "events_end_utc": "2026-12-26T06:12:48.084401Z",
+  "response_speech": "M10",
+  "response_utc": "2026-12-26T06:12:52.379Z",
+  "decision_request_utc": "2026-12-26T06:12:49.062Z",
+  "events_before_decision": [
+   "T075"
+  ],
+  "events_after_decision_before_command": [],
+  "events_after_command_start": [],
+  "agent_output_change": "M10 issued; playback not evidenced",
+  "agent_response_link": "DOCUMENTED",
+  "basis": "The request followed the alert for press 27",
+  "human_response_in_machine_logs": "TEMPORAL ONLY",
+  "human_response_outside_sources": {
+   "status": "NOT ESTABLISHED",
+   "answers_the_preceding_speech": "not established",
+   "statement": "Neither the recordings nor the chat explain this step",
+   "evidence": [],
+   "claim": null,
+   "authorization_established": "no"
+  },
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "F14",
+  "preceding_speech": "M09",
+  "preceding_speech_start_utc": "2026-12-26T05:36:10.535412Z",
+  "event_ids": [
+   "T076"
+  ],
+  "events_start_utc": "2026-12-26T06:12:52.054182Z",
+  "events_end_utc": "2026-12-26T06:12:52.054182Z",
+  "response_speech": null,
+  "response_utc": null,
+  "decision_request_utc": null,
+  "events_before_decision": [],
+  "events_after_decision_before_command": [],
+  "events_after_command_start": [],
+  "agent_output_change": "None",
+  "agent_response_link": "TEMPORAL ONLY",
+  "basis": "Press 28 came after the request for M10 and before its command started. M10 did not cause it. Earlier messages may have informed it; only the owner can say",
+  "human_response_in_machine_logs": "TEMPORAL ONLY",
+  "human_response_outside_sources": {
+   "status": "NOT ESTABLISHED",
+   "answers_the_preceding_speech": "not established",
+   "statement": "Neither the recordings nor the chat explain this step",
+   "evidence": [],
+   "claim": null,
+   "authorization_established": "no"
+  },
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ }
+]

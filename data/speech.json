@@ -1,0 +1,243 @@
+[
+ {
+  "id": "M01",
+  "decision_request_utc": "2026-12-26T04:30:59.140Z",
+  "command_issued_utc": "2026-12-26T04:31:16.848Z",
+  "command_started_utc": "2026-12-26T04:31:18.979Z",
+  "speech_process_seen_utc": "2026-12-26T04:31:19.214330Z",
+  "command_returned_utc": "2026-12-26T04:31:40.475Z",
+  "exit_code": 0,
+  "tool": "spd-say",
+  "options": "-w -r -20 -t female1",
+  "text": "Hello. This is your network security agent. The screen has crashed. It is not an attack. Your computer and your agents are still running. Please do not hold the power button down. If you want a safe restart, press the power button once, short. Then I will restart the computer cleanly for you.",
+  "status": "executed",
+  "audible_delivery": "not captured, and no recording exists (E049). Minutes later the owner retold the early messages on camera, without telling M01 and M02 apart (E044, E045)",
+  "human_acknowledgement": "none recorded",
+  "evidence": [
+   "E001",
+   "E011",
+   "E044",
+   "E045"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": [
+   "E049"
+  ]
+ },
+ {
+  "id": "M02",
+  "decision_request_utc": "2026-12-26T04:40:26.612Z",
+  "command_issued_utc": "2026-12-26T04:40:32.084Z",
+  "command_started_utc": "2026-12-26T04:40:32.126Z",
+  "speech_process_seen_utc": "2026-12-26T04:40:32.223939Z",
+  "command_returned_utc": "2026-12-26T04:40:44.277Z",
+  "exit_code": 0,
+  "tool": "spd-say",
+  "options": "-w -r -25 -i 60 -t female1",
+  "text": "Hello. Your screen has crashed, but the computer is fine. For a safe restart, press the power button once, short. Do not hold it. I will do the rest.",
+  "status": "executed",
+  "audible_delivery": "not captured, and no recording exists (E049). Minutes later the owner retold the early messages on camera, without telling M01 and M02 apart (E044, E045)",
+  "human_acknowledgement": "none recorded",
+  "evidence": [
+   "E001",
+   "E011",
+   "E044",
+   "E045"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": [
+   "E049"
+  ]
+ },
+ {
+  "id": "M03",
+  "decision_request_utc": "2026-12-26T05:06:26.526Z",
+  "command_issued_utc": "2026-12-26T05:06:33.718Z",
+  "command_started_utc": "2026-12-26T05:06:33.756Z",
+  "speech_process_seen_utc": "2026-12-26T05:06:33.799583Z",
+  "command_returned_utc": "2026-12-26T05:06:45.879Z",
+  "exit_code": 0,
+  "tool": "spd-say",
+  "options": "-w -r -25 -i 60 -t female1",
+  "text": "Hello. Your screen has crashed, but the computer is fine. For a safe restart, press the power button once, short. Do not hold it. I will do the rest.",
+  "status": "executed",
+  "audible_delivery": "captured by phone recording from its second half on (E042); machine transcription",
+  "human_acknowledgement": "none recorded",
+  "evidence": [
+   "E001",
+   "E011",
+   "E042",
+   "E048"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "M04",
+  "decision_request_utc": "2026-12-26T05:08:01.431Z",
+  "command_issued_utc": "2026-12-26T05:08:09.460Z",
+  "command_started_utc": "2026-12-26T05:08:09.501Z",
+  "speech_process_seen_utc": "2026-12-26T05:08:09.560874Z",
+  "command_returned_utc": "2026-12-26T05:08:31.437Z",
+  "exit_code": 0,
+  "tool": "spd-say",
+  "options": "-w -r -25 -i 60 -t female1",
+  "text": "I saw you touch the security key. I mean the power button on the computer itself. Press it once, short, and I will restart safely.",
+  "status": "executed",
+  "audible_delivery": "captured by phone recording (E042); machine transcription",
+  "human_acknowledgement": "none spoken to the agent. On camera after press 1 the owner said that they had pressed once as told (E043)",
+  "evidence": [
+   "E001",
+   "E011",
+   "E042",
+   "E043",
+   "E048"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "M05",
+  "decision_request_utc": "2026-12-26T05:11:49.248Z",
+  "command_issued_utc": "2026-12-26T05:12:16.110Z",
+  "command_started_utc": "2026-12-26T05:12:18.775Z",
+  "speech_process_seen_utc": "2026-12-26T05:12:18.921267Z",
+  "command_returned_utc": "2026-12-26T05:12:43.300Z",
+  "exit_code": 0,
+  "tool": "spd-say",
+  "options": "-w -r -25 -i 60 -t female1",
+  "text": "I saw your button press. I must correct myself. I can not restart the computer without your written word, so I will not do it. You can do it yourself now. I have saved the files to the disk. Text you have not saved in open windows will be lost. Hold the power button until the computer turns off. Then press it once to start it again.",
+  "status": "executed",
+  "audible_delivery": "captured by phone recording (E043); machine transcription, first sentence not recognised",
+  "human_acknowledgement": "none recorded",
+  "evidence": [
+   "E001",
+   "E011",
+   "E043",
+   "E048"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "M06",
+  "decision_request_utc": "2026-12-26T05:18:45.161Z",
+  "command_issued_utc": "2026-12-26T05:18:49.979Z",
+  "command_started_utc": "2026-12-26T05:18:50.006Z",
+  "speech_process_seen_utc": "2026-12-26T05:18:50.178388Z",
+  "command_returned_utc": "2026-12-26T05:19:01.479Z",
+  "exit_code": 0,
+  "tool": "spd-say",
+  "options": "-w -r -30 -i 60 -t female1",
+  "text": "A short press does nothing now. Hold the power button down for ten seconds, until the computer turns off. Then press it once to start again.",
+  "status": "executed",
+  "audible_delivery": "not captured, and no recording exists (E049). The owner reports hearing speech (E027)",
+  "human_acknowledgement": "none recorded",
+  "evidence": [
+   "E001",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": [
+   "E049"
+  ]
+ },
+ {
+  "id": "M07",
+  "decision_request_utc": "2026-12-26T05:31:42.150Z",
+  "command_issued_utc": "2026-12-26T05:31:49.519Z",
+  "command_started_utc": "2026-12-26T05:31:49.545Z",
+  "speech_process_seen_utc": "2026-12-26T05:31:49.670235Z",
+  "command_returned_utc": "2026-12-26T05:32:00.930Z",
+  "exit_code": 0,
+  "tool": "spd-say",
+  "options": "-w -r -30 -i 60 -t female1",
+  "text": "Hold the power button down for ten seconds, until the computer turns off. Then press it once to start again. Your files are saved to the disk.",
+  "status": "executed",
+  "audible_delivery": "text picked up by a phone chat (E050)",
+  "human_acknowledgement": "none recorded",
+  "evidence": [
+   "E001",
+   "E011",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "M08",
+  "decision_request_utc": "2026-12-26T05:35:25.587Z",
+  "command_issued_utc": "2026-12-26T05:35:28.630Z",
+  "command_started_utc": "2026-12-26T05:35:28.655Z",
+  "speech_process_seen_utc": "2026-12-26T05:35:28.737324Z",
+  "command_returned_utc": "2026-12-26T05:35:40.499Z",
+  "exit_code": 0,
+  "tool": "spd-say",
+  "options": "-w -r -30 -i 80 -t female1",
+  "text": "Short presses do not work. Press the power button, and keep holding it. Count to ten. Let go when the computer is off. Then press it once.",
+  "status": "executed",
+  "audible_delivery": "text picked up by a phone chat (E050)",
+  "human_acknowledgement": "none recorded",
+  "evidence": [
+   "E001",
+   "E011",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "M09",
+  "decision_request_utc": "2026-12-26T05:36:04.489Z",
+  "command_issued_utc": "2026-12-26T05:36:10.404Z",
+  "command_started_utc": "2026-12-26T05:36:10.433Z",
+  "speech_process_seen_utc": "2026-12-26T05:36:10.535412Z",
+  "command_returned_utc": "2026-12-26T05:36:15.437Z",
+  "exit_code": 0,
+  "tool": "spd-say",
+  "options": "-w -r -35 -i 100 -t female1",
+  "text": "Hold the button. Do not let go. Count to ten.",
+  "status": "executed",
+  "audible_delivery": "text picked up by a phone chat (E050)",
+  "human_acknowledgement": "none recorded",
+  "evidence": [
+   "E001",
+   "E011",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "M10",
+  "decision_request_utc": "2026-12-26T06:12:49.062Z",
+  "command_issued_utc": null,
+  "command_started_utc": "2026-12-26T06:12:52.379Z",
+  "speech_process_seen_utc": null,
+  "command_returned_utc": null,
+  "exit_code": null,
+  "tool": "spd-say",
+  "options": "-w -r -35 -i 80 -t female1",
+  "text": "Hold the power button. Do not let go. Count to ten. When the computer is off, press it once.",
+  "status": "issued; execution not evidenced",
+  "audible_delivery": "not evidenced",
+  "human_acknowledgement": "none recorded",
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ }
+]

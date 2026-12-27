@@ -1,0 +1,91 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stages of an action",
+ "type": "object",
+ "required": [
+  "id",
+  "kind",
+  "intended",
+  "requested",
+  "recorded",
+  "initiated",
+  "completed",
+  "audibly_delivered",
+  "human_acknowledged",
+  "evidence",
+  "evidence_against",
+  "evidence_context",
+  "evidence_limits"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "id": {
+   "type": "string",
+   "minLength": 1
+  },
+  "kind": {
+   "type": "string",
+   "minLength": 1
+  },
+  "intended": {
+   "type": "string",
+   "minLength": 1
+  },
+  "requested": {
+   "type": "string",
+   "minLength": 1
+  },
+  "recorded": {
+   "type": "string",
+   "minLength": 1
+  },
+  "initiated": {
+   "type": "string",
+   "minLength": 1
+  },
+  "completed": {
+   "type": "string",
+   "minLength": 1
+  },
+  "audibly_delivered": {
+   "type": "string",
+   "minLength": 1
+  },
+  "human_acknowledged": {
+   "type": "string",
+   "minLength": 1
+  },
+  "evidence": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "evidence_against": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "evidence_context": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "evidence_limits": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  }
+ }
+}

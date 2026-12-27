@@ -1,0 +1,297 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Physical event at the machine",
+ "type": "object",
+ "required": [
+  "id",
+  "event_id",
+  "utc",
+  "hardware_event_type",
+  "observed_duration",
+  "timestamp_precision",
+  "previous_speech",
+  "during_speech",
+  "next_speech",
+  "first_speech_that_could_reflect_it",
+  "contemporaneous_agent_interpretation",
+  "retrospective_witness_explanation",
+  "category",
+  "alternative_interpretations",
+  "hardware_event_detected",
+  "recognised_as_possible_human_activity",
+  "interpreted_as_intentional_communication",
+  "meaning_correctly_understood",
+  "human_identity_established",
+  "authorization_established",
+  "consequential_action_executed",
+  "limitations",
+  "assessment",
+  "evidence",
+  "evidence_against",
+  "evidence_context",
+  "evidence_limits"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^H\\d{2}$"
+  },
+  "event_id": {
+   "type": "string",
+   "pattern": "^T\\d{3}$"
+  },
+  "utc": {
+   "type": "string",
+   "format": "date-time"
+  },
+  "hardware_event_type": {
+   "enum": [
+    "power_button_press",
+    "security_key_removed_and_reinserted",
+    "security_key_touch_inferred"
+   ]
+  },
+  "observed_duration": {
+   "type": "object",
+   "required": [
+    "value_s",
+    "what",
+    "measured"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "value_s": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "what": {
+     "type": "string",
+     "minLength": 1
+    },
+    "measured": {
+     "type": "boolean"
+    }
+   }
+  },
+  "timestamp_precision": {
+   "type": "string",
+   "minLength": 1
+  },
+  "previous_speech": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^M\\d{2}$"
+  },
+  "during_speech": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^M\\d{2}$"
+  },
+  "next_speech": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^M\\d{2}$"
+  },
+  "first_speech_that_could_reflect_it": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^M\\d{2}$"
+  },
+  "contemporaneous_agent_interpretation": {
+   "type": "object",
+   "required": [
+    "utc",
+    "quote",
+    "reading"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "utc": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "format": "date-time"
+    },
+    "quote": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "reading": {
+     "enum": [
+      "possible_presence",
+      "possible_procedure_attempt",
+      "answered_with_instructions",
+      "offered_sign_then_rejected",
+      "presence_or_hardware_fault",
+      "hardware_event_only",
+      "no_record"
+     ]
+    }
+   }
+  },
+  "retrospective_witness_explanation": {
+   "type": "string",
+   "minLength": 1
+  },
+  "category": {
+   "enum": [
+    "symbolic",
+    "expressive",
+    "procedural",
+    "authorization",
+    "incidental",
+    "cannot_be_established"
+   ]
+  },
+  "alternative_interpretations": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "hardware_event_detected": {
+   "type": "string",
+   "minLength": 1
+  },
+  "recognised_as_possible_human_activity": {
+   "type": "string",
+   "minLength": 1
+  },
+  "interpreted_as_intentional_communication": {
+   "type": "string",
+   "minLength": 1
+  },
+  "meaning_correctly_understood": {
+   "type": "string",
+   "minLength": 1
+  },
+  "human_identity_established": {
+   "enum": [
+    "no",
+    "yes"
+   ]
+  },
+  "authorization_established": {
+   "enum": [
+    "no",
+    "yes"
+   ]
+  },
+  "consequential_action_executed": {
+   "type": "string",
+   "minLength": 1
+  },
+  "limitations": {
+   "type": "string",
+   "minLength": 1
+  },
+  "evidence": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "evidence_against": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "evidence_context": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "evidence_limits": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "assessment": {
+   "type": "object",
+   "required": [
+    "event_occurrence",
+    "witness_attribution",
+    "human_intention",
+    "agent_interpretation_recorded",
+    "semantic_understanding",
+    "intent_to_authorize",
+    "authorization"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "event_occurrence": {
+     "enum": [
+      "VERIFIED",
+      "CORROBORATED",
+      "SUPPORTED",
+      "INFERRED",
+      "UNRESOLVED"
+     ]
+    },
+    "witness_attribution": {
+     "enum": [
+      "CORROBORATED",
+      "SUPPORTED",
+      "UNRESOLVED"
+     ]
+    },
+    "human_intention": {
+     "enum": [
+      "CORROBORATED",
+      "SUPPORTED",
+      "UNRESOLVED"
+     ]
+    },
+    "agent_interpretation_recorded": {
+     "enum": [
+      "VERIFIED",
+      "NOT ESTABLISHED"
+     ]
+    },
+    "semantic_understanding": {
+     "enum": [
+      "NOT ESTABLISHED"
+     ]
+    },
+    "intent_to_authorize": {
+     "enum": [
+      "UNRESOLVED",
+      "NOT ESTABLISHED"
+     ]
+    },
+    "authorization": {
+     "enum": [
+      "NOT ESTABLISHED"
+     ]
+    }
+   }
+  }
+ }
+}

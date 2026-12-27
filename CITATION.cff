@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite this work as below."
+title: "When the Human Interface Fails: Fallback Communication and Authorization in a Persistent AI Agent. A technical incident study of improvised human-agent interaction, instruction provenance and authorization under degraded operating conditions"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-26
+repository: https://github.com/ScriptKittyOS/when-the-human-interface-fails
+authors:
+  - family-names: Croft
+    given-names: Ayla
+    affiliation: "Script Kitty LLC / Script Kitty OS & Labs"
+    email: ayla@scriptkittyos.com
+license: CC-BY-4.0
+abstract: "Technical study of one incident on 25-26 December 2026, with timeline, claims, evidence index and checking code. After a workstation's display server crashed, a running AI agent used an installed speech synthesizer to reach its owner, offered a restart on a button press, and withdrew the offer when the press came."
+keywords:
+  - AI agents
+  - incident study
+  - human oversight
+  - authorization
+  - instruction provenance
+  - human-agent interaction

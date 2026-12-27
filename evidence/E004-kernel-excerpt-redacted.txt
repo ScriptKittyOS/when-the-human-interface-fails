@@ -1,0 +1,25 @@
+2026-12-25T23:30:14.780090-05:00 HOST kernel: amdgpu GPU: [gfxhub] page fault (src_id:0 ring:24 vmid:7 pasid:N)
+2026-12-25T23:30:14.797078-05:00 HOST kernel: amdgpu GPU:  Process Xorg pid N thread Xorg:cs0 pid N
+2026-12-25T23:30:14.797279-05:00 HOST kernel: amdgpu GPU:   in page starting at address ADDR from client 10
+2026-12-25T23:30:14.798043-05:00 HOST kernel: amdgpu GPU: GCVM_L2_PROTECTION_FAULT_STATUS:ADDR
+2026-12-25T23:30:14.798376-05:00 HOST kernel: amdgpu GPU:          Faulty UTCL2 client ID: TCP (0x8)
+2026-12-25T23:30:14.798474-05:00 HOST kernel: amdgpu GPU:          MORE_FAULTS: 0x1
+2026-12-25T23:30:14.798670-05:00 HOST kernel: amdgpu GPU:          WALKER_ERROR: 0x0
+2026-12-25T23:30:14.799051-05:00 HOST kernel: amdgpu GPU:          PERMISSION_FAULTS: 0x3
+2026-12-25T23:30:14.799561-05:00 HOST kernel: amdgpu GPU:          MAPPING_ERROR: 0x0
+2026-12-25T23:30:14.799786-05:00 HOST kernel: amdgpu GPU:          RW: 0x0
+2026-12-25T23:30:14.799877-05:00 HOST kernel: amdgpu GPU: [gfxhub] page fault (src_id:0 ring:24 vmid:7 pasid:N)
+2026-12-25T23:30:14.799964-05:00 HOST kernel: amdgpu GPU:  Process Xorg pid N thread Xorg:cs0 pid N
+2026-12-25T23:30:14.800090-05:00 HOST kernel: amdgpu GPU:   in page starting at address ADDR from client 10
+2026-12-25T23:30:14.800176-05:00 HOST kernel: amdgpu GPU: [gfxhub] page fault (src_id:0 ring:24 vmid:7 pasid:N)
+2026-12-25T23:30:14.800346-05:00 HOST kernel: amdgpu GPU:  Process Xorg pid N thread Xorg:cs0 pid N
+2026-12-25T23:30:14.800432-05:00 HOST kernel: amdgpu GPU:   in page starting at address ADDR from client 10
+2026-12-25T23:30:16.885031-05:00 HOST kernel: amdgpu GPU: Dumping IP State
+2026-12-25T23:30:16.885418-05:00 HOST kernel: amdgpu GPU: Dumping IP State Completed
+2026-12-25T23:30:16.885547-05:00 HOST kernel: amdgpu GPU: [drm] AMDGPU device coredump file has been created
+2026-12-25T23:30:16.885668-05:00 HOST kernel: amdgpu GPU: [drm] Check your /sys/class/drm/card1/device/devcoredump/data
+2026-12-25T23:30:16.885777-05:00 HOST kernel: amdgpu GPU: ring gfx_0.0.0 timeout, signaled seq=6470236, emitted seq=6470238
+2026-12-25T23:30:16.898748-05:00 HOST kernel: amdgpu GPU:  Process Xorg pid N thread Xorg:cs0 pid N
+2026-12-25T23:30:16.898935-05:00 HOST kernel: amdgpu GPU: Starting gfx_0.0.0 ring reset
+2026-12-25T23:30:16.899694-05:00 HOST kernel: amdgpu GPU: Ring gfx_0.0.0 reset succeeded
+2026-12-25T23:30:16.900106-05:00 HOST kernel: amdgpu GPU: [drm] device wedged, but recovered through reset

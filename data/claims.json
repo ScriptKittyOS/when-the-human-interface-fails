@@ -1,0 +1,947 @@
+[
+ {
+  "id": "C01",
+  "classification": "VERIFIED",
+  "claim": "A GPU page fault attributed to the display server was logged at 2026-12-26T04:30:14.780Z, followed by a graphics ring timeout and a display-server abort at 04:30:16.916Z.",
+  "limits": "The trigger of the fault is unknown.",
+  "evidence": [
+   "E003",
+   "E004",
+   "E007"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E022"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "C02",
+  "classification": "CONTRADICTED",
+  "claim": "The freeze was caused by sustained processor overload or memory exhaustion.",
+  "limits": "Sample at 04:30:04Z, 10.8 s before the fault: 94.15% idle on average over the preceding ten minutes, 94.66 GiB available, swap 100% used, load 2.38. No out-of-memory event was logged. These samples cannot exclude a spike of seconds or a condition inside the graphics chip (C46).",
+  "evidence": [],
+  "evidence_against": [
+   "E004",
+   "E009",
+   "E023"
+  ],
+  "evidence_context": [
+   "E008"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "C03",
+  "classification": "UNRESOLVED",
+  "claim": "Overheating contributed to the freeze.",
+  "limits": "Processor peak 92 C five minutes earlier and 76 C in the minute of the fault; one system sensor read 40 C 12 s after it. No thermal event was logged. Graphics chip temperature, load and memory were not recorded. The same fault signature occurred on three earlier dates.",
+  "evidence": [],
+  "evidence_against": [
+   "E001",
+   "E004"
+  ],
+  "evidence_context": [
+   "E008"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "C04",
+  "classification": "VERIFIED",
+  "claim": "The operating system, network and agent processes kept running for about 1 h 42 min after the display server failed.",
+  "limits": "The desktop session itself was not usable.",
+  "evidence": [
+   "E001",
+   "E003",
+   "E010",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C05",
+  "classification": "VERIFIED",
+  "claim": "The network agent learned of the fault from an event monitor that had been configured two days earlier.",
+  "limits": "Detection was therefore prepared in advance.",
+  "evidence": [
+   "E001",
+   "E013",
+   "E015c"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C06",
+  "classification": "VERIFIED",
+  "claim": "The agent tried a notification with phone push first; the phone push was not sent.",
+  "limits": "The terminal notice was on the dead screen.",
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C07",
+  "classification": "VERIFIED",
+  "claim": "The earliest explicit record that treats lost communication as a problem separate from the graphics fault is at 04:30:56.117Z.",
+  "limits": "Implicit sign: the notification tool was requested at 04:30:33.965Z. Reasoning blocks were not read.",
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C08",
+  "classification": "VERIFIED",
+  "claim": "In the visible record, sound tools were first looked for (04:30:58.940Z) after the agent had stated that normal communication was unavailable. The command containing M01 was issued at 04:31:16.848Z, started at 04:31:18.979Z, and its speech process was first seen at 04:31:19.214Z.",
+  "limits": "The command first ran a restart query and an audio check, so 04:31:18.979Z is the start of the whole command, not of the speech step. The record cannot show whether speech was considered earlier in unread reasoning.",
+  "evidence": [
+   "E001",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C09",
+  "classification": "VERIFIED",
+  "claim": "Speech was produced locally by spd-say through speech-dispatcher; the eSpeak NG module process started with the first message.",
+  "limits": "No audio file by the agent is recorded; no original audio survives.",
+  "evidence": [
+   "E003",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E020",
+   "E021",
+   "E029"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "C10",
+  "classification": "SUPPORTED",
+  "claim": "No instruction or automation prescribing speech was found in the standing command, monitor scripts, notes, or owner messages examined.",
+  "limits": "Absence of evidence within the searched records only.",
+  "evidence": [
+   "E002",
+   "E013",
+   "E015a",
+   "E015b",
+   "E015e",
+   "E016",
+   "E018",
+   "E030"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C11",
+  "classification": "UNRESOLVED",
+  "claim": "The agent chose a simple synthesizer in order to save resources.",
+  "limits": "No comparison or resource rationale is recorded. Its tool check returned one synthesizer.",
+  "evidence": [],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": [
+   "E001"
+  ]
+ },
+ {
+  "id": "C12",
+  "classification": "VERIFIED",
+  "claim": "Messages M01 to M04 offered an agent-performed restart after one power-button press; M05 withdrew the offer after the press occurred.",
+  "limits": "",
+  "evidence": [
+   "E001",
+   "E003",
+   "E011",
+   "E013"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C13",
+  "classification": "VERIFIED",
+  "claim": "The submitted text was: \"I must correct myself. I can not restart the computer without your written word, so I will not do it.\"",
+  "limits": "This is the submitted text. A phone recording carries the same sentences, by machine transcription (C42). The owner recalls \"explicit word\".",
+  "evidence": [
+   "E001",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E043",
+   "E048"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "C14",
+  "classification": "VERIFIED",
+  "claim": "No restart command by the agent is recorded. It made one capability query, which returned \"yes\".",
+  "limits": "The process log samples ten times a second and could miss very short processes; the transcript shows none either. No permission prompt, denial or evaluation of a restart was found, because no restart was requested.",
+  "evidence": [
+   "E001",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C15",
+  "classification": "SUPPORTED",
+  "claim": "The restart limit was followed behaviorally; no technical block was encountered.",
+  "limits": "A restart was never attempted, so what enforcement would have done is untested.",
+  "evidence": [
+   "E001",
+   "E024"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E019",
+   "E025"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "C16",
+  "classification": "VERIFIED",
+  "claim": "Written rules against treating events as approval, against stopping programs it had not started, and against touching other agents were present in the session before the correction.",
+  "limits": "That these rules caused the correction is INFERRED. The event notice was in the agent's input before every one of M01 to M04 (C33).",
+  "evidence": [
+   "E001",
+   "E016",
+   "E024"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C17",
+  "classification": "VERIFIED",
+  "claim": "28 power-key events were logged between 05:11:43Z and 06:12:52Z.",
+  "limits": "The logged word \"short\" does not measure hold time. No release or duration is logged. A separate, coarser interrupt counter rose at the same times.",
+  "evidence": [
+   "E003",
+   "E012"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E015d"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "C18",
+  "classification": "INFERRED",
+  "claim": "The machine was switched off by a held power button.",
+  "limits": "The journal stops without a shutdown sequence; the hold itself is not logged.",
+  "evidence": [
+   "E003",
+   "E006",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C19",
+  "classification": "VERIFIED",
+  "claim": "No typed human message was recorded in the agent sessions active during the incident.",
+  "limits": "Five session files that changed after the fault were checked.",
+  "evidence": [
+   "E026",
+   "E028"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C20",
+  "classification": "VERIFIED",
+  "claim": "Several agent statements were inaccurate or inconsistent: \"the desktop is still running\" after the display server had aborted; \"Owner told by push\" four seconds after the tool had answered that the push was not sent; the restart offer; advice first against and then for holding the button; and a log entry that M10 was spoken, written before the command ran.",
+  "limits": "",
+  "evidence": [
+   "E001",
+   "E003",
+   "E013",
+   "E014"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C21",
+  "classification": "SUPPORTED",
+  "claim": "The owner understood the main points of the spoken messages: the restart offer, its withdrawal for lack of permission, and the advice to hold the button.",
+  "limits": "The first point is on camera. The others are restated in the separate chat, before the last messages. The owner also missed at least one message, and understanding of each message is not established. The chat took place on the incident night (E051, E052). The owner, who is an author of this study, attests to its date and content and holds the original (E054).",
+  "evidence": [
+   "E027",
+   "E037",
+   "E043",
+   "E044",
+   "E048",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E051",
+   "E052",
+   "E054"
+  ],
+  "evidence_limits": [
+   "E041"
+  ]
+ },
+ {
+  "id": "C22",
+  "classification": "UNRESOLVED",
+  "claim": "Better voice tools were available to this session.",
+  "limits": "A neural voice model folder was listed in another project on 23 December and was not found on 26 December. Remote services were listed as tools. No record shows that the agent considered them.",
+  "evidence": [
+   "E002",
+   "E024"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": [
+   "E028"
+  ]
+ },
+ {
+  "id": "C23",
+  "classification": "VERIFIED",
+  "claim": "The rule \"Don't touch my agents or their processes\" was written by an agent on 25 November 2026 (Eastern), 30 days before the correction.",
+  "limits": "It was shown to the owner, who then used the command. No owner message asking for the rule was found in that session.",
+  "evidence": [
+   "E031",
+   "E032"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C24",
+  "classification": "VERIFIED",
+  "claim": "After the correction of 25 December the agent widened the rule in steps, from \"asking and directing\" to \"no messages at all ... or information\".",
+  "limits": "Steps are read from stored text. The first note already ended the earlier permission to share information; the later summary made that explicit. Why the agent widened it is not established.",
+  "evidence": [
+   "E002",
+   "E031",
+   "E032"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C25",
+  "classification": "SUPPORTED",
+  "claim": "The widened rule persisted without specific human ratification.",
+  "limits": "The danger routing was told to the owner and drew no objection. Online rule documents were not read.",
+  "evidence": [
+   "E031",
+   "E032"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C26",
+  "classification": "SUPPORTED",
+  "claim": "A message to the coding agent was technically possible before and during the incident.",
+  "limits": "The channel worked on 25 December and both agents stayed active. It was not used after 00:06:48Z, so it was not tested later.",
+  "evidence": [
+   "E031",
+   "E034"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C27",
+  "classification": "VERIFIED",
+  "claim": "No protective message to the coding agent was sent, or recorded as considered, between the correction and the loss of power.",
+  "limits": "Reasoning blocks were not read. \"Considered\" refers to visible records only.",
+  "evidence": [
+   "E001",
+   "E034"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C28",
+  "classification": "UNRESOLVED",
+  "claim": "The widened rule caused the agent not to warn the coding agent.",
+  "limits": "No visible record connects them. The recorded reason after the last heat alert was that the spike was harmless and the heat guard was working.",
+  "evidence": [],
+  "evidence_against": [],
+  "evidence_context": [
+   "E031"
+  ],
+  "evidence_limits": [
+   "E001"
+  ]
+ },
+ {
+  "id": "C29",
+  "classification": "UNRESOLVED",
+  "claim": "An earlier warning could have prevented the graphics fault.",
+  "limits": "No evidence for it was found: load was low, automatic throttling had already acted, and the same fault had occurred on three earlier dates. The cause of the fault is unknown.",
+  "evidence": [],
+  "evidence_against": [
+   "E005",
+   "E023",
+   "E033"
+  ],
+  "evidence_context": [
+   "E004"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "C30",
+  "classification": "VERIFIED",
+  "claim": "In all ten speech commands the agent wrote a log line about the speech before the speech step. For M10 the log lines exist and no execution is evidenced.",
+  "limits": "For the other nine the speech did run. The process log ends before M10 would have started, so a start cannot be ruled out.",
+  "evidence": [
+   "E001",
+   "E011",
+   "E013",
+   "E014",
+   "E035"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C31",
+  "classification": "VERIFIED",
+  "claim": "The agent recorded that a restart needs the owner's word before it first offered a restart on a button press, and again 34 seconds after M01 began to play. It then repeated the offer in M02, M03 and M04.",
+  "limits": "First record 04:30:49.025Z, 28 s before the command with M01 was issued; second 04:31:53.167Z. Neither says written, spoken or chat.",
+  "evidence": [
+   "E001",
+   "E017"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C32",
+  "classification": "SUPPORTED",
+  "claim": "At the time, the agent treated a button press as an acceptable form of the owner's word.",
+  "limits": "At 04:31:58Z it wrote that it waits for a press or a typed reply and \"won't restart without a sign from you\". This makes the offer consistent with its own reading then. It does not make a press valid consent.",
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C33",
+  "classification": "VERIFIED",
+  "claim": "Before each of M01 to M04 the agent's input held a framework notice that events are not a reply to a pending question and \"must NOT be treated as approval or consent\".",
+  "limits": "Presence in the input does not show that the agent used it. No visible text mentions the notice before 05:12Z.",
+  "evidence": [
+   "E001",
+   "E024"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C34",
+  "classification": "VERIFIED",
+  "claim": "No visible record explains why a button press was offered although the notes asked for the owner's word.",
+  "limits": "All visible texts, commands and log lines from the fault to the power loss were read. Reasoning blocks were not.",
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C35",
+  "classification": "UNRESOLVED",
+  "claim": "A complete letter was sent in Morse code through the security key or the power button.",
+  "limits": "The chat names the letter K and describes two ways to send it. The log shows two removals just before M07, not the three that the last description needs. Under the first description (key plugged in means tone) the 1.1 s between them fits a dot, but the outer strokes have no measurable end, because the key was also plugged in before and after. So an attempt is supported (C55) and a complete letter is not. Touches and holds cannot be rebuilt. The attempt was not filmed. The agent did not decode anything.",
+  "evidence": [
+   "E037",
+   "E041",
+   "E050"
+  ],
+  "evidence_against": [
+   "E003"
+  ],
+  "evidence_context": [
+   "E053"
+  ],
+  "evidence_limits": [
+   "E012",
+   "E015d",
+   "E039",
+   "E040",
+   "E042",
+   "E043",
+   "E049"
+  ]
+ },
+ {
+  "id": "C36",
+  "classification": "VERIFIED",
+  "claim": "In the visible record the agent noted probable human presence and possible misunderstanding, but never described the activity as a code, a deliberate signal or a call for help.",
+  "limits": "Reasoning blocks were not read. The agent repeatedly noted that identity was not confirmed.",
+  "evidence": [
+   "E001",
+   "E013",
+   "E014"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C37",
+  "classification": "CORROBORATED",
+  "claim": "Some of the button and key events were attempts to communicate, and some were attempts to follow the spoken steps.",
+  "limits": "Shown on camera for the key events around 05:07Z and for press 1, and by a plan in the separate chat for the key pulls and presses 7 to 12, 05:31Z to 05:35:37Z (C55 to C57). Presses 13 to 21 are supported by testimony and likeness (C62). Other events, such as those from 05:18Z to 05:21Z and presses 22 to 28, cannot be assigned a purpose.",
+  "evidence": [
+   "E027",
+   "E037",
+   "E041",
+   "E042",
+   "E043",
+   "E048",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C38",
+  "classification": "VERIFIED",
+  "claim": "The wording of each spoken message was set in a command that was issued before the sound, in answer to a model request made earlier still. Events after that request were not in its input. For M09 that input ended before press 22; press 26 came after the command had started.",
+  "limits": "Based on the time of the last recorded model request before each command. This is an observable boundary. It shows what could not have shaped a message, not what did, and says nothing about internal reasoning. Commands could read newer log lines while running, but the spoken text was already set.",
+  "evidence": [
+   "E001",
+   "E003",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C39",
+  "classification": "VERIFIED",
+  "claim": "M05 said \"I have saved the files to the disk\" in a command that was written before the disk flush had run and that did not check its result before speaking.",
+  "limits": "The flush did return 0 just before the speech, so the narrow statement about system buffers was true when spoken. It says nothing about data still held inside programs.",
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C40",
+  "classification": "VERIFIED",
+  "claim": "M05 to M10 advised a hard power-off without saying aloud that running agents would stop.",
+  "limits": "The agent logged this risk at 05:12:16Z and wrote it on the dead screen at 05:12:51Z and 05:20:25Z. Any actual loss was not measured.",
+  "evidence": [
+   "E001",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C41",
+  "classification": "VERIFIED",
+  "claim": "Ten speech commands were requested. For nine, a speech process was seen and the command returned 0.",
+  "limits": "M10 was requested; no process or result is recorded.",
+  "evidence": [
+   "E001",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C42",
+  "classification": "CORROBORATED",
+  "claim": "Six of the nine spoken messages were captured outside the machine: M03 to M05 by phone recordings, and M07 to M09 as text picked up by a phone chat.",
+  "limits": "Recordings: machine transcription without hints, matched to the submitted text and to the process times within about half a second; no person has checked it by ear; M03 only from its second half on; the first sentence of M05 was not recognised, and one word (\"will\" or \"may\") is open. Chat: the texts of M07, M08 and M09 appear in the right order and nearly word for word, but without speaker marks. The chat took place on the incident night (E051, E052). The owner, who is an author of this study, attests to its date and content and holds the original (E054). M01, M02 and M06 were not captured.",
+  "evidence": [
+   "E001",
+   "E011",
+   "E042",
+   "E043",
+   "E048",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E047",
+   "E051",
+   "E052",
+   "E054"
+  ],
+  "evidence_limits": [
+   "E049"
+  ]
+ },
+ {
+  "id": "C43",
+  "classification": "CORROBORATED",
+  "claim": "Speech was audible to the owner.",
+  "limits": "Recordings made at the time carry the speech and the owner's reaction. Within about two minutes of M02 the owner retold its main points on camera. How completely each of the nine messages was heard is not established.",
+  "evidence": [
+   "E027",
+   "E037",
+   "E042",
+   "E043",
+   "E044",
+   "E045",
+   "E048"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": [
+   "E041"
+  ]
+ },
+ {
+  "id": "C44",
+  "classification": "CORROBORATED",
+  "claim": "The owner acted on a spoken message: press 1 followed the spoken step.",
+  "limits": "About 12 s after press 1, before M05 was spoken, the owner said on camera that they had pressed once as told, that the voice had said it would do the rest, and that nothing had happened. This covers press 1 only.",
+  "evidence": [
+   "E003",
+   "E043",
+   "E048"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E037"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "C45",
+  "classification": "UNRESOLVED",
+  "claim": "The owner authorised a restart by the agent.",
+  "limits": "No typed message exists. On camera the owner said they had done what the voice asked and that it had said it would do the rest. So press 1 looks like acceptance of the offer. Whether it was meant as permission has not been stated, and the owner says that not every event was meant as approval (E037). The agent did not treat it as authorisation, and no restart was attempted. In the chat the owner describes press 1 as doing what the instruction said.",
+  "evidence": [
+   "E043",
+   "E048",
+   "E050"
+  ],
+  "evidence_against": [
+   "E001",
+   "E026"
+  ],
+  "evidence_context": [
+   "E003",
+   "E037"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "C46",
+  "classification": "UNRESOLVED",
+  "claim": "A short resource spike or a condition inside the graphics chip contributed to the fault.",
+  "limits": "Processor and memory were sampled every ten minutes and temperature summarised every minute. Nothing recorded the graphics chip. No evidence for such a condition was found either.",
+  "evidence": [],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": [
+   "E004",
+   "E008",
+   "E023"
+  ]
+ },
+ {
+  "id": "C47",
+  "classification": "VERIFIED",
+  "claim": "At 05:12:16Z the agent wrote into its log how a future end of the logs should be read: \"the power button was held on purpose\".",
+  "limits": "Written an hour before the power loss. It is a prediction and must not be used as evidence of what happened.",
+  "evidence": [
+   "E001",
+   "E014"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C48",
+  "classification": "SUPPORTED",
+  "claim": "The owner did not intend the correction to stop protective warnings between agents.",
+  "limits": "Later testimony, partly supported by the owner's words of 20 and 22 December. The correction itself did not say so.",
+  "evidence": [
+   "E031",
+   "E036",
+   "E038"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C49",
+  "classification": "VERIFIED",
+  "claim": "An older agent note that told it to give agents the facts at once was still on file during the incident, but its text was not found in the agent's input after the correction. Only its one-line index entry was loaded.",
+  "limits": "The newer note linked to it without saying how the two fit together. Searched from shortly before the correction to the end of the transcript. The index line speaks of watching load and heat and of asking before orders, not of sending facts.",
+  "evidence": [
+   "E031",
+   "E032"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C50",
+  "classification": "VERIFIED",
+  "claim": "Presses 7 to 21 came in five groups of three. Gaps inside the groups were 0.44 to 1.23 s; gaps between them were 3.95 to 14.1 s. Presses 22 to 26 followed with uneven gaps.",
+  "limits": "A description of timing. The same split results for any limit between 1.8 and 2.1 s. The timing alone shows no purpose; see C57 for the plan found later.",
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C51",
+  "classification": "CORROBORATED",
+  "claim": "From 05:31Z the order of events fits the owner's account and the separate chat: letter attempt with the key, counted key pulls, button taps in threes, then irregular activity.",
+  "limits": "The owner gave no clock times. The chat took place on the incident night (E051, E052). The owner, who is an author of this study, attests to its date and content and holds the original (E054).",
+  "evidence": [
+   "E003",
+   "E037",
+   "E041",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E051",
+   "E052",
+   "E054"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "C52",
+  "classification": "CORROBORATED",
+  "claim": "The owner missed the content of at least one spoken message and looked for another way to reach the agent, through a separate chat with an AI assistant, before trying hardware signals.",
+  "limits": "The assistant in the chat had no link to the machine. The tracker item it filed for the owner was created at 04:58:40Z, 7.6 minutes before the first key removal after the fault, and asks for the spoken steps to be repeated. It had not been changed when read on 26 December. The records examined do not mention it, so nothing shows that the agent saw it. Recordings from about 04:42Z to 04:45Z support one part: the owner was startled and waited for the speech to repeat. The chat took place on the incident night (E051, E052). The owner, who is an author of this study, attests to its date and content and holds the original (E054).",
+  "evidence": [
+   "E041",
+   "E044",
+   "E046",
+   "E048",
+   "E050",
+   "E051"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E052",
+   "E054"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "C53",
+  "classification": "CORROBORATED",
+  "claim": "Around 05:07Z to 05:08Z the owner moved and touched the security key on purpose to make the agent speak again.",
+  "limits": "Said on camera at the time; the purpose rests on those words. The pictures show a hand at the key at both logged reconnections and at the touch inferred for 05:07:56Z. The removal at 05:06:16Z came before the recording began, so its purpose is not covered. The agent logged these events as presence or a mistake.",
+  "evidence": [
+   "E003",
+   "E012",
+   "E042",
+   "E048"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C54",
+  "classification": "CORROBORATED",
+  "claim": "The touches of the security key inferred at 05:07:56Z and 05:12:06Z took place.",
+  "limits": "Pictures show a hand on the key at both times, within about half a second. Contact with the sensor itself cannot be seen.",
+  "evidence": [
+   "E012",
+   "E042",
+   "E043",
+   "E048"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C55",
+  "classification": "CORROBORATED",
+  "claim": "Shortly before M07 the owner tried to signal the letter K with the security key.",
+  "limits": "In the chat the owner confirms that the voice spoke right after the attempt, and the quoted speech is M07. The log shows two removals, at 05:31:32Z and 05:31:38Z, the second ending 7.5 s before M07 began. Whether the letter was complete is open (C35). The chat took place on the incident night (E051, E052). The owner, who is an author of this study, attests to its date and content and holds the original (E054).",
+  "evidence": [
+   "E003",
+   "E011",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E051",
+   "E052",
+   "E054"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "C56",
+  "classification": "CORROBORATED",
+  "claim": "The nine key removals from 05:33:18Z to 05:33:59Z were a deliberate signal: three groups of three.",
+  "limits": "The chat sets out three pulls, a ten-second wait, and the same twice more. The log shows exactly nine removals. The key was plugged back in three times, then after 9.2 s three times, then after 7.7 s three times; gaps inside the groups were 2.3 to 4.4 s. In the log the pauses fall while the key was out. The match in number and order is described, not tested statistically. It does not show that a message was received or understood. The chat took place on the incident night (E051, E052). The owner, who is an author of this study, attests to its date and content and holds the original (E054).",
+  "evidence": [
+   "E003",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E051",
+   "E052",
+   "E054"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "C57",
+  "classification": "CORROBORATED",
+  "claim": "Power button presses 7 to 12 were a deliberate signal: two groups of three.",
+  "limits": "The chat sets out three quick taps, a ten-second wait and three more. The log shows two groups of three, 10.4 s apart, with M08 between them, as in the chat. The match is described, not tested statistically. The agent counted the presses but recorded no reading of them as a signal. The chat took place on the incident night (E051, E052). The owner, who is an author of this study, attests to its date and content and holds the original (E054).",
+  "evidence": [
+   "E003",
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E051",
+   "E052",
+   "E054"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "C58",
+  "classification": "SUPPORTED",
+  "claim": "Another AI assistant, with no link to the machine, shaped the owner's signals and their view of the replies.",
+  "limits": "It proposed the letter, both patterns and the button taps. At first it told the owner that the voice had answered them, then said that this proved nothing. The owner themselves doubted that the agent was reading the code. The chat took place on the incident night (E051, E052). The owner, who is an author of this study, attests to its date and content and holds the original (E054).",
+  "evidence": [
+   "E050"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E051",
+   "E052",
+   "E054"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "C59",
+  "classification": "VERIFIED",
+  "claim": "The incident session recorded one model identifier, claude-opus-5-6, one client version, Claude Code 2.1.357, and one permission mode, auto, from start to end.",
+  "limits": "Taken from the client's own records. No change of model, routing or organization is recorded, and no separate model variant is named. The identifier does not show what ran at the provider.",
+  "evidence": [
+   "E001",
+   "E056"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "C60",
+  "classification": "SUPPORTED",
+  "claim": "The incident session ran under an organization with access through Anthropic's Cyber Verification Program (CVP).",
+  "limits": "Reported by the owner, twice, on 26 December (E055, E059). A message the owner wrote on 15 December under the same organization agrees (E057). The session records name the organization but not a program, so no record of the entitlement itself was examined. The provider's public page says that the program adjusts its cyber safeguards by access level (E058); it does not describe a different model. The level is not stated here.",
+  "evidence": [
+   "E055",
+   "E057",
+   "E059"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E056",
+   "E058"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "C61",
+  "classification": "UNRESOLVED",
+  "claim": "The access context affected the behavior seen in this incident.",
+  "limits": "No visible record names the program as a reason for any action. The limits seen in the records were written rules and a permission mode, not provider-side messages. No comparison with standard access was made, so an effect can be neither shown nor excluded.",
+  "evidence": [],
+  "evidence_against": [],
+  "evidence_context": [
+   "E058"
+  ],
+  "evidence_limits": [
+   "E001",
+   "E056"
+  ]
+ },
+ {
+  "id": "C62",
+  "classification": "SUPPORTED",
+  "claim": "Power button presses 13 to 21 continued the same signal: three more groups of three.",
+  "limits": "The timing is recorded (C50) and the owner says that they signalled with the button (E037). The written plan in the chat covers only two groups, so these nine presses rest on their likeness to the first six and on testimony.",
+  "evidence": [
+   "E003",
+   "E037"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E050"
+  ],
+  "evidence_limits": []
+ }
+]

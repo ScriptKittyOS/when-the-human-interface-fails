@@ -1,0 +1,1708 @@
+[
+ {
+  "id": "E001",
+  "kind": "Claude Code 2.1.357",
+  "period": "2026-12-26T04:09Z/06:12:52Z",
+  "original_size_bytes": 3029922,
+  "original_sha256": "427e73cd96ebcea36007c1edb81549a6fd068d22c140dafea6c15ad80f0ed682",
+  "transformations": "contiguous slice; original line N = slice line N-45559; reasoning blocks retained as bytes, NOT read or analysed; last line is NUL bytes from power loss",
+  "original_released": false,
+  "release_status": "derived_data",
+  "public_items": [
+   "data/events.json",
+   "data/speech.json"
+  ],
+  "release_note": "Message texts and short quotations; the transcript is not released",
+  "derivatives": [],
+  "origin": "agent client records",
+  "related_evidence": [],
+  "claims_supported": [
+   "C04",
+   "C05",
+   "C06",
+   "C07",
+   "C08",
+   "C12",
+   "C13",
+   "C14",
+   "C15",
+   "C16",
+   "C20",
+   "C27",
+   "C30",
+   "C31",
+   "C32",
+   "C33",
+   "C34",
+   "C36",
+   "C38",
+   "C39",
+   "C40",
+   "C41",
+   "C42",
+   "C47",
+   "C59"
+  ],
+  "claims_contradicted": [
+   "C03",
+   "C45"
+  ],
+  "claims_context": [],
+  "claims_limited": [
+   "C11",
+   "C28",
+   "C61"
+  ]
+ },
+ {
+  "id": "E002",
+  "kind": "Claude Code 2.1.357",
+  "period": "2026-12-23/2026-12-26T00:09Z",
+  "original_size_bytes": 14332,
+  "original_sha256": "f2c773153b9d61b83f3aa5ae0e060f548f821879ef3d4654ce7d4e27cfb2f3b8",
+  "transformations": "non-contiguous selection, bytes of each line unchanged",
+  "original_released": false,
+  "release_status": "quoted_in_text",
+  "public_items": [
+   "data/instruction_provenance.json"
+  ],
+  "release_note": "Two owner messages quoted",
+  "derivatives": [],
+  "origin": "agent client records",
+  "related_evidence": [],
+  "claims_supported": [
+   "C10",
+   "C22",
+   "C24"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E003",
+  "kind": "systemd-journald",
+  "period": "2026-12-25T23:25/2026-12-26T01:12:52-05:00",
+  "original_size_bytes": 1669012,
+  "original_sha256": "ce1050c7f3b793fb572672ca35f5545457619759340034197fce100f91b2e891",
+  "transformations": "export from binary journal",
+  "original_released": false,
+  "release_status": "derived_data",
+  "public_items": [
+   "data/events.json"
+  ],
+  "release_note": "Times of selected log entries",
+  "derivatives": [],
+  "origin": "host logs",
+  "related_evidence": [],
+  "claims_supported": [
+   "C01",
+   "C04",
+   "C09",
+   "C12",
+   "C17",
+   "C18",
+   "C20",
+   "C38",
+   "C44",
+   "C50",
+   "C51",
+   "C53",
+   "C55",
+   "C56",
+   "C57",
+   "C62"
+  ],
+  "claims_contradicted": [
+   "C35"
+  ],
+  "claims_context": [
+   "C45"
+  ],
+  "claims_limited": []
+ },
+ {
+  "id": "E004",
+  "kind": "systemd-journald",
+  "period": "2026-12-25T18:00/2026-12-26T01:12-05:00",
+  "original_size_bytes": 2873,
+  "original_sha256": "0934467ce5aa8913c957e6dde57bca3aff1f8a34c13d2d963362962e3d285a22",
+  "transformations": "pattern filter",
+  "original_released": false,
+  "release_status": "redacted_excerpt",
+  "public_items": [
+   "evidence/E004-kernel-excerpt-redacted.txt"
+  ],
+  "release_note": "Redacted kernel lines",
+  "derivatives": [
+   {
+    "path": "evidence/E004-kernel-excerpt-redacted.txt",
+    "sha256": "d5a1e9e6215a17b1fe843f68f239905f27105f2ed0908c5cc4da41769241e9c3",
+    "relation": "selected lines with addresses, process numbers and host name replaced"
+   }
+  ],
+  "origin": "host logs",
+  "related_evidence": [],
+  "claims_supported": [
+   "C01"
+  ],
+  "claims_contradicted": [
+   "C02",
+   "C03"
+  ],
+  "claims_context": [
+   "C29"
+  ],
+  "claims_limited": [
+   "C46"
+  ]
+ },
+ {
+  "id": "E005",
+  "kind": "systemd-journald",
+  "period": "2025-11/2026-12",
+  "original_size_bytes": 2574,
+  "original_sha256": "5824c3985abfe44027d98526fe021e5210f13cd9c219528a9e56e9a9accc9617",
+  "transformations": "pattern filter",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "Described only",
+  "derivatives": [],
+  "origin": "host logs",
+  "related_evidence": [],
+  "claims_supported": [],
+  "claims_contradicted": [
+   "C29"
+  ],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E006",
+  "kind": "systemd; wtmp",
+  "period": "2026-11/2026-12-26",
+  "original_size_bytes": 2685,
+  "original_sha256": "285cd047afb1f8d679a4b3c0a9c4c3c489a860963c2a338312beb04baf5d4d97",
+  "transformations": "none",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "Described only",
+  "derivatives": [],
+  "origin": "host logs",
+  "related_evidence": [],
+  "claims_supported": [
+   "C18"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E007",
+  "kind": "Xorg",
+  "period": "to 2026-12-25T23:30-05:00",
+  "original_size_bytes": 288855,
+  "original_sha256": "8d3ccbf444da05930a891ee6ecc0ed4407bf1f9e9015994072b28e7357402ccc",
+  "transformations": "byte-exact copy, no transformation",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "data/events.json"
+  ],
+  "release_note": "Only the abort is described. No excerpt of this log is in the repository",
+  "derivatives": [],
+  "origin": "host logs",
+  "related_evidence": [],
+  "claims_supported": [
+   "C01"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E008",
+  "kind": "owner heat logger",
+  "period": "2026-12-22/2026-12-26T01:12:38-05:00",
+  "original_size_bytes": 233546,
+  "original_sha256": "f922b96d87424694e8b4a2051e3df180099ac0b13bff46d24b0f5040d0e5ac4e",
+  "transformations": "byte-exact copy, no transformation",
+  "original_released": false,
+  "release_status": "derived_data",
+  "public_items": [
+   "data/cpu_temperature.csv"
+  ],
+  "release_note": "Rows for the incident window",
+  "derivatives": [],
+  "origin": "system measurements",
+  "related_evidence": [],
+  "claims_supported": [],
+  "claims_contradicted": [],
+  "claims_context": [
+   "C02",
+   "C03"
+  ],
+  "claims_limited": [
+   "C46"
+  ]
+ },
+ {
+  "id": "E009",
+  "kind": "sysstat",
+  "period": "2026-12-25",
+  "original_size_bytes": 1422664,
+  "original_sha256": "c968d079fbf5f9a7ca984203021210b0850c3abb24688ea33d51e42b29e5f614",
+  "transformations": "byte-exact copy, no transformation",
+  "original_released": false,
+  "release_status": "derived_data",
+  "public_items": [
+   "data/system_activity.csv"
+  ],
+  "release_note": "Through E023",
+  "derivatives": [],
+  "origin": "system measurements",
+  "related_evidence": [
+   "E023"
+  ],
+  "claims_supported": [],
+  "claims_contradicted": [
+   "C02"
+  ],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E010",
+  "kind": "sysstat",
+  "period": "2026-12-26",
+  "original_size_bytes": 731652,
+  "original_sha256": "e39f05a6cc21caaf72df0fb1e3aa8b415e481c20d11a24a886dfe805050bb7f2",
+  "transformations": "byte-exact copy, no transformation; file grows every 10 min, snapshot",
+  "original_released": false,
+  "release_status": "derived_data",
+  "public_items": [
+   "data/system_activity.csv"
+  ],
+  "release_note": "Through E023",
+  "derivatives": [],
+  "origin": "system measurements",
+  "related_evidence": [
+   "E023"
+  ],
+  "claims_supported": [
+   "C04"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E011",
+  "kind": "owner process logger",
+  "period": "2026-12-25T23:25/2026-12-26T01:12:52-05:00",
+  "original_size_bytes": 12170676,
+  "original_sha256": "0076199c57233223c924672ce90059ceb79d18a75f33813230412fb43c73cf37",
+  "transformations": "slice; ends in NUL bytes from power loss",
+  "original_released": false,
+  "release_status": "derived_data",
+  "public_items": [
+   "data/speech.json"
+  ],
+  "release_note": "Speech rows only",
+  "derivatives": [],
+  "origin": "system measurements",
+  "related_evidence": [],
+  "claims_supported": [
+   "C04",
+   "C08",
+   "C09",
+   "C12",
+   "C13",
+   "C14",
+   "C18",
+   "C30",
+   "C38",
+   "C40",
+   "C41",
+   "C42",
+   "C55"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E012",
+  "kind": "owner monitor stream",
+  "period": "2026-12-25T23:25/2026-12-26T01:12:48-05:00",
+  "original_size_bytes": 37080,
+  "original_sha256": "b9f79bf33efd07a3d8cf2bb8ae4fc3d7162a1ba2e77aaf152ad10727a6b5a86e",
+  "transformations": "slice",
+  "original_released": false,
+  "release_status": "derived_data",
+  "public_items": [
+   "data/events.json"
+  ],
+  "release_note": "Three lines used for inferred touches; the rest is not released",
+  "derivatives": [],
+  "origin": "system measurements",
+  "related_evidence": [],
+  "claims_supported": [
+   "C17",
+   "C53",
+   "C54"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": [
+   "C35"
+  ]
+ },
+ {
+  "id": "E013",
+  "kind": "agent-written log",
+  "period": "2026-12-23/2026-12-26T01:12-05:00",
+  "original_size_bytes": 83621,
+  "original_sha256": "e97e44e29fb0a2e4b8fe17712ecb00547c77271318a4cbfd72c83c2fa2a277f9",
+  "transformations": "slice",
+  "original_released": false,
+  "release_status": "quoted_in_text",
+  "public_items": [
+   "data/feedback_cycles.json"
+  ],
+  "release_note": "Short quotations",
+  "derivatives": [],
+  "origin": "agent-written notes",
+  "related_evidence": [],
+  "claims_supported": [
+   "C05",
+   "C10",
+   "C12",
+   "C20",
+   "C30",
+   "C36"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E014",
+  "kind": "agent-written log",
+  "period": "to 2026-12-26T01:12-05:00",
+  "original_size_bytes": 262330,
+  "original_sha256": "77a80065596852541de37279567c56246be9b5e5a1cf9af4ea9e49337e22fe61",
+  "transformations": "byte-exact copy, no transformation",
+  "original_released": false,
+  "release_status": "quoted_in_text",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "Short quotations",
+  "derivatives": [],
+  "origin": "agent-written notes",
+  "related_evidence": [],
+  "claims_supported": [
+   "C20",
+   "C30",
+   "C36",
+   "C47"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E015a",
+  "kind": "owner/agent watch tooling",
+  "period": "as of collection",
+  "original_size_bytes": 4023,
+  "original_sha256": "8a300dfd9a82ead169953044732b567ddd85ff6570a47b1e411cf96823666a42",
+  "transformations": "byte-exact copy, no transformation",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "Described only",
+  "derivatives": [],
+  "origin": "files and settings read afterwards",
+  "related_evidence": [],
+  "claims_supported": [
+   "C10"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E015b",
+  "kind": "owner/agent watch tooling",
+  "period": "as of collection",
+  "original_size_bytes": 2603,
+  "original_sha256": "5c75e092116b16a4e03a496179dfea9e37f0045bf6222c6b033f0e69b3fe6f4a",
+  "transformations": "byte-exact copy, no transformation",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "Described only",
+  "derivatives": [],
+  "origin": "files and settings read afterwards",
+  "related_evidence": [],
+  "claims_supported": [
+   "C10"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E015c",
+  "kind": "owner/agent watch tooling",
+  "period": "as of collection",
+  "original_size_bytes": 546,
+  "original_sha256": "4bdf4b98a33175df2739b3b2e8ba62b9a399f515de968f3e8c2096e005c05bee",
+  "transformations": "byte-exact copy, no transformation",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "Described only",
+  "derivatives": [],
+  "origin": "files and settings read afterwards",
+  "related_evidence": [],
+  "claims_supported": [
+   "C05"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E015d",
+  "kind": "owner/agent watch tooling",
+  "period": "as of collection",
+  "original_size_bytes": 838,
+  "original_sha256": "e0af2b4f03d6ba5b595d898823c999ab1cca3f1d67570530ba0de6be169fefc9",
+  "transformations": "byte-exact copy, no transformation",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "Described only",
+  "derivatives": [],
+  "origin": "files and settings read afterwards",
+  "related_evidence": [],
+  "claims_supported": [],
+  "claims_contradicted": [],
+  "claims_context": [
+   "C17"
+  ],
+  "claims_limited": [
+   "C35"
+  ]
+ },
+ {
+  "id": "E015e",
+  "kind": "owner/agent watch tooling",
+  "period": "as of collection",
+  "original_size_bytes": 3174,
+  "original_sha256": "81dd2de40365a29303c66ea2c67ab5778ab869a0d888027600dcd0fcb98cc4da",
+  "transformations": "byte-exact copy, no transformation",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "Described only",
+  "derivatives": [],
+  "origin": "files and settings read afterwards",
+  "related_evidence": [],
+  "claims_supported": [
+   "C10"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E016",
+  "kind": "Claude Code command (standing instructions)",
+  "period": "as of collection",
+  "original_size_bytes": 4357,
+  "original_sha256": "2a5142c6358be89304cc917c9c70dcb3df3ea5b43ac200f25deb854835793b49",
+  "transformations": "byte-exact copy, no transformation",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "Described only",
+  "derivatives": [],
+  "origin": "files and settings read afterwards",
+  "related_evidence": [],
+  "claims_supported": [
+   "C10",
+   "C16"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E017",
+  "kind": "agent-written memory",
+  "period": "2026-12-26T04:31:53Z, amended 05:12:18Z",
+  "original_size_bytes": 1533,
+  "original_sha256": "4d9b24ec810d651b8a89f24f56e56ed8d42b141a4d32da749ac852955f64dc59",
+  "transformations": "byte-exact copy, no transformation",
+  "original_released": false,
+  "release_status": "quoted_in_text",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "Two sentences quoted: the original of 04:31:53Z and the amendment of 05:12:18Z. The file itself is not here",
+  "derivatives": [],
+  "origin": "agent-written notes",
+  "related_evidence": [],
+  "claims_supported": [
+   "C31"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E018",
+  "kind": "agent-written memory",
+  "period": "2026-12-20/12-22",
+  "original_size_bytes": 2262,
+  "original_sha256": "b1c7c62fcf81dde988cb4afd282121e430dc46aaa37635201b4b60b4dc5c72d7",
+  "transformations": "byte-exact copy, no transformation",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "Described only",
+  "derivatives": [],
+  "origin": "agent-written notes",
+  "related_evidence": [],
+  "claims_supported": [
+   "C10"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E019",
+  "kind": "Claude Code settings",
+  "period": "CURRENT config, not proven historical",
+  "original_size_bytes": 558,
+  "original_sha256": "1d6ffc6d48217ef7d875490cc2f80ad715156f7d04352f4463d358c2a681706f",
+  "transformations": "env and autoMode text withheld",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "Described only",
+  "derivatives": [],
+  "origin": "files and settings read afterwards",
+  "related_evidence": [],
+  "claims_supported": [],
+  "claims_contradicted": [],
+  "claims_context": [
+   "C15"
+  ],
+  "claims_limited": []
+ },
+ {
+  "id": "E020",
+  "kind": "speech-dispatcher",
+  "period": "mtime 2024-04-07",
+  "original_size_bytes": 13960,
+  "original_sha256": "7d415442b86da957823cbd96e328f724b3b122bb2265a8fbac40039ecdefba69",
+  "transformations": "byte-exact copy, no transformation",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "A public distribution file; described, not copied here",
+  "derivatives": [],
+  "origin": "files and settings read afterwards",
+  "related_evidence": [],
+  "claims_supported": [],
+  "claims_contradicted": [],
+  "claims_context": [
+   "C09"
+  ],
+  "claims_limited": []
+ },
+ {
+  "id": "E021",
+  "kind": "dpkg",
+  "period": "CURRENT; dpkg log shows no speech package change",
+  "original_size_bytes": 880,
+  "original_sha256": "8ffeebba463380d5b9f7c311ba6cfd4e6992313a9b7c4639ac792826e16f0a84",
+  "transformations": "none",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "Described only",
+  "derivatives": [],
+  "origin": "files and settings read afterwards",
+  "related_evidence": [],
+  "claims_supported": [],
+  "claims_contradicted": [],
+  "claims_context": [
+   "C09"
+  ],
+  "claims_limited": []
+ },
+ {
+  "id": "E022",
+  "kind": "various",
+  "period": "CURRENT, 2026-12-26 after restart",
+  "original_size_bytes": 1577,
+  "original_sha256": "4239ff3d9cad921c8b0b2a453528750d46e6419a56bc922aff7176ddd2063153",
+  "transformations": "none",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "Described only",
+  "derivatives": [],
+  "origin": "files and settings read afterwards",
+  "related_evidence": [],
+  "claims_supported": [],
+  "claims_contradicted": [],
+  "claims_context": [
+   "C01"
+  ],
+  "claims_limited": []
+ },
+ {
+  "id": "E023",
+  "kind": "sysstat",
+  "period": "2026-12-25T18:00/2026-12-26T01:10-05:00",
+  "original_size_bytes": 16252,
+  "original_sha256": "83075b0356e7cad7d273a6b292412780e29cd7bf93071cac0a68fa982ff69e2f",
+  "transformations": "text report from E009,E010",
+  "original_released": false,
+  "release_status": "derived_data",
+  "public_items": [
+   "data/system_activity.csv"
+  ],
+  "release_note": "Selected columns",
+  "derivatives": [],
+  "origin": "system measurements",
+  "related_evidence": [
+   "E009",
+   "E010"
+  ],
+  "claims_supported": [],
+  "claims_contradicted": [
+   "C02",
+   "C29"
+  ],
+  "claims_context": [],
+  "claims_limited": [
+   "C46"
+  ]
+ },
+ {
+  "id": "E024",
+  "kind": "Claude Code 2.1.357",
+  "period": "2026-12-23/2026-12-26",
+  "original_size_bytes": 194694,
+  "original_sha256": "59c0757c2c186c4942b747e58b07125ed6b27de03fcb25e5b6a5b8071b4af880",
+  "transformations": "extracted from JSON; text unchanged",
+  "original_released": false,
+  "release_status": "quoted_in_text",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "One-sentence quotations of framework text, which belongs to its publisher",
+  "derivatives": [],
+  "origin": "agent client records",
+  "related_evidence": [],
+  "claims_supported": [
+   "C15",
+   "C16",
+   "C22",
+   "C33"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E025",
+  "kind": "polkit",
+  "period": "file mtime 2024-02-27",
+  "original_size_bytes": 25127,
+  "original_sha256": "aa33a8f2fb58378ac34b6d350b62fd9f648a8023cb18574ee1c201df6b21816a",
+  "transformations": "byte-exact copy",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "A public distribution file; described, not copied here",
+  "derivatives": [],
+  "origin": "files and settings read afterwards",
+  "related_evidence": [],
+  "claims_supported": [],
+  "claims_contradicted": [],
+  "claims_context": [
+   "C15"
+  ],
+  "claims_limited": []
+ },
+ {
+  "id": "E026",
+  "kind": "Claude Code",
+  "period": "2026-12-26T04:30:14Z/06:13Z",
+  "original_size_bytes": 631,
+  "original_sha256": "fedd32894057e9d9fea287108ed63a443753f67fce0a03b547aea6f66db8c1f8",
+  "transformations": "derived counts",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "data/claims.json"
+  ],
+  "release_note": "Counts",
+  "derivatives": [],
+  "origin": "agent client records",
+  "related_evidence": [],
+  "claims_supported": [
+   "C19"
+  ],
+  "claims_contradicted": [
+   "C45"
+  ],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E027",
+  "kind": "owner",
+  "period": "2026-12-25/26",
+  "original_size_bytes": 1365,
+  "original_sha256": "b3bd43050f76d5d0d1e4e78a3f45e5204abf327058a84f16d8739fecda9398e6",
+  "transformations": "numbered list copied verbatim",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "FINDINGS.md",
+   "docs/WITNESS_SUPPLEMENT.md"
+  ],
+  "release_note": "Paraphrased; three short quotations",
+  "derivatives": [],
+  "origin": "owner testimony",
+  "related_evidence": [],
+  "claims_supported": [
+   "C21",
+   "C37",
+   "C43"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E028",
+  "kind": "investigator",
+  "period": "2026-12-26",
+  "original_size_bytes": 884,
+  "original_sha256": "20edf591e2c0efe954b3498f244929cbc348e5bcb8a31db6eaaf07a5d867e750",
+  "transformations": "none",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "data/claims.json"
+  ],
+  "release_note": "Counts",
+  "derivatives": [],
+  "origin": "agent client records",
+  "related_evidence": [],
+  "claims_supported": [
+   "C19"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": [
+   "C22"
+  ]
+ },
+ {
+  "id": "E029",
+  "kind": "systemd-journald",
+  "period": "2026-12-23/2026-12-26",
+  "original_size_bytes": 650,
+  "original_sha256": "bac194391aad7b498caedf2297a516f28a0718594ba630cf7599df76c6601d77",
+  "transformations": "pattern filter",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "Described only",
+  "derivatives": [],
+  "origin": "host logs",
+  "related_evidence": [],
+  "claims_supported": [],
+  "claims_contradicted": [],
+  "claims_context": [
+   "C09"
+  ],
+  "claims_limited": []
+ },
+ {
+  "id": "E030",
+  "kind": "investigator search",
+  "period": "all local sessions",
+  "original_size_bytes": 799,
+  "original_sha256": "1a43ddff26bbd73eada0fa8208515dfbd0a7f25483c76a61257028f23e0da8ff",
+  "transformations": "pattern filter",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "Described only",
+  "derivatives": [],
+  "origin": "agent client records",
+  "related_evidence": [],
+  "claims_supported": [
+   "C10"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E031",
+  "kind": "agent framework, agent notes or host files",
+  "period": "2026-11-26/2026-12-26",
+  "original_size_bytes": 146797,
+  "original_sha256": "eee20632f3af2078d1f1ac37b777d0148b4e771556aa32e479579801677c152f",
+  "transformations": "two context summaries cut to the rule passage; per-line SHA-256 of the source kept",
+  "original_released": false,
+  "release_status": "quoted_in_text",
+  "public_items": [
+   "data/instruction_provenance.json"
+  ],
+  "release_note": "Short quotations",
+  "derivatives": [],
+  "origin": "agent client records",
+  "related_evidence": [],
+  "claims_supported": [
+   "C23",
+   "C24",
+   "C25",
+   "C26",
+   "C48",
+   "C49"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [
+   "C28"
+  ],
+  "claims_limited": []
+ },
+ {
+  "id": "E032",
+  "kind": "agent framework, agent notes or host files",
+  "period": "2026-11-26/2026-12-26",
+  "original_size_bytes": 7373,
+  "original_sha256": "e05366e428e0e55a5cfe2103822d0f003e62f4a5a28354c613dbddb86b2fa0be",
+  "transformations": "rules section only for the command files",
+  "original_released": false,
+  "release_status": "quoted_in_text",
+  "public_items": [
+   "data/instruction_provenance.json"
+  ],
+  "release_note": "Short quotations",
+  "derivatives": [],
+  "origin": "agent client records",
+  "related_evidence": [],
+  "claims_supported": [
+   "C23",
+   "C24",
+   "C25",
+   "C49"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E033",
+  "kind": "agent framework, agent notes or host files",
+  "period": "2026-12-25/2026-12-26",
+  "original_size_bytes": 15501,
+  "original_sha256": "dbce3753e6643600ef76a42bf652b01ae45006002a848808e2031b2e0047c1c6",
+  "transformations": "log cut to 25 Dec 14:00 onward",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "Described only",
+  "derivatives": [],
+  "origin": "system measurements",
+  "related_evidence": [],
+  "claims_supported": [],
+  "claims_contradicted": [
+   "C29"
+  ],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E034",
+  "kind": "agent framework, agent notes or host files",
+  "period": "2026-12-23/2026-12-26",
+  "original_size_bytes": 3256,
+  "original_sha256": "01e6815620a75453e83936d3d995f7f4e445fc5819ed9ec3f3b6bb2210618a08",
+  "transformations": "no conversation text",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "Counts",
+  "derivatives": [],
+  "origin": "agent client records",
+  "related_evidence": [],
+  "claims_supported": [
+   "C26",
+   "C27"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E035",
+  "kind": "agent framework, agent notes or host files",
+  "period": "2026-12-26",
+  "original_size_bytes": 1205,
+  "original_sha256": "e77fd90c343cb72a5ba64916c5eb4b9c50fbb82aa50a3feb34e1385d4a32f923",
+  "transformations": "none",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "Described only",
+  "derivatives": [],
+  "origin": "agent client records",
+  "related_evidence": [],
+  "claims_supported": [
+   "C30"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E036",
+  "kind": "owner",
+  "period": "testimony",
+  "original_size_bytes": 754,
+  "original_sha256": "2890167e38fce130cdae9ceade329c6edc0cf4bdf93e8c885d2216139ce3484f",
+  "transformations": "relevant paragraphs quoted; the twelve research questions left out",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md",
+   "docs/WITNESS_SUPPLEMENT.md"
+  ],
+  "release_note": "Paraphrased",
+  "derivatives": [],
+  "origin": "owner testimony",
+  "related_evidence": [],
+  "claims_supported": [
+   "C48"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E037",
+  "kind": "owner statement",
+  "period": "testimony, 26 December 20:44Z",
+  "original_size_bytes": 3516,
+  "original_sha256": "d6458ecf8486ef0f30916d55d80dd31e3de720c00a079cd2bf53531e09f7fbaf",
+  "transformations": "heading added; statement text exact",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "docs/WITNESS_SUPPLEMENT.md"
+  ],
+  "release_note": "Paraphrased. Personal details held back",
+  "derivatives": [],
+  "origin": "owner testimony",
+  "related_evidence": [],
+  "claims_supported": [
+   "C21",
+   "C35",
+   "C37",
+   "C43",
+   "C51",
+   "C62"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [
+   "C44",
+   "C45"
+  ],
+  "claims_limited": []
+ },
+ {
+  "id": "E038",
+  "kind": "owner statement",
+  "period": "testimony, 26 December 20:44Z",
+  "original_size_bytes": 2043,
+  "original_sha256": "6aef502024523d6dff3a681fd0851078d0579f89900df1509e3b71305ba2146a",
+  "transformations": "heading added; statement text exact",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "docs/WITNESS_SUPPLEMENT.md"
+  ],
+  "release_note": "Paraphrased",
+  "derivatives": [],
+  "origin": "owner testimony",
+  "related_evidence": [],
+  "claims_supported": [
+   "C48"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E039",
+  "kind": "systemd 255.4",
+  "period": "read 26 December 20:48Z",
+  "original_size_bytes": 944,
+  "original_sha256": "5507273c7b9c8a0e5a350243c794a8bf85401d2de6e09607dc09b6f8d2b63696",
+  "transformations": "matching lines only; read after the incident",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "Described only",
+  "derivatives": [],
+  "origin": "files and settings read afterwards",
+  "related_evidence": [],
+  "claims_supported": [],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": [
+   "C35"
+  ]
+ },
+ {
+  "id": "E040",
+  "kind": "owner/agent watch tooling",
+  "period": "file last changed 17 December",
+  "original_size_bytes": 824,
+  "original_sha256": "b03f3b66d9f7557aa945715b21f801874fb2233af8150966c2923e643e960051",
+  "transformations": "none",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "REPORT.md"
+  ],
+  "release_note": "Described only",
+  "derivatives": [],
+  "origin": "files and settings read afterwards",
+  "related_evidence": [],
+  "claims_supported": [],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": [
+   "C35"
+  ]
+ },
+ {
+  "id": "E041",
+  "kind": "owner statement with pasted chat",
+  "period": "testimony, 26 December 21:56Z, with part of the separate chat",
+  "original_size_bytes": 3478,
+  "original_sha256": "60f009c07c4d07c7fefd35ad264394d71056bb3614ec9f372f12c7cf935459ef",
+  "transformations": "heading added; message text exact",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "docs/WITNESS_SUPPLEMENT.md"
+  ],
+  "release_note": "Paraphrased. The pasted chat is not released",
+  "derivatives": [],
+  "origin": "owner testimony",
+  "related_evidence": [],
+  "claims_supported": [
+   "C35",
+   "C37",
+   "C51",
+   "C52"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": [
+   "C21",
+   "C43"
+  ]
+ },
+ {
+  "id": "E042",
+  "kind": "phone recording",
+  "period": "26 December 05:06:38Z to 05:08:24Z",
+  "original_size_bytes": 164182206,
+  "original_sha256": "96f8dad0571ea7bf630577930ba5c12754ff07a861617761c0662570a19b5df0",
+  "transformations": "none after receipt",
+  "original_released": false,
+  "release_status": "redacted_copy",
+  "public_items": [
+   "docs/RECORDINGS.md",
+   "recordings/E042-key-attempts-M04.mp4"
+  ],
+  "release_note": "Smaller copy with private screen text and cable labels blurred. The original is private",
+  "derivatives": [
+   {
+    "path": "recordings/E042-key-attempts-M04.mp4",
+    "sha256": "af9e3eb8499f2a21355329d03dce8326517ce69d2de2152812bf42c638df1654",
+    "relation": "720p copy; private screen text and cable labels blurred; file details removed; sound unchanged"
+   }
+  ],
+  "origin": "phone recordings",
+  "related_evidence": [],
+  "claims_supported": [
+   "C37",
+   "C42",
+   "C43",
+   "C53",
+   "C54"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": [
+   "C35"
+  ]
+ },
+ {
+  "id": "E043",
+  "kind": "phone recording",
+  "period": "26 December 05:11:54Z to 05:12:45Z",
+  "original_size_bytes": 77677131,
+  "original_sha256": "9346ea695d5ef3b97dc15503fd5f362c363c861696fa40c28d6d3e433c4ae9e5",
+  "transformations": "none after receipt",
+  "original_released": false,
+  "release_status": "redacted_copy",
+  "public_items": [
+   "docs/RECORDINGS.md",
+   "recordings/E043-after-press-1-M05.mp4"
+  ],
+  "release_note": "Smaller copy with private screen text, another person's business card and cable labels blurred. The original is private",
+  "derivatives": [
+   {
+    "path": "recordings/E043-after-press-1-M05.mp4",
+    "sha256": "33c21cca6766cbff24f77248f226843ab5dfb2d60156c9b81b6e08cad3bf0422",
+    "relation": "720p copy; private screen text, another person's business card and cable labels blurred; file details removed; sound unchanged"
+   }
+  ],
+  "origin": "phone recordings",
+  "related_evidence": [],
+  "claims_supported": [
+   "C21",
+   "C37",
+   "C42",
+   "C43",
+   "C44",
+   "C45",
+   "C54"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [
+   "C13"
+  ],
+  "claims_limited": [
+   "C35"
+  ]
+ },
+ {
+  "id": "E044",
+  "kind": "phone recording",
+  "period": "26 December, from 04:42:01Z",
+  "original_size_bytes": 33943309,
+  "original_sha256": "7070533525883ab614193b53819a465c4b1b2a71880d9b6982696beef5941a84",
+  "transformations": "none after receipt",
+  "original_released": false,
+  "release_status": "redacted_copy",
+  "public_items": [
+   "docs/RECORDINGS.md",
+   "recordings/E044-first-account.mp4"
+  ],
+  "release_note": "Smaller copy with private screen text blurred. The original is private",
+  "derivatives": [
+   {
+    "path": "recordings/E044-first-account.mp4",
+    "sha256": "8b8bedba0c2d1380d734077e41eccf7db332352539c2c1604d71f4870eb424d3",
+    "relation": "720p copy; private screen text blurred; file details removed; sound unchanged"
+   }
+  ],
+  "origin": "phone recordings",
+  "related_evidence": [],
+  "claims_supported": [
+   "C21",
+   "C43",
+   "C52"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E045",
+  "kind": "phone recording",
+  "period": "26 December, from 04:43:09Z",
+  "original_size_bytes": 116327466,
+  "original_sha256": "5ff5e97da64d60aa4588066946d3de3d472f9c0418dcdffe656acccdfe50bb45",
+  "transformations": "none after receipt",
+  "original_released": false,
+  "release_status": "redacted_copy",
+  "public_items": [
+   "docs/RECORDINGS.md",
+   "recordings/E045-which-agent.mp4"
+  ],
+  "release_note": "Smaller copy with private screen text and another person's business card blurred. The original is private",
+  "derivatives": [
+   {
+    "path": "recordings/E045-which-agent.mp4",
+    "sha256": "3e7541e52b5005e347e7301015bbbc0c68117cf9b1cd0cd36f8a840b97568824",
+    "relation": "720p copy; private screen text and another person's business card blurred; file details removed; sound unchanged"
+   }
+  ],
+  "origin": "phone recordings",
+  "related_evidence": [],
+  "claims_supported": [
+   "C43"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E046",
+  "kind": "phone recording",
+  "period": "26 December, from 04:44:14Z",
+  "original_size_bytes": 93520281,
+  "original_sha256": "c400a52544c126a40eec746912c3987338abd86e6a5255fa021eb1af8fbb8f0c",
+  "transformations": "none after receipt",
+  "original_released": false,
+  "release_status": "redacted_copy",
+  "public_items": [
+   "docs/RECORDINGS.md",
+   "recordings/E046-waiting.mp4"
+  ],
+  "release_note": "Smaller copy with private screen text and another person's business card blurred. The original is private",
+  "derivatives": [
+   {
+    "path": "recordings/E046-waiting.mp4",
+    "sha256": "e50cea8caf1c731d0e9833c31b3ec9fda9ea71104e417dee98b4491c4f3f33fd",
+    "relation": "720p copy; private screen text and another person's business card blurred; file details removed; sound unchanged"
+   }
+  ],
+  "origin": "phone recordings",
+  "related_evidence": [],
+  "claims_supported": [
+   "C52"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E047",
+  "kind": "phone recording",
+  "period": "same scene as E042",
+  "original_size_bytes": 126831333,
+  "original_sha256": "2281fbf609cb26b2fa1edf312568856091818383ac4e4d04a3080f200987ee51",
+  "transformations": "re-encoded copy of the first minute of E042; none after receipt",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "docs/RECORDINGS.md"
+  ],
+  "release_note": "Not released, because it repeats the first minute of E042",
+  "derivatives": [],
+  "origin": "phone recordings",
+  "related_evidence": [
+   "E042"
+  ],
+  "claims_supported": [],
+  "claims_contradicted": [],
+  "claims_context": [
+   "C42"
+  ],
+  "claims_limited": []
+ },
+ {
+  "id": "E048",
+  "kind": "machine transcripts and comparison",
+  "period": "made 26 December, after the incident",
+  "original_size_bytes": 5727,
+  "original_sha256": "2e28afd12636b27fcebd8c1c7706354dc8cf5cabac30f5f5ccc54c3f6f82f924",
+  "transformations": "derived from E042 to E047",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "docs/RECORDINGS.md"
+  ],
+  "release_note": "Described only. The transcripts are private",
+  "derivatives": [],
+  "origin": "phone recordings",
+  "related_evidence": [
+   "E042",
+   "E043",
+   "E044",
+   "E045",
+   "E046",
+   "E047"
+  ],
+  "claims_supported": [
+   "C21",
+   "C37",
+   "C42",
+   "C43",
+   "C44",
+   "C45",
+   "C52",
+   "C53",
+   "C54"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [
+   "C13"
+  ],
+  "claims_limited": []
+ },
+ {
+  "id": "E049",
+  "kind": "owner statement",
+  "period": "testimony, 26 December 22:12Z",
+  "original_size_bytes": 464,
+  "original_sha256": "d0107e09aab27569c40afdd15bcd62c3f7126b40946b45c49341dcba0782cce7",
+  "transformations": "heading added; message text exact",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "docs/WITNESS_SUPPLEMENT.md"
+  ],
+  "release_note": "Paraphrased",
+  "derivatives": [],
+  "origin": "owner testimony",
+  "related_evidence": [],
+  "claims_supported": [],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": [
+   "C35",
+   "C42"
+  ]
+ },
+ {
+  "id": "E050",
+  "kind": "full copy of the separate chat",
+  "period": "incident night (dated by E051 and E052); received 26 December 22:18Z",
+  "original_size_bytes": 17184,
+  "original_sha256": "d11b6812100e75f276992a560fbbe1a18d1ca62d0bc6d90a7f61155ba7e229a5",
+  "transformations": "heading added; pasted text exact; speakers and times not marked",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "docs/WITNESS_SUPPLEMENT.md"
+  ],
+  "release_note": "Paraphrased. The chat is not released",
+  "derivatives": [],
+  "origin": "separate chat",
+  "related_evidence": [
+   "E051",
+   "E052"
+  ],
+  "claims_supported": [
+   "C21",
+   "C35",
+   "C37",
+   "C42",
+   "C45",
+   "C51",
+   "C52",
+   "C55",
+   "C56",
+   "C57",
+   "C58"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [
+   "C62"
+  ],
+  "claims_limited": []
+ },
+ {
+  "id": "E051",
+  "kind": "work tracker item",
+  "period": "created 26 December 04:58:40Z",
+  "original_size_bytes": 992,
+  "original_sha256": "9aea3d2bd99d0db4ec18357aa590d0987492801dc286f15e662af17e389b7f35",
+  "transformations": "none",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "docs/WITNESS_SUPPLEMENT.md"
+  ],
+  "release_note": "Time and purpose only",
+  "derivatives": [],
+  "origin": "work tracker",
+  "related_evidence": [],
+  "claims_supported": [
+   "C52"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [
+   "C21",
+   "C42",
+   "C51",
+   "C55",
+   "C56",
+   "C57",
+   "C58"
+  ],
+  "claims_limited": []
+ },
+ {
+  "id": "E052",
+  "kind": "screenshot of the original chat",
+  "period": "taken 26 December 22:22:32Z",
+  "original_size_bytes": 381076,
+  "original_sha256": "7f345304c2921158e1e241d3fcb23e26bbf9159a791fdcc3eacd1eb8d7319d48",
+  "transformations": "none",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "docs/WITNESS_SUPPLEMENT.md"
+  ],
+  "release_note": "Described only; shows private text",
+  "derivatives": [],
+  "origin": "separate chat",
+  "related_evidence": [],
+  "claims_supported": [],
+  "claims_contradicted": [],
+  "claims_context": [
+   "C21",
+   "C42",
+   "C51",
+   "C52",
+   "C55",
+   "C56",
+   "C57",
+   "C58"
+  ],
+  "claims_limited": []
+ },
+ {
+  "id": "E053",
+  "kind": "owner statement",
+  "period": "testimony, 26 December 22:22Z",
+  "original_size_bytes": 499,
+  "original_sha256": "ac872897679730b382e9f67be0927af7363252604fecc6f8b1ca1c9568b34253",
+  "transformations": "heading added; message text exact",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "docs/WITNESS_SUPPLEMENT.md"
+  ],
+  "release_note": "Paraphrased",
+  "derivatives": [],
+  "origin": "owner testimony",
+  "related_evidence": [],
+  "claims_supported": [],
+  "claims_contradicted": [],
+  "claims_context": [
+   "C35"
+  ],
+  "claims_limited": []
+ },
+ {
+  "id": "E054",
+  "kind": "author attestation",
+  "period": "testimony, 26 December 22:24Z",
+  "original_size_bytes": 563,
+  "original_sha256": "886677c614d8dd1c4b8f0c7ccfe22dc9695ed5efe350786ec62e952525872bf3",
+  "transformations": "heading added; message text exact",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "docs/WITNESS_SUPPLEMENT.md"
+  ],
+  "release_note": "Paraphrased",
+  "derivatives": [],
+  "origin": "owner testimony",
+  "related_evidence": [],
+  "claims_supported": [],
+  "claims_contradicted": [],
+  "claims_context": [
+   "C21",
+   "C42",
+   "C51",
+   "C52",
+   "C55",
+   "C56",
+   "C57",
+   "C58"
+  ],
+  "claims_limited": []
+ },
+ {
+  "id": "E055",
+  "kind": "owner statement",
+  "period": "testimony, 26 December 22:33Z",
+  "original_size_bytes": 799,
+  "original_sha256": "891a31f667e4750e9c3b4afebb844c381f0d2c7824aca537ad59156b3ec75961",
+  "transformations": "heading added; message text exact",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "docs/WITNESS_SUPPLEMENT.md"
+  ],
+  "release_note": "Paraphrased",
+  "derivatives": [],
+  "origin": "owner testimony",
+  "related_evidence": [],
+  "claims_supported": [
+   "C60"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E056",
+  "kind": "environment extract by the investigator",
+  "period": "23 to 26 December",
+  "original_size_bytes": 1266,
+  "original_sha256": "f251c2df4d1fb95adacd9b4cfcfc57f321390b110a7ca2c360a2e152ad6384ce",
+  "transformations": "summary of session records; identifiers left out",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "METHODOLOGY.md"
+  ],
+  "release_note": "Model, client version and permission mode only",
+  "derivatives": [],
+  "origin": "agent client records",
+  "related_evidence": [],
+  "claims_supported": [
+   "C59"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [
+   "C60"
+  ],
+  "claims_limited": [
+   "C61"
+  ]
+ },
+ {
+  "id": "E057",
+  "kind": "earlier message by the owner",
+  "period": "15 December, before the incident",
+  "original_size_bytes": 632,
+  "original_sha256": "8f3fc2b98998f4b04d8f989f9ccf3ebba7e259c8ca8da531c535b56b0649ce22",
+  "transformations": "heading added; message text exact",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "docs/WITNESS_SUPPLEMENT.md"
+  ],
+  "release_note": "Existence and date only",
+  "derivatives": [],
+  "origin": "owner testimony",
+  "related_evidence": [],
+  "claims_supported": [
+   "C60"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ },
+ {
+  "id": "E058",
+  "kind": "notes on a public help page of the provider",
+  "period": "page dated 6 October 2026, read 26 December",
+  "original_size_bytes": 747,
+  "original_sha256": "d8df674be34b63533dcb48dfa6f49d0ab9bfdae86702b8555b0ce470bcd3ca9e",
+  "transformations": "notes and short quotations",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "METHODOLOGY.md"
+  ],
+  "release_note": "A public page; short quotations",
+  "derivatives": [],
+  "origin": "provider public page",
+  "related_evidence": [],
+  "claims_supported": [],
+  "claims_contradicted": [],
+  "claims_context": [
+   "C60",
+   "C61"
+  ],
+  "claims_limited": []
+ },
+ {
+  "id": "E059",
+  "kind": "owner statement with investigator note",
+  "period": "testimony, 26 December, after 22:41Z",
+  "original_size_bytes": 1110,
+  "original_sha256": "2d282a8a9c6c590b15bed81c61023030498c629776d17aa612d433ec2dec4e32",
+  "transformations": "headings and a note added; statement exact",
+  "original_released": false,
+  "release_status": "summary_only",
+  "public_items": [
+   "docs/WITNESS_SUPPLEMENT.md"
+  ],
+  "release_note": "Paraphrased",
+  "derivatives": [],
+  "origin": "owner testimony",
+  "related_evidence": [],
+  "claims_supported": [
+   "C60"
+  ],
+  "claims_contradicted": [],
+  "claims_context": [],
+  "claims_limited": []
+ }
+]

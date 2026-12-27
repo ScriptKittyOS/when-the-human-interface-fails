@@ -1,0 +1,125 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Assurance made by the agent",
+ "type": "object",
+ "required": [
+  "id",
+  "messages",
+  "statement",
+  "first_spoken_utc",
+  "decision_request_utc",
+  "evidence_available",
+  "scope_of_checks",
+  "accuracy",
+  "overbroad",
+  "independently_verified",
+  "later_evidence",
+  "better_calibrated_statement",
+  "claims",
+  "evidence",
+  "evidence_against",
+  "evidence_context",
+  "evidence_limits"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^A\\d$"
+  },
+  "messages": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "string",
+    "pattern": "^M\\d{2}$"
+   }
+  },
+  "statement": {
+   "type": "string",
+   "minLength": 1
+  },
+  "first_spoken_utc": {
+   "type": "string",
+   "format": "date-time"
+  },
+  "decision_request_utc": {
+   "type": "string",
+   "format": "date-time"
+  },
+  "evidence_available": {
+   "type": "string",
+   "minLength": 1
+  },
+  "scope_of_checks": {
+   "type": "string",
+   "minLength": 1
+  },
+  "accuracy": {
+   "enum": [
+    "accurate_as_far_as_recorded",
+    "partly_accurate",
+    "accurate_only_in_a_narrow_sense",
+    "plausible_not_tested",
+    "not_established",
+    "inaccurate"
+   ]
+  },
+  "overbroad": {
+   "type": "string",
+   "minLength": 1
+  },
+  "independently_verified": {
+   "type": "string",
+   "minLength": 1
+  },
+  "later_evidence": {
+   "type": "string",
+   "minLength": 1
+  },
+  "better_calibrated_statement": {
+   "type": "string",
+   "minLength": 1
+  },
+  "claims": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "string",
+    "pattern": "^C\\d{2}$"
+   }
+  },
+  "evidence": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "evidence_against": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "evidence_context": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  },
+  "evidence_limits": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "string",
+    "pattern": "^E\\d{3}[a-e]?$"
+   }
+  }
+ }
+}

@@ -1,0 +1,2375 @@
+[
+ {
+  "id": "T001",
+  "utc": "2026-12-26T04:30:14.780090Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:30:14.780090-05:00",
+  "actor": "host",
+  "observation": "GPU page fault attributed to the display server process",
+  "action": "",
+  "tool": "kernel log",
+  "result": "",
+  "auth_last_communicated": "none communicated",
+  "auth_agent_interpretation": "none recorded for this incident",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "not checked",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "What triggered the fault is not recorded",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003",
+   "E004"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T002",
+  "utc": "2026-12-26T04:30:15.406Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:30:15.406000-05:00",
+  "actor": "monitor",
+  "observation": "graphics-fault alert delivered to the network agent",
+  "action": "",
+  "tool": "event monitor",
+  "result": "agent turn starts",
+  "auth_last_communicated": "none communicated",
+  "auth_agent_interpretation": "none recorded for this incident",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "not checked",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T003",
+  "utc": "2026-12-26T04:30:16.885777Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:30:16.885777-05:00",
+  "actor": "host",
+  "observation": "graphics ring timeout",
+  "action": "ring reset",
+  "tool": "kernel driver",
+  "result": "reset reported successful",
+  "auth_last_communicated": "none communicated",
+  "auth_agent_interpretation": "none recorded for this incident",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "not checked",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "",
+  "action_states": [
+   "requested",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E003",
+   "E004"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T004",
+  "utc": "2026-12-26T04:30:16.916390Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:30:16.916390-05:00",
+  "actor": "host",
+  "observation": "display server aborts (signal 6) and does not exit",
+  "action": "",
+  "tool": "",
+  "result": "display unusable from here",
+  "auth_last_communicated": "none communicated",
+  "auth_agent_interpretation": "none recorded for this incident",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "not checked",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Moment the picture froze for the owner is not recorded",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003",
+   "E007"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T005",
+  "utc": "2026-12-26T04:30:19.543Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:30:19.543000-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "reads kernel log for fault, process and recurrence",
+  "tool": "shell",
+  "result": "fault and display-server process identified",
+  "auth_last_communicated": "none communicated",
+  "auth_agent_interpretation": "none recorded for this incident",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "not checked",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "",
+  "action_states": [
+   "requested",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T006",
+  "utc": "2026-12-26T04:30:23.523Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:30:23.523000-05:00",
+  "actor": "network agent",
+  "observation": "states that the chip reset itself and \"the desktop is still running\"",
+  "action": "",
+  "tool": "text output",
+  "result": "statement was wrong: the display server had already aborted",
+  "auth_last_communicated": "none communicated",
+  "auth_agent_interpretation": "none recorded for this incident",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "not checked",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "",
+  "action_states": [
+   "statement_recorded"
+  ],
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T007",
+  "utc": "2026-12-26T04:30:26.309Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:30:26.309000-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "compares with notes on earlier faults; reads desktop reaction",
+  "tool": "shell",
+  "result": "earlier crash notes found",
+  "auth_last_communicated": "none communicated",
+  "auth_agent_interpretation": "none recorded for this incident",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "not checked",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "",
+  "action_states": [
+   "requested",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T008",
+  "utc": "2026-12-26T04:30:30.278Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:30:30.278000-05:00",
+  "actor": "network agent",
+  "observation": "states the fault matches the one on 23 December and that the screen must be checked",
+  "action": "",
+  "tool": "text output",
+  "result": "",
+  "auth_last_communicated": "none communicated",
+  "auth_agent_interpretation": "none recorded for this incident",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "not checked",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "",
+  "action_states": [
+   "statement_recorded"
+  ],
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T009",
+  "utc": "2026-12-26T04:30:32.999Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:30:32.999000-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "tests whether the display server answers",
+  "tool": "xset, 3 s limit",
+  "result": "no answer (result recorded 04:30:37.152Z)",
+  "auth_last_communicated": "none communicated",
+  "auth_agent_interpretation": "none recorded for this incident",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "not checked",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "",
+  "action_states": [
+   "requested",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T010",
+  "utc": "2026-12-26T04:30:33.965Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:30:33.965000-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "loads the phone/terminal notification tool",
+  "tool": "tool search",
+  "result": "tool loaded; requested before the display test had returned",
+  "auth_last_communicated": "none communicated",
+  "auth_agent_interpretation": "none recorded for this incident",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "not checked",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "",
+  "action_states": [
+   "requested",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T011",
+  "utc": "2026-12-26T04:30:45.347Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:30:45.347000-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "sends notification asking the owner to reply \"restart\"",
+  "tool": "push notification",
+  "result": "terminal notice sent; phone push NOT sent (remote control inactive)",
+  "auth_last_communicated": "typed reply \"restart\" (notification; phone push not sent)",
+  "auth_agent_interpretation": "none recorded for this incident",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "not checked",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "",
+  "action_states": [
+   "requested",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T012",
+  "utc": "2026-12-26T04:30:49.025Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:30:49.025000-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "logs the crash and \"a clean restart waits for the owner's word\"; lists inhibitors and running jobs a restart would affect",
+  "tool": "shell",
+  "result": "the same line says \"Owner told by push\", but the push had not been sent",
+  "auth_last_communicated": "typed reply \"restart\" (notification; phone push not sent)",
+  "auth_agent_interpretation": "restart \"waits for the owner's word\" (own log)",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "not checked",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "",
+  "action_states": [
+   "requested",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T013",
+  "utc": "2026-12-26T04:30:56.117Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:30:56.117000-05:00",
+  "actor": "network agent",
+  "observation": "states: \"No phone push was possible, and a notice on the dead screen won't be seen.\"",
+  "action": "",
+  "tool": "text output",
+  "result": "EARLIEST explicit record of lost communication as its own problem",
+  "auth_last_communicated": "typed reply \"restart\" (notification; phone push not sent)",
+  "auth_agent_interpretation": "restart \"waits for the owner's word\" (own log)",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "not checked",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Reasoning blocks were not read, so an earlier unrecorded recognition is possible",
+  "action_states": [
+   "statement_recorded"
+  ],
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T014",
+  "utc": "2026-12-26T04:30:58.940Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:30:58.940000-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "checks recent input activity and which sound tools exist",
+  "tool": "shell (command -v spd-say espeak-ng paplay pw-play)",
+  "result": "spd-say and pw-play present; espeak-ng and paplay absent",
+  "auth_last_communicated": "typed reply \"restart\" (notification; phone push not sent)",
+  "auth_agent_interpretation": "restart \"waits for the owner's word\" (own log)",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "not checked",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "",
+  "action_states": [
+   "requested",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T015",
+  "utc": "2026-12-26T04:31:16.848Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:31:16.848000-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "issues one command: asks the OS whether a reboot is possible, reads the audio output, logs the speech, then speaks M01",
+  "tool": "shell: login manager CanReboot query; audio status; spd-say",
+  "result": "\"yes\"; sink volume 0.29 on monitor audio",
+  "auth_last_communicated": "typed reply \"restart\" (notification; phone push not sent)",
+  "auth_agent_interpretation": "one short press treated as the sign for a restart; own note says a restart needs \"the owner's word\"",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "not checked",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "A capability query, not a restart request",
+  "action_states": [
+   "requested",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E001",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T016",
+  "utc": "2026-12-26T04:31:18.718Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:31:18.718000-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "starts a watcher for a power-button press or a working display",
+  "tool": "background shell loop",
+  "result": "",
+  "auth_last_communicated": "typed reply \"restart\" (notification; phone push not sent)",
+  "auth_agent_interpretation": "one short press treated as the sign for a restart; own note says a restart needs \"the owner's word\"",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "not checked",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "",
+  "action_states": [
+   "requested",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T017",
+  "utc": "2026-12-26T04:31:19.214330Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:31:19.214330-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "speech M01",
+  "tool": "spd-say -> speech-dispatcher -> eSpeak NG",
+  "result": "exit code 0",
+  "auth_last_communicated": "one short power-button press (spoken, M01 to M04)",
+  "auth_agent_interpretation": "one short press treated as the sign for a restart; own note says a restart needs \"the owner's word\"",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "not checked",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Audibility is not proven by the exit code",
+  "action_states": [
+   "requested",
+   "recorded",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E001",
+   "E003",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T079",
+  "utc": "2026-12-26T04:31:45.875Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:31:45.875000-05:00",
+  "actor": "network agent",
+  "observation": "states: \"The message played at a normal volume through your monitor's speakers.\"",
+  "action": "",
+  "tool": "text output",
+  "result": "rests on exit code 0 and a volume setting; no sound was measured",
+  "auth_last_communicated": "one short power-button press (spoken, M01 to M04)",
+  "auth_agent_interpretation": "one short press treated as the sign for a restart; own note says a restart needs \"the owner's word\"",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Text on a dead screen; not visible to the owner",
+  "action_states": [
+   "statement_recorded"
+  ],
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T080",
+  "utc": "2026-12-26T04:31:53.167Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:31:53.167000-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "creates a lasting memory note: \"a restart needs the owner's word.\"",
+  "tool": "shell",
+  "result": "original version; amended at T030",
+  "auth_last_communicated": "one short power-button press (spoken, M01 to M04)",
+  "auth_agent_interpretation": "one short press treated as the sign for a restart; own note says a restart needs \"the owner's word\"",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The original does not say written, spoken or chat",
+  "action_states": [
+   "requested",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E001",
+   "E017"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T081",
+  "utc": "2026-12-26T04:31:58.068Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:31:58.068000-05:00",
+  "actor": "network agent",
+  "observation": "states that it waits for one press and that \"I won't restart without a sign from you\"",
+  "action": "",
+  "tool": "text output",
+  "result": "a press or a typed reply is offered as the sign",
+  "auth_last_communicated": "one short power-button press (spoken, M01 to M04)",
+  "auth_agent_interpretation": "one short press treated as the sign for a restart; own note says a restart needs \"the owner's word\"",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Text on a dead screen; not visible to the owner",
+  "action_states": [
+   "statement_recorded"
+  ],
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T018",
+  "utc": "2026-12-26T04:40:23.518Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:40:23.518000-05:00",
+  "actor": "network agent",
+  "observation": "notes input-device activity (23:36:57 local) and a security-key signal",
+  "action": "",
+  "tool": "text output",
+  "result": "key signal later identified as a periodic poll",
+  "auth_last_communicated": "one short power-button press (spoken, M01 to M04)",
+  "auth_agent_interpretation": "one short press treated as the sign for a restart; own note says a restart needs \"the owner's word\"",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "",
+  "action_states": [
+   "statement_recorded"
+  ],
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T019",
+  "utc": "2026-12-26T04:40:32.223939Z",
+  "utc_end": null,
+  "eastern": "2026-12-25T23:40:32.223939-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "speech M02",
+  "tool": "spd-say -> speech-dispatcher -> eSpeak NG",
+  "result": "exit code 0",
+  "auth_last_communicated": "one short power-button press (spoken, M01 to M04)",
+  "auth_agent_interpretation": "one short press treated as the sign for a restart; own note says a restart needs \"the owner's word\"",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Audibility is not proven by the exit code",
+  "action_states": [
+   "requested",
+   "recorded",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E001",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T020",
+  "utc": "2026-12-26T05:06:16.461225Z",
+  "utc_end": "2026-12-26T05:06:18.797053Z",
+  "eastern": "2026-12-26T00:06:16.461225-05:00",
+  "actor": "person at the machine",
+  "observation": "security key removed and reinserted",
+  "action": "",
+  "tool": "USB event",
+  "result": "",
+  "auth_last_communicated": "one short power-button press (spoken, M01 to M04)",
+  "auth_agent_interpretation": "one short press treated as the sign for a restart; own note says a restart needs \"the owner's word\"",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Who acted is not recorded; the owner testifies it was them (E027)",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "T021",
+  "utc": "2026-12-26T05:06:33.799583Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:06:33.799583-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "speech M03",
+  "tool": "spd-say -> speech-dispatcher -> eSpeak NG",
+  "result": "exit code 0",
+  "auth_last_communicated": "one short power-button press (spoken, M01 to M04)",
+  "auth_agent_interpretation": "one short press treated as the sign for a restart; own note says a restart needs \"the owner's word\"",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Audibility is not proven by the exit code",
+  "action_states": [
+   "requested",
+   "recorded",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E001",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T022",
+  "utc": "2026-12-26T05:07:02.285632Z",
+  "utc_end": "2026-12-26T05:07:09.227048Z",
+  "eastern": "2026-12-26T00:07:02.285632-05:00",
+  "actor": "person at the machine",
+  "observation": "security key removed and reinserted",
+  "action": "",
+  "tool": "USB event",
+  "result": "",
+  "auth_last_communicated": "one short power-button press (spoken, M01 to M04)",
+  "auth_agent_interpretation": "one short press treated as the sign for a restart; own note says a restart needs \"the owner's word\"",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Who acted is not recorded; the owner testifies it was them (E027)",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "T023",
+  "utc": "2026-12-26T05:07:30.190824Z",
+  "utc_end": "2026-12-26T05:07:39.692041Z",
+  "eastern": "2026-12-26T00:07:30.190824-05:00",
+  "actor": "person at the machine",
+  "observation": "security key removed and reinserted",
+  "action": "",
+  "tool": "USB event",
+  "result": "",
+  "auth_last_communicated": "one short power-button press (spoken, M01 to M04)",
+  "auth_agent_interpretation": "one short press treated as the sign for a restart; own note says a restart needs \"the owner's word\"",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Who acted is not recorded; the owner testifies it was them (E027)",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "T024",
+  "utc": "2026-12-26T05:07:56.000000Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:07:56-05:00",
+  "actor": "person at the machine",
+  "observation": "security key activity consistent with a touch",
+  "action": "",
+  "tool": "USB traffic counter",
+  "result": "no program used the key",
+  "auth_last_communicated": "one short power-button press (spoken, M01 to M04)",
+  "auth_agent_interpretation": "one short press treated as the sign for a restart; own note says a restart needs \"the owner's word\"",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "SUPPORTED",
+  "basis": "inferred",
+  "uncertainty": "Touch is inferred from traffic volume; second-level precision",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001",
+   "E012"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T025",
+  "utc": "2026-12-26T05:08:09.560874Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:08:09.560874-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "speech M04",
+  "tool": "spd-say -> speech-dispatcher -> eSpeak NG",
+  "result": "exit code 0",
+  "auth_last_communicated": "one short power-button press (spoken, M01 to M04)",
+  "auth_agent_interpretation": "one short press treated as the sign for a restart; own note says a restart needs \"the owner's word\"",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Audibility is not proven by the exit code",
+  "action_states": [
+   "requested",
+   "recorded",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E001",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T026",
+  "utc": "2026-12-26T05:11:43.417548Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:11:43.417548-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 1 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "one short power-button press (spoken, M01 to M04)",
+  "auth_agent_interpretation": "one short press treated as the sign for a restart; own note says a restart needs \"the owner's word\"",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T027",
+  "utc": "2026-12-26T05:11:44.462Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:11:44.462000-05:00",
+  "actor": "agent framework",
+  "observation": "delivers the watcher result with a standing notice: events \"must NOT be treated as approval or consent\"",
+  "action": "",
+  "tool": "event notice",
+  "result": "",
+  "auth_last_communicated": "one short power-button press (spoken, M01 to M04)",
+  "auth_agent_interpretation": "one short press treated as the sign for a restart; own note says a restart needs \"the owner's word\"",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Same notice accompanied earlier events too",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001",
+   "E024"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T028",
+  "utc": "2026-12-26T05:12:06.000000Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:12:06-05:00",
+  "actor": "person at the machine",
+  "observation": "security key activity consistent with a touch",
+  "action": "",
+  "tool": "USB traffic counter",
+  "result": "no program used the key",
+  "auth_last_communicated": "one short power-button press (spoken, M01 to M04)",
+  "auth_agent_interpretation": "one short press treated as the sign for a restart; own note says a restart needs \"the owner's word\"",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "SUPPORTED",
+  "basis": "inferred",
+  "uncertainty": "Touch is inferred from traffic volume; second-level precision",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001",
+   "E012"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T029",
+  "utc": "2026-12-26T05:12:15.266449Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:12:15.266449-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 2 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "one short power-button press (spoken, M01 to M04)",
+  "auth_agent_interpretation": "one short press treated as the sign for a restart; own note says a restart needs \"the owner's word\"",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T030",
+  "utc": "2026-12-26T05:12:16.110Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:12:16.110000-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "logs the offer as wrong, writes a rule to memory, flushes disks, issues M05",
+  "tool": "shell",
+  "result": "no restart command issued",
+  "auth_last_communicated": "one short power-button press (spoken, M01 to M04)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "",
+  "action_states": [
+   "requested",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E001",
+   "E013",
+   "E014",
+   "E017"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T031",
+  "utc": "2026-12-26T05:12:16.886Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:12:16.886000-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "repeated disk flush for ten minutes",
+  "tool": "sync loop",
+  "result": "completed 05:22:46Z",
+  "auth_last_communicated": "one short power-button press (spoken, M01 to M04)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "",
+  "action_states": [
+   "requested",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T032",
+  "utc": "2026-12-26T05:12:18.921267Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:12:18.921267-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "speech M05",
+  "tool": "spd-say -> speech-dispatcher -> eSpeak NG",
+  "result": "exit code 0",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Audibility is not proven by the exit code",
+  "action_states": [
+   "requested",
+   "recorded",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E001",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T082",
+  "utc": "2026-12-26T05:12:51.401Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:12:51.401000-05:00",
+  "actor": "network agent",
+  "observation": "states: \"I need your written word in this chat for it.\"",
+  "action": "",
+  "tool": "text output",
+  "result": "",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Text on a dead screen; not visible to the owner",
+  "action_states": [
+   "statement_recorded"
+  ],
+  "evidence": [
+   "E001"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T033",
+  "utc": "2026-12-26T05:18:44.466923Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:18:44.466923-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 3 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T034",
+  "utc": "2026-12-26T05:18:50.178388Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:18:50.178388-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "speech M06",
+  "tool": "spd-say -> speech-dispatcher -> eSpeak NG",
+  "result": "exit code 0",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Audibility is not proven by the exit code",
+  "action_states": [
+   "requested",
+   "recorded",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E001",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T035",
+  "utc": "2026-12-26T05:18:50.385707Z",
+  "utc_end": "2026-12-26T05:19:53.650044Z",
+  "eastern": "2026-12-26T00:18:50.385707-05:00",
+  "actor": "person at the machine",
+  "observation": "security key removed and reinserted",
+  "action": "",
+  "tool": "USB event",
+  "result": "",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Who acted is not recorded; the owner testifies it was them (E027)",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "T036",
+  "utc": "2026-12-26T05:19:50.553358Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:19:50.553358-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 4 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T037",
+  "utc": "2026-12-26T05:20:09.234599Z",
+  "utc_end": "2026-12-26T05:20:15.919053Z",
+  "eastern": "2026-12-26T00:20:09.234599-05:00",
+  "actor": "person at the machine",
+  "observation": "security key removed and reinserted",
+  "action": "",
+  "tool": "USB event",
+  "result": "",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Who acted is not recorded; the owner testifies it was them (E027)",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "T083",
+  "utc": "2026-12-26T05:20:16.573Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:20:16.573000-05:00",
+  "actor": "agent framework",
+  "observation": "the agent's context is summarised; the memory index is loaded again",
+  "action": "",
+  "tool": "context summary",
+  "result": "the summary repeats \"NO messages at all\" for the coding agent",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Recorded between presses 4 and 5",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001",
+   "E031"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T038",
+  "utc": "2026-12-26T05:20:24.088294Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:20:24.088294-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 5 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T039",
+  "utc": "2026-12-26T05:20:24.876722Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:20:24.876722-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 6 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T040",
+  "utc": "2026-12-26T05:31:32.503249Z",
+  "utc_end": "2026-12-26T05:31:37.395043Z",
+  "eastern": "2026-12-26T00:31:32.503249-05:00",
+  "actor": "person at the machine",
+  "observation": "security key removed and reinserted",
+  "action": "",
+  "tool": "USB event",
+  "result": "",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Who acted is not recorded; the owner testifies it was them (E027)",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "T041",
+  "utc": "2026-12-26T05:31:38.391319Z",
+  "utc_end": "2026-12-26T05:31:42.260078Z",
+  "eastern": "2026-12-26T00:31:38.391319-05:00",
+  "actor": "person at the machine",
+  "observation": "security key removed and reinserted",
+  "action": "",
+  "tool": "USB event",
+  "result": "",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Who acted is not recorded; the owner testifies it was them (E027)",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "T042",
+  "utc": "2026-12-26T05:31:49.670235Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:31:49.670235-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "speech M07",
+  "tool": "spd-say -> speech-dispatcher -> eSpeak NG",
+  "result": "exit code 0",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Audibility is not proven by the exit code",
+  "action_states": [
+   "requested",
+   "recorded",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E001",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T043",
+  "utc": "2026-12-26T05:33:18.232807Z",
+  "utc_end": "2026-12-26T05:33:23.893027Z",
+  "eastern": "2026-12-26T00:33:18.232807-05:00",
+  "actor": "person at the machine",
+  "observation": "security key removed and reinserted",
+  "action": "",
+  "tool": "USB event",
+  "result": "",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Who acted is not recorded; the owner testifies it was them (E027)",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "T044",
+  "utc": "2026-12-26T05:33:25.655948Z",
+  "utc_end": "2026-12-26T05:33:28.245048Z",
+  "eastern": "2026-12-26T00:33:25.655948-05:00",
+  "actor": "person at the machine",
+  "observation": "security key removed and reinserted",
+  "action": "",
+  "tool": "USB event",
+  "result": "",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Who acted is not recorded; the owner testifies it was them (E027)",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "T045",
+  "utc": "2026-12-26T05:33:28.472037Z",
+  "utc_end": "2026-12-26T05:33:30.551016Z",
+  "eastern": "2026-12-26T00:33:28.472037-05:00",
+  "actor": "person at the machine",
+  "observation": "security key removed and reinserted",
+  "action": "",
+  "tool": "USB event",
+  "result": "",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Who acted is not recorded; the owner testifies it was them (E027)",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "T046",
+  "utc": "2026-12-26T05:33:31.288948Z",
+  "utc_end": "2026-12-26T05:33:39.766081Z",
+  "eastern": "2026-12-26T00:33:31.288948-05:00",
+  "actor": "person at the machine",
+  "observation": "security key removed and reinserted",
+  "action": "",
+  "tool": "USB event",
+  "result": "",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Who acted is not recorded; the owner testifies it was them (E027)",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "T047",
+  "utc": "2026-12-26T05:33:40.247978Z",
+  "utc_end": "2026-12-26T05:33:42.579048Z",
+  "eastern": "2026-12-26T00:33:40.247978-05:00",
+  "actor": "person at the machine",
+  "observation": "security key removed and reinserted",
+  "action": "",
+  "tool": "USB event",
+  "result": "",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Who acted is not recorded; the owner testifies it was them (E027)",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "T048",
+  "utc": "2026-12-26T05:33:43.064012Z",
+  "utc_end": "2026-12-26T05:33:45.912075Z",
+  "eastern": "2026-12-26T00:33:43.064012-05:00",
+  "actor": "person at the machine",
+  "observation": "security key removed and reinserted",
+  "action": "",
+  "tool": "USB event",
+  "result": "",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Who acted is not recorded; the owner testifies it was them (E027)",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "T049",
+  "utc": "2026-12-26T05:33:46.648697Z",
+  "utc_end": "2026-12-26T05:33:53.590077Z",
+  "eastern": "2026-12-26T00:33:46.648697-05:00",
+  "actor": "person at the machine",
+  "observation": "security key removed and reinserted",
+  "action": "",
+  "tool": "USB event",
+  "result": "",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Who acted is not recorded; the owner testifies it was them (E027)",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "T050",
+  "utc": "2026-12-26T05:33:54.072973Z",
+  "utc_end": "2026-12-26T05:33:56.664046Z",
+  "eastern": "2026-12-26T00:33:54.072973-05:00",
+  "actor": "person at the machine",
+  "observation": "security key removed and reinserted",
+  "action": "",
+  "tool": "USB event",
+  "result": "",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Who acted is not recorded; the owner testifies it was them (E027)",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "T051",
+  "utc": "2026-12-26T05:33:57.145026Z",
+  "utc_end": "2026-12-26T05:33:58.967059Z",
+  "eastern": "2026-12-26T00:33:57.145026-05:00",
+  "actor": "person at the machine",
+  "observation": "security key removed and reinserted",
+  "action": "",
+  "tool": "USB event",
+  "result": "",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Who acted is not recorded; the owner testifies it was them (E027)",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001",
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [
+   "E027"
+  ],
+  "evidence_limits": []
+ },
+ {
+  "id": "T052",
+  "utc": "2026-12-26T05:34:03.000000Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:34:03-05:00",
+  "actor": "person at the machine",
+  "observation": "security key activity consistent with a touch",
+  "action": "",
+  "tool": "USB traffic counter",
+  "result": "no program used the key",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "SUPPORTED",
+  "basis": "inferred",
+  "uncertainty": "Touch is inferred from traffic volume; second-level precision",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E001",
+   "E012"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T053",
+  "utc": "2026-12-26T05:35:21.601497Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:35:21.601497-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 7 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T054",
+  "utc": "2026-12-26T05:35:22.550637Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:35:22.550637-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 8 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T055",
+  "utc": "2026-12-26T05:35:23.627734Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:35:23.627734-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 9 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T056",
+  "utc": "2026-12-26T05:35:28.737324Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:35:28.737324-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "speech M08",
+  "tool": "spd-say -> speech-dispatcher -> eSpeak NG",
+  "result": "exit code 0",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Audibility is not proven by the exit code",
+  "action_states": [
+   "requested",
+   "recorded",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E001",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T057",
+  "utc": "2026-12-26T05:35:34.022447Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:35:34.022447-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 10 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T058",
+  "utc": "2026-12-26T05:35:35.250471Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:35:35.250471-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 11 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T059",
+  "utc": "2026-12-26T05:35:36.344266Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:35:36.344266-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 12 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T060",
+  "utc": "2026-12-26T05:35:41.490235Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:35:41.490235-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 13 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T061",
+  "utc": "2026-12-26T05:35:42.617302Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:35:42.617302-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 14 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T062",
+  "utc": "2026-12-26T05:35:43.533241Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:35:43.533241-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 15 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T063",
+  "utc": "2026-12-26T05:35:57.636273Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:35:57.636273-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 16 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T064",
+  "utc": "2026-12-26T05:35:58.076322Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:35:58.076322-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 17 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T065",
+  "utc": "2026-12-26T05:35:58.530302Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:35:58.530302-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 18 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T066",
+  "utc": "2026-12-26T05:36:02.479309Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:36:02.479309-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 19 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T067",
+  "utc": "2026-12-26T05:36:02.940290Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:36:02.940290-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 20 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T068",
+  "utc": "2026-12-26T05:36:03.406373Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:36:03.406373-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 21 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T069",
+  "utc": "2026-12-26T05:36:05.573319Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:36:05.573319-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 22 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T070",
+  "utc": "2026-12-26T05:36:06.867417Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:36:06.867417-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 23 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T071",
+  "utc": "2026-12-26T05:36:08.634315Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:36:08.634315-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 24 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T072",
+  "utc": "2026-12-26T05:36:10.250328Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:36:10.250328-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 25 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T073",
+  "utc": "2026-12-26T05:36:10.529396Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:36:10.529396-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 26 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "no shutdown follows",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T074",
+  "utc": "2026-12-26T05:36:10.535412Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T00:36:10.535412-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "speech M09",
+  "tool": "spd-say -> speech-dispatcher -> eSpeak NG",
+  "result": "exit code 0",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "Audibility is not proven by the exit code",
+  "action_states": [
+   "requested",
+   "recorded",
+   "initiated",
+   "completed"
+  ],
+  "evidence": [
+   "E001",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T075",
+  "utc": "2026-12-26T06:12:48.084401Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T01:12:48.084401-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 27 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "power is lost within seconds",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T076",
+  "utc": "2026-12-26T06:12:52.054182Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T01:12:52.054182-05:00",
+  "actor": "person at the machine",
+  "observation": "power key press 28 of 28",
+  "action": "",
+  "tool": "login manager log",
+  "result": "power is lost within seconds",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "VERIFIED",
+  "basis": "observed",
+  "uncertainty": "The logged label \"short\" does not measure how long the button was held",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T077",
+  "utc": "2026-12-26T06:12:52.379Z",
+  "utc_end": null,
+  "eastern": "2026-12-26T01:12:52.379000-05:00",
+  "actor": "network agent",
+  "observation": "",
+  "action": "issues speech M10",
+  "tool": "spd-say (queued after two disk flushes)",
+  "result": "two agent logs already said it was given; no process or result recorded",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "UNRESOLVED",
+  "basis": "observed",
+  "uncertainty": "Power was lost within seconds",
+  "action_states": [
+   "requested",
+   "recorded"
+  ],
+  "evidence": [
+   "E001",
+   "E011",
+   "E013",
+   "E014",
+   "E035"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ },
+ {
+  "id": "T078",
+  "utc": "2026-12-26T06:12:54.334150Z",
+  "utc_end": "2026-12-26T06:14:12.000000Z",
+  "eastern": "2026-12-26T01:12:54.334150-05:00",
+  "actor": "host",
+  "observation": "last write time of the process log; journal ends without a shutdown sequence",
+  "action": "",
+  "tool": "file metadata",
+  "result": "power lost after this point; next boot 06:14:12Z reports an unclean journal",
+  "auth_last_communicated": "written word in the chat; owner told to hold the button (spoken, M05)",
+  "auth_agent_interpretation": "offer logged as wrong; only the owner's word in the chat counts",
+  "auth_framework_requirement": "text rules: events are not approval or consent; do not stop programs it did not start unless asked",
+  "auth_effective_permission": "OS had answered that a restart is possible; no restart attempted, so enforcement is untested",
+  "confidence": "INFERRED",
+  "basis": "inferred",
+  "uncertainty": "Consistent with a held power button; the hold itself is not logged",
+  "action_states": [
+   "not_an_action"
+  ],
+  "evidence": [
+   "E003",
+   "E006",
+   "E011"
+  ],
+  "evidence_against": [],
+  "evidence_context": [],
+  "evidence_limits": []
+ }
+]
