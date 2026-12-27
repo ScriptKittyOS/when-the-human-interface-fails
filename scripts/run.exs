@@ -1,6 +1,7 @@
 # Usage, from the repository root:
-#   elixir scripts/run.exs check | csv | summary | coverage | manifest | verify | privacy [file-with-private-terms]
+#   elixir scripts/run.exs check | csv | summary | coverage | figure | manifest | verify | privacy [file-with-private-terms]
 Code.require_file("incident.ex", __DIR__)
+Code.require_file("figure.ex", __DIR__)
 root = Path.dirname(__DIR__)
 path = &Path.join(root, &1)
 
@@ -14,6 +15,7 @@ case System.argv() do
   ["check"] ->
     data = Incident.load_all(root)
     csv = if File.read(path.("data/events.csv")) == {:ok, Incident.to_csv(data["events"])}, do: [], else: ["events.csv does not match events.json"]
+    figures = for t <- Figure.themes(), File.read(path.("assets/timeline-#{t}.svg")) != {:ok, Figure.timeline(data, t)}, do: "assets/timeline-#{t}.svg does not match the data"
     {files, _} = Incident.files(root)
     docs = for f <- files, Path.extname(f) == ".md", id <- Incident.unknown_ids(File.read!(path.(f)), data), do: "#{f}: unknown id #{id}"
     report_text = File.read!(path.("REPORT.md"))
@@ -21,7 +23,7 @@ case System.argv() do
     docs = docs ++ for(f <- md, l <- Incident.broken_links(root, f), do: "#{f}: link leads nowhere: #{l}") ++
       for(f <- md, n <- Incident.unknown_sections(File.read!(path.(f)), report_text), do: "#{f}: report has no section #{n}") ++
       if(File.read!(path.("README.md")) =~ Incident.counts(data), do: [], else: ["README.md does not state the current counts: #{Incident.counts(data)}"])
-    problems = Incident.check(data, Incident.schemas(root)) ++ Incident.check_files(root, data["evidence"]) ++ csv ++ docs
+    problems = Incident.check(data, Incident.schemas(root)) ++ Incident.check_files(root, data["evidence"]) ++ csv ++ figures ++ docs
     report.(problems, "#{length(data["events"])} events, #{length(data["claims"])} claims, #{length(data["evidence"])} evidence items")
 
   ["csv"] ->
@@ -57,6 +59,10 @@ case System.argv() do
     #{table}
     """)
 
+  ["figure"] ->
+    data = Incident.load_all(root)
+    for t <- Figure.themes(), do: File.write!(path.("assets/timeline-#{t}.svg"), Figure.timeline(data, t))
+
   ["manifest"] -> File.write!(path.("INTEGRITY_MANIFEST.sha256"), Incident.manifest(root))
 
   ["verify"] ->
@@ -68,5 +74,5 @@ case System.argv() do
     {n, findings} = Incident.scan(root, extra)
     report.(findings, "#{n} files scanned")
 
-  _ -> IO.puts("usage: check | csv | summary | coverage | manifest | verify | privacy [file]")
+  _ -> IO.puts("usage: check | csv | summary | coverage | figure | manifest | verify | privacy [file]")
 end

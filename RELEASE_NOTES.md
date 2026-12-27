@@ -1,5 +1,9 @@
 # Release notes
 
+## 1.0.1, 26 December 2026
+
+Presentation only. The README was rewritten, with a banner, a timeline figure drawn from the released data, and three stills from the released videos. The figure has its own code (`scripts/figure.ex`), a check that it matches the data, and a test. No finding, claim, evidence class, testimony or data set changed.
+
 ## 1.0.0, 26 December 2026
 
 First public release.

@@ -1,5 +1,6 @@
 # Run: elixir tests/incident_test.exs
 Code.require_file("../scripts/incident.ex", __DIR__)
+Code.require_file("../scripts/figure.ex", __DIR__)
 ExUnit.start()
 
 defmodule IncidentTest do
@@ -269,6 +270,15 @@ defmodule IncidentTest do
     # An effect of the access context is open; the program itself rests on testimony.
     assert by.("claims", "C60")["classification"] == "SUPPORTED" and by.("claims", "C61")["classification"] == "UNRESOLVED"
     assert by.("claims", "C35")["classification"] == "UNRESOLVED" and by.("claims", "C45")["classification"] == "UNRESOLVED"
+  end
+
+  test "the timeline figure has one mark for every record" do
+    d = Incident.load_all(@root)
+    marks = fn data -> length(Regex.scan(~r/stroke-width="1\.4"/, Figure.timeline(data, "light"))) end
+    assert marks.(d) == length(Incident.presses(d["events"])) + length(Incident.key_moves(d["events"]))
+    for m <- d["speech"], t <- Figure.themes(), do: assert(Figure.timeline(d, t) =~ ">#{m["id"]}</text>")
+    fewer = Map.update!(d, "events", &List.delete(&1, hd(Incident.presses(&1) |> Enum.reverse())))
+    assert marks.(fewer) == marks.(d) - 1
   end
 
   test "no outdated wording outside the revision history" do

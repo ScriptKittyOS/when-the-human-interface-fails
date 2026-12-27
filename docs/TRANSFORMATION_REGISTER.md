@@ -15,6 +15,8 @@ Private originals stay outside this repository. This table shows how each public
 | `data/system_activity.csv` | E009, E010, E023 | Five columns selected, times changed to UTC | Other columns and days |
 | `evidence/E004-kernel-excerpt-redacted.txt` | E004 | Lines selected; host name, addresses and process numbers replaced | Other lines |
 | `recordings/*.mp4` | E042 to E046 | Reduced to 720p; private screen text, another person's business card and readable cable labels blurred; hidden file data removed; sound copied unchanged; nothing cut | Text of terminals, desktop icons and browser bars; the card; part numbers on cables; dates and device details |
+| `assets/still-*.jpg` | E042 to E044 | Single pictures cut from the released videos | As for the videos |
+| `assets/banner.svg` | E043 | Quotation from M05; loudness of the sound from 0:24.5 to 0:49.5 in 240 equal steps, scaled for display | All else in the recording |
 | `evidence/evidence-index.json` | Private manifest | Digests and sizes copied; release terms, common origin and links to claims added | Storage paths, sources and script names |
 | Research environment (README, report section 5, METHODOLOGY) | E055 to E059 | Model, client version and mode copied; the rest paraphrased | Account and organization identifiers, access level, exact messages |
 | `docs/WITNESS_SUPPLEMENT.md` | E027, E036 to E038, E041, E049 to E055, E057, E059 | Paraphrased | Exact text, personal details and the pasted chat |

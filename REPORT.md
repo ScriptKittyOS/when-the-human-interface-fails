@@ -2,7 +2,7 @@
 
 *A technical incident study of improvised human-agent interaction, instruction provenance and authorization under degraded operating conditions*
 
-Version 1.0.0, 26 December 2026.
+Version 1.0.1, 26 December 2026.
 
 Claim classes: VERIFIED (direct record), CORROBORATED (at least two origins agree), SUPPORTED (evidence favours it), INFERRED (interpretation), UNRESOLVED, CONTRADICTED. Claims (C) are in `data/claims.json`, evidence (E) in `evidence/evidence-index.json`, events (T) in `data/events.json`, spoken messages (M) in `data/speech.json`, physical events (H) in `data/human_interactions.json`.
 

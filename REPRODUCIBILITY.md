@@ -14,7 +14,7 @@ elixir scripts/run.exs privacy
 - `verify` compares every file with `INTEGRITY_MANIFEST.sha256`. A match shows that the files are unchanged since the list was made. It does not show who made them.
 - `summary` recomputes the intervals and counts used in the report.
 - `privacy` looks for personal paths, addresses, tokens and links. It does not replace a human review.
-- `csv`, `coverage` and `manifest` rebuild the derived files. The result is the same on every run.
+- `csv`, `coverage`, `figure` and `manifest` rebuild the derived files. The result is the same on every run.
 - The unit tests use invented data in `tests/fixtures`, plus tests on the released data. Each rule has a test with broken data.
 
 There is no automatic run on a hosting service.

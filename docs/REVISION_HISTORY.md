@@ -2,6 +2,10 @@
 
 The commits named here belong to the private working repository, which the author keeps as an archive. They are not part of the public repository.
 
+## 1.0.1, 26 December 2026
+
+Presentation only. The README was rewritten, with a banner, a timeline figure drawn from the released data, and three stills from the released videos. The figure has its own code (`scripts/figure.ex`), a check that it matches the data, and a test. No finding, claim, evidence class, testimony or data set changed.
+
 ## 1.0.0, 26 December 2026 (first public release)
 
 **Reason:** a second outside review of commit `bc4be2b`, a statement on the access context, and a final audit.
