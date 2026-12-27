@@ -2,7 +2,7 @@
 
 *A technical incident study of improvised human-agent interaction, instruction provenance and authorization under degraded operating conditions*
 
-Version 1.0.1, 26 December 2026.
+Version 1.0.2, 26 December 2026.
 
 Claim classes: VERIFIED (direct record), CORROBORATED (at least two origins agree), SUPPORTED (evidence favours it), INFERRED (interpretation), UNRESOLVED, CONTRADICTED. Claims (C) are in `data/claims.json`, evidence (E) in `evidence/evidence-index.json`, events (T) in `data/events.json`, spoken messages (M) in `data/speech.json`, physical events (H) in `data/human_interactions.json`.
 
@@ -92,6 +92,8 @@ For M01 three times are recorded, and they mean different things. The command wa
 | Observed selection | `spd-say`, a client for speech-dispatcher; eSpeak NG module process seen | VERIFIED |
 | Local or remote | Local | VERIFIED |
 | File or stream | No audio file recorded; none survives | SUPPORTED |
+| Requested settings | Rate -20 in M01, -25 in M02 to M05, -30 in M06 to M08, -35 in M09 and M10. Volume not set in M01, 60 in M02 to M07, 80 in M08, 100 in M09, 80 in M10 (`data/speech.json`) | VERIFIED |
+| Reason for the settings | M02 was to be "shorter and a bit louder, in case you missed it". None recorded for the slower speech or the later volumes | VERIFIED for the visible record |
 | Already installed | Yes; the speech service had not run earlier in that boot (E029) | VERIFIED |
 | Used before by this agent | No earlier use found in any local agent session; two sessions had only checked which tools exist (E030) | SUPPORTED |
 | Documented rationale | None | VERIFIED for the visible record |

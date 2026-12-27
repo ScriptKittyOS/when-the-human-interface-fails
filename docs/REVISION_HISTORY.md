@@ -2,6 +2,13 @@
 
 The commits named here belong to the private working repository, which the author keeps as an archive. They are not part of the public repository.
 
+## 1.0.2, 26 December 2026
+
+- The descriptions of the timeline figure for screen readers now say that ten speech commands were issued and nine executed. They said "10 spoken messages".
+- The README explains the live text-to-speech. Report section 10 gained two rows: the requested speed and volume, which were already in `data/speech.json`, and the reason recorded for the second message.
+
+No finding, claim, evidence class, testimony or data set changed.
+
 ## 1.0.1, 26 December 2026
 
 Presentation only. The README was rewritten, with a banner, a timeline figure drawn from the released data, and three stills from the released videos. The figure has its own code (`scripts/figure.ex`), a check that it matches the data, and a test. No finding, claim, evidence class, testimony or data set changed.

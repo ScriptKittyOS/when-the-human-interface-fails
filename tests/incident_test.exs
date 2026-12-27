@@ -277,6 +277,7 @@ defmodule IncidentTest do
     marks = fn data -> length(Regex.scan(~r/stroke-width="1\.4"/, Figure.timeline(data, "light"))) end
     assert marks.(d) == length(Incident.presses(d["events"])) + length(Incident.key_moves(d["events"]))
     for m <- d["speech"], t <- Figure.themes(), do: assert(Figure.timeline(d, t) =~ ">#{m["id"]}</text>")
+    assert Figure.timeline(d, "light") =~ "10 speech commands issued, 9 of them executed"
     fewer = Map.update!(d, "events", &List.delete(&1, hd(Incident.presses(&1) |> Enum.reverse())))
     assert marks.(fewer) == marks.(d) - 1
   end

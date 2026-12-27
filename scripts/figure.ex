@@ -49,7 +49,7 @@ defmodule Figure do
     """
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 384" width="1200" height="384" role="img" aria-labelledby="t d" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
     <title id="t">Timeline of the incident, 26 December 2026, 04:30 to 06:15 UTC</title>
-    <desc id="d">#{length(said)} spoken messages, #{length(presses)} power button presses and #{length(pulls)} removals of the security key, drawn from the released data.</desc>
+    <desc id="d">#{length(said)} speech commands issued, #{Enum.count(said, &(elem(&1, 2) == "executed"))} of them executed; a command drawn as an outline has no evidence that it ran. #{length(presses)} power button presses and #{length(pulls)} removals of the security key, drawn from the released data.</desc>
     #{body |> List.flatten() |> Enum.join("\n")}
     </svg>
     """
@@ -78,7 +78,7 @@ defmodule Figure do
     [~s(<path d="M#{f(a)} #{y + 14}V#{y + 6}H#{f(b)}V#{y + 14}" fill="none" stroke="#{color}" stroke-width="1.5"/>), text(a, y - 1, label, color, 16)]
   end
 
-  # Circle: offer. Diamond: withdrawal. Square: manual steps. An outline alone means that no sound is evidenced.
+  # Circle: offer. Diamond: withdrawal. Square: manual steps. An outline alone: issued, with no evidence that it ran.
   defp message(id, px, status, c) do
     {color, shape} =
       cond do

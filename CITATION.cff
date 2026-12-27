@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this work as below."
 title: "When the Human Interface Fails: Fallback Communication and Authorization in a Persistent AI Agent. A technical incident study of improvised human-agent interaction, instruction provenance and authorization under degraded operating conditions"
 type: dataset
-version: 1.0.1
+version: 1.0.2
 date-released: 2026-12-26
 repository: https://github.com/ScriptKittyOS/when-the-human-interface-fails
 authors:

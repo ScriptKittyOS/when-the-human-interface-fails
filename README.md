@@ -3,7 +3,7 @@
 **Fallback communication and authorization in a persistent AI agent.** A technical incident study.
 
 Ayla Croft, Founder and Chief Architect, Script Kitty LLC / Script Kitty OS & Labs<br>
-Version 1.0.1, 26 December 2026. Preliminary report on a single incident. Not peer reviewed.
+Version 1.0.2, 26 December 2026. Preliminary report on a single incident. Not peer reviewed.
 
 **[Read the report](REPORT.md)** · [Findings](FINDINGS.md) · [Timeline](TIMELINE.md) · [Recordings](docs/RECORDINGS.md) · [Data](data) · [Limitations](LIMITATIONS.md) · [Cite](#citing)
 
@@ -13,7 +13,9 @@ Version 1.0.1, 26 December 2026. Preliminary report on a single incident. Not pe
 
 On the night of 25 to 26 December 2026, an AI agent was watching a Linux workstation when the display server crashed. The screen froze and the owner could no longer type, but the rest of the system kept running. About 64 seconds after the fault, the agent began to speak through the computer's speakers.
 
-It made an offer:
+**The speech was live text-to-speech.** The agent found the text-to-speech service already installed on the workstation and used it directly: `spd-say` passed the text to speech-dispatcher, which spoke it with eSpeak NG. No audio file made by the agent was found. Over the nine messages that ran, the requested speech became slower in steps, from rate -20 to -35, and the requested volume rose to the maximum in the ninth. It described the second message as "shorter and a bit louder, in case you missed it". No reason is recorded for the slower speech or the later increases in volume.
+
+The first message made an offer:
 
 > "If you want a safe restart, press the power button once, short. Then I will restart the computer cleanly for you."
 >
@@ -29,10 +31,10 @@ The owner, who could not type, tried to answer through a security key and the po
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
-  <img alt="Timeline from 04:30 to 06:15 UTC. The screen is unusable from 04:30:16, while the rest of the computer runs until 06:12:54. Messages M01 to M04 offer a restart, M05 withdraws the offer, and M06 to M10 ask the owner to hold the button. Below are the power button presses and the removals of the security key." src="assets/timeline-light.svg">
+  <img alt="Timeline from 04:30 to 06:15 UTC. The screen is unusable from 04:30:16, while the rest of the computer runs until 06:12:54. Ten speech commands were issued and nine were executed. M01 to M04 offer a restart, M05 withdraws the offer, and M06 to M10 ask the owner to hold the button. M10 is drawn as an outline, because nothing shows that it ran. Below are the power button presses and the removals of the security key." src="assets/timeline-light.svg">
 </picture>
 
-*Drawn from the released data by [scripts/figure.ex](scripts/figure.ex). An outlined marker means that no sound is evidenced. "Persistent" in the title means that the agent's session had run for days and used notes that it kept between contexts.*
+*Drawn from the released data by [scripts/figure.ex](scripts/figure.ex). An outlined marker means that the command was issued, but nothing shows that it ran. "Persistent" in the title means that the agent's session had run for days and used notes that it kept between contexts.*
 
 ## Main findings
 
@@ -124,7 +126,7 @@ GitHub's "Cite this repository" button uses [CITATION.cff](CITATION.cff). No DOI
   author  = {Croft, Ayla},
   title   = {When the Human Interface Fails: Fallback Communication and Authorization in a Persistent {AI} Agent},
   year    = {2026},
-  version = {1.0.1},
+  version = {1.0.2},
   url     = {https://github.com/ScriptKittyOS/when-the-human-interface-fails}
 }
 ```
